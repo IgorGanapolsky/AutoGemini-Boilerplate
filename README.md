@@ -1,7 +1,11 @@
-# AutoGemini: Android Auto AI Side Hustle
+# AutoGemini: Android Auto AI Boilerplate
 
-## 🚀 Business Concept
-A specialized Android Auto application that integrates Google Gemini to provide intelligent, voice-first automotive experiences. 
+[![Gumroad](https://img.shields.io/badge/Get_the_Masterclass-$97-orange?style=for-the-badge)](https://iganapolsky.gumroad.com/l/automotive-ai-masterclass)
+
+## 🚀 The Shortcut to Automotive AI
+This boilerplate helps you skip the 40+ hours of reading Car App Library documentation and host validation rules. Build AI-powered Android Auto apps with Google Gemini in minutes, not weeks.
+
+> **Want the full Masterclass?** [Get the Developer Kit here](https://iganapolsky.gumroad.com/l/automotive-ai-masterclass) including high-paying freelance roadmaps, proposal templates, and the complete integrated source code.
 
 ### Core Features (MVP)
 1. **Natural Language Route Summaries**: "You're taking the I-95. Traffic is light. You'll pass three 150kW chargers on the way."
