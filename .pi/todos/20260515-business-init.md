@@ -1,0 +1,1 @@
+# Side Hustle: Android Auto AI Business\n\n## Inbox\n- [ ] Research market gaps for Android Auto AI features @agent\n- [ ] Scout freelance automotive developer roles on Indeed/LinkedIn @agent\n- [ ] Scaffold Android boilerplate with androidx.car.app @agent\n- [ ] Draft Gumroad kit for 'Automotive AI Developer' course @agent\n\n## In Progress\n- [*] Initial Strategy & Research @me

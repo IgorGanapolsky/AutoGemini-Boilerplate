@@ -1,0 +1,139 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - region "Toast message":
+      - heading "0 notifications total" [level=2] [ref=e3]
+      - alert
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button "Skip to search" [ref=e7] [cursor=pointer]:
+        - generic [ref=e8]: Skip to search
+      - button "Skip to main content" [ref=e9] [cursor=pointer]:
+        - generic [ref=e10]: Skip to main content
+      - button "Keyboard shortcuts" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]: Keyboard shortcuts
+      - button "Close jump menu" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+        - generic [ref=e16]: Close jump menu
+    - banner "Global Navigation" [ref=e17]:
+      - generic [ref=e18]:
+        - link "LinkedIn" [ref=e19] [cursor=pointer]:
+          - /url: https://www.linkedin.com/feed/?nis=true
+          - img "LinkedIn" [ref=e22]:
+            - img [ref=e23]
+        - generic [ref=e27]:
+          - combobox "I’m looking for..." [ref=e28]
+          - generic:
+            - img
+        - navigation "Primary Navigation" [ref=e29]:
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - link "new feed updates notifications Home" [ref=e32] [cursor=pointer]:
+                - /url: https://www.linkedin.com/feed/?nis=true&
+                - generic [ref=e33]:
+                  - generic [ref=e36]: new feed updates notifications
+                  - img [ref=e40]
+                - generic "Home" [ref=e42]
+            - listitem [ref=e43]:
+              - link "My Network" [ref=e44] [cursor=pointer]:
+                - /url: https://www.linkedin.com/mynetwork/?
+                - img [ref=e48]
+                - generic "My Network" [ref=e50]
+            - listitem [ref=e51]:
+              - link "Jobs" [ref=e52] [cursor=pointer]:
+                - /url: https://www.linkedin.com/jobs/?
+                - img [ref=e56]
+                - generic "Jobs" [ref=e58]
+            - listitem [ref=e59]:
+              - link "Messaging" [ref=e60] [cursor=pointer]:
+                - /url: https://www.linkedin.com/messaging/?
+                - img [ref=e64]
+                - generic "Messaging" [ref=e66]
+            - listitem [ref=e67]:
+              - link "7 new notifications Notifications" [ref=e68] [cursor=pointer]:
+                - /url: https://www.linkedin.com/notifications/?
+                - generic [ref=e69]:
+                  - generic [ref=e70]:
+                    - generic [ref=e71]: "7"
+                    - generic [ref=e72]: 7 new notifications
+                  - img [ref=e76]
+                - generic "Notifications" [ref=e78]
+            - listitem [ref=e79]:
+              - button "Igor G. Me" [ref=e81] [cursor=pointer]:
+                - img "Igor G." [ref=e82]
+                - generic [ref=e83]:
+                  - text: Me
+                  - img [ref=e84]
+            - listitem [ref=e86]:
+              - button "For Business" [ref=e88] [cursor=pointer]:
+                - img [ref=e92]
+                - generic "For Business" [ref=e94]:
+                  - text: For Business
+                  - img [ref=e95]
+            - listitem [ref=e97]:
+              - link "Try Premium for $0" [ref=e99] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - generic [ref=e100]:
+                  - img [ref=e101]
+                  - generic [ref=e103]: Try Premium for $0
+    - generic [ref=e106]:
+      - generic [ref=e109]:
+        - main [ref=e110]:
+          - generic [ref=e111]:
+            - button "Background Image" [ref=e114] [cursor=pointer]
+            - generic [ref=e115]:
+              - button "open profile picture" [ref=e119] [cursor=pointer]:
+                - img "Jude Eugene Villanueva" [ref=e120]
+              - generic [ref=e122]:
+                - generic [ref=e123]:
+                  - link "Jude Eugene Villanueva" [ref=e126] [cursor=pointer]:
+                    - /url: /in/jude-eugene-villanueva-0980a5206/overlay/about-this-profile/
+                    - heading "Jude Eugene Villanueva" [level=1] [ref=e127]
+                  - generic [ref=e128]: Teacher at Maria Aurora Academy
+                - generic [ref=e129]:
+                  - generic [ref=e130]: Camarines Norte, Bicol Region, Philippines
+                  - generic [ref=e131]:
+                    - text: ·
+                    - link "Contact info" [ref=e132] [cursor=pointer]:
+                      - /url: /in/jude-eugene-villanueva-0980a5206/overlay/contact-info/
+              - list
+          - generic [ref=e224]:
+            - heading "Experience" [level=2] [ref=e229]:
+              - generic [ref=e230]: Experience
+              - generic [ref=e231]: Experience
+            - list [ref=e233]:
+              - listitem [ref=e234]:
+                - generic [ref=e235]:
+                  - link "Teacher" [ref=e237] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/search/results/all/?keywords=Maria+Aurora+Academy
+                    - generic [ref=e241]: Teacher
+                  - link "Teacher Maria Aurora Academy · Full-time" [ref=e244] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/search/results/all/?keywords=Maria+Aurora+Academy
+                    - generic [ref=e248]:
+                      - generic [ref=e249]: Teacher
+                      - generic [ref=e250]: Teacher
+                    - generic [ref=e251]:
+                      - generic [ref=e252]: Maria Aurora Academy · Full-time
+                      - generic [ref=e253]: Maria Aurora Academy · Full-time
+        - complementary [ref=e389]
+      - contentinfo [ref=e470]
+    - generic:
+      - generic:
+        - complementary:
+          - generic [ref=e473]:
+            - generic [ref=e475] [cursor=pointer]:
+              - img "Igor G." [ref=e477]
+              - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e478]:
+                - generic [ref=e479]:
+                  - generic [ref=e480]: Messaging
+                  - generic [ref=e481]: You are on the messaging overlay. Press enter to open the list of conversations.
+            - generic [ref=e482]:
+              - button "Open messenger dropdown menu" [ref=e484] [cursor=pointer]:
+                - img "Open messenger dropdown menu" [ref=e485]
+              - button "Compose message" [ref=e488] [cursor=pointer]:
+                - img [ref=e489]
+                - generic [ref=e491]: Compose message
+              - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e492] [cursor=pointer]:
+                - img [ref=e493]
+                - generic [ref=e495]: You are on the messaging overlay. Press enter to open the list of conversations.
+        - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - region [ref=e496]

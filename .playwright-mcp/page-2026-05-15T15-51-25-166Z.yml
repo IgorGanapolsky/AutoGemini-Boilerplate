@@ -1,0 +1,2039 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - region "Toast message":
+      - heading "0 notifications total" [level=2] [ref=e3]
+      - alert
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button "Skip to search" [ref=e7] [cursor=pointer]:
+        - generic [ref=e8]: Skip to search
+      - button "Skip to main content" [ref=e9] [cursor=pointer]:
+        - generic [ref=e10]: Skip to main content
+      - button "Keyboard shortcuts" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]: Keyboard shortcuts
+      - button "Close jump menu" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+        - generic [ref=e16]: Close jump menu
+    - banner "Global Navigation" [ref=e17]:
+      - generic [ref=e18]:
+        - link "LinkedIn" [ref=e19] [cursor=pointer]:
+          - /url: https://www.linkedin.com/feed/?nis=true
+          - img "LinkedIn" [ref=e22]:
+            - img [ref=e23]
+        - generic [ref=e27]:
+          - combobox "I’m looking for..." [ref=e28]
+          - generic:
+            - img
+        - navigation "Primary Navigation" [ref=e29]:
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - link "new feed updates notifications Home" [ref=e32] [cursor=pointer]:
+                - /url: https://www.linkedin.com/feed/?nis=true&
+                - generic [ref=e33]:
+                  - generic [ref=e36]: new feed updates notifications
+                  - img [ref=e40]
+                - generic "Home" [ref=e42]
+            - listitem [ref=e43]:
+              - link "My Network" [ref=e44] [cursor=pointer]:
+                - /url: https://www.linkedin.com/mynetwork/?
+                - img [ref=e48]
+                - generic "My Network" [ref=e50]
+            - listitem [ref=e51]:
+              - link "Jobs" [ref=e52] [cursor=pointer]:
+                - /url: https://www.linkedin.com/jobs/?
+                - img [ref=e56]
+                - generic "Jobs" [ref=e58]
+            - listitem [ref=e59]:
+              - link "Messaging" [ref=e60] [cursor=pointer]:
+                - /url: https://www.linkedin.com/messaging/?
+                - img [ref=e64]
+                - generic "Messaging" [ref=e66]
+            - listitem [ref=e67]:
+              - link "7 new notifications Notifications" [ref=e68] [cursor=pointer]:
+                - /url: https://www.linkedin.com/notifications/?
+                - generic [ref=e69]:
+                  - generic [ref=e70]:
+                    - generic [ref=e71]: "7"
+                    - generic [ref=e72]: 7 new notifications
+                  - img [ref=e76]
+                - generic "Notifications" [ref=e78]
+            - listitem [ref=e79]:
+              - button "Igor G. Me" [ref=e81] [cursor=pointer]:
+                - img "Igor G." [ref=e82]
+                - generic [ref=e83]:
+                  - text: Me
+                  - img [ref=e84]
+            - listitem [ref=e86]:
+              - button "For Business" [ref=e88] [cursor=pointer]:
+                - img [ref=e92]
+                - generic "For Business" [ref=e94]:
+                  - text: For Business
+                  - img [ref=e95]
+            - listitem [ref=e97]:
+              - link "Try Premium for $0" [ref=e99] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - generic [ref=e100]:
+                  - img [ref=e101]
+                  - generic [ref=e103]: Try Premium for $0
+    - generic [ref=e106]:
+      - generic [ref=e109]:
+        - main [ref=e110]:
+          - generic [ref=e111]:
+            - button "Background Image" [ref=e114] [cursor=pointer]:
+              - img "Background Image" [ref=e116]
+            - generic [ref=e117]:
+              - generic [ref=e118]:
+                - button "open profile picture" [ref=e121] [cursor=pointer]:
+                  - img "Shubham Singh" [ref=e122]
+                - generic "Shubham is a Premium member" [ref=e125]:
+                  - button [ref=e126] [cursor=pointer]:
+                    - img [ref=e127]:
+                      - img [ref=e128]
+                  - generic [ref=e130]: "Shubham has a {:badgeType} account"
+              - generic [ref=e131]:
+                - generic [ref=e132]:
+                  - generic [ref=e133]:
+                    - link "Shubham Singh" [ref=e135] [cursor=pointer]:
+                      - /url: /in/shubham-0707/overlay/about-this-profile/
+                      - heading "Shubham Singh" [level=1] [ref=e136]
+                      - img [ref=e137]
+                      - img [ref=e139]
+                    - generic [ref=e141]: He/Him
+                  - generic [ref=e142]: SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate
+                - list [ref=e143]:
+                  - listitem [ref=e144]:
+                    - 'button "Current company: PhonePe. Click to skip to experience card" [ref=e145] [cursor=pointer]':
+                      - generic [ref=e147]: PhonePe
+                  - listitem [ref=e148]:
+                    - 'button "Education: Dr. A.P.J. Abdul Kalam Technical University. Click to skip to education card" [ref=e149] [cursor=pointer]':
+                      - generic [ref=e151]: Dr. A.P.J. Abdul Kalam Technical University
+                - generic [ref=e152]:
+                  - generic [ref=e153]: Bengaluru, Karnataka, India
+                  - generic [ref=e154]:
+                    - text: ·
+                    - link "Contact info" [ref=e155] [cursor=pointer]:
+                      - /url: /in/shubham-0707/overlay/contact-info/
+              - list [ref=e156]:
+                - listitem [ref=e157]: 13,697 followers ·
+                - listitem [ref=e158]:
+                  - generic [ref=e159]: 500+ connections
+              - generic [ref=e161]:
+                - button "Follow Shubham Singh" [ref=e162] [cursor=pointer]:
+                  - img [ref=e163]
+                  - generic [ref=e165]: Follow
+                - button "Message Shubham" [ref=e167] [cursor=pointer]:
+                  - img [ref=e168]
+                  - generic [ref=e170]: Message
+                - button "More actions" [ref=e172] [cursor=pointer]:
+                  - generic [ref=e173]: More
+            - link "Open to volunteer for these causes Animal Welfare, Arts and Culture, Child Welfare, Civil Rights, Social Action, and Civic Engagement, Disaster and Humanitarian Relief, Economic Empowerment, Education, Environmental Sustainability, Health - General and Rehabilitative, Human Rights, Poverty Alleviation, Science and Technology, Veteran Support Show details" [ref=e177] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/shubham-0707/opportunities/volunteering/details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&trk=PROFILE_TOP_CARD_OPEN_TO_ENROLLED
+              - heading "Open to volunteer for these causes" [level=3] [ref=e178]:
+                - strong [ref=e179]: Open to volunteer for these causes
+              - paragraph [ref=e180]: Animal Welfare, Arts and Culture, Child Welfare, Civil Rights, Social Action, and Civic Engagement, Disaster and Humanitarian Relief, Economic Empowerment, Education, Environmental Sustainability, Health - General and Rehabilitative, Human Rights, Poverty Alleviation, Science and Technology, Veteran Support
+              - paragraph [ref=e181]: Show details
+            - button "Premium Profile enhanced with Premium Caret" [ref=e182] [cursor=pointer]:
+              - img "Premium" [ref=e183]
+              - generic [ref=e185]: Profile enhanced with Premium
+              - img "Caret" [ref=e186]
+          - generic [ref=e188]:
+            - heading "About" [level=2] [ref=e193]:
+              - generic [ref=e194]: About
+              - generic [ref=e195]: About
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - text: 👋🏻 Hey there! If you’ve landed here, I guess you’re curious to know a bit about Shubham Singh 😄
+                - text: "I’m a Computer Science graduate from the Batch of 2023, passionate about building technology that makes a difference. Here’s a snapshot of my professional journey so far: 📍 PhonePe (SDE - Android): In my current role, I'm building and scaling user-centric features for an application that empowers millions of users across India. 📍 Glance - InMobi Group: This is where I dove deep into product development across the Glance AI and Roposo Live platforms. I spearheaded the creation of two foundational SDKs, led complex platform migrations, and shipped high-impact features in live streaming and AI, contributing over 300 PRs in the process. 📍 Celebal Technologies (Junior Associate – Big Data & EDW): Here, I gained hands-on experience in the world of big data, working with enterprise data warehouses and contributing to large-scale data solutions. 📍 DKG Labs (Android Developer Intern): My first professional foray into Android, where I translated ideas into code and built a strong foundation in mobile application development. 👨‍💻 I’m passionate about learning by doing. From building systems like BookMyShow Backend and Covid-19 Detection using ML during college to building production-grade apps and SDKs — I’ve always preferred rolling up my sleeves and getting into the real tech. 💡 My tech stack: Primary: Java, Kotlin, Android (Jetpack Compose, MVVM, MVI, Clean Arch., Hilt, Dagger, KMP, Koin) Also worked with: Spring Boot, C++, Python Love solving: DSA problems (especially in Java) 🏆 I’m also a: ✅ Top Voice on LinkedIn, recognized for consistently creating high-impact content for the dev community ✅ 2x Microsoft Azure Certified ✅ 1x Databricks Certified ✅ 1x GitHub Certified Developer 📬 I run a weekly newsletter called \"The Code Report\" where I share curated opportunities, learning resources, and insights from my dev journey — now trusted by 4,000+ subscribers. 🧑‍🏫 I also actively mentor students and early-stage professionals via Topmate, helping them with Android, DSA, career growth, and cracking tech interviews. Outside work, you’ll find me: 🎧 Vibing to hip-hop & rap 📈 Keeping up with economic trends and market behavior ✍️ Or writing about tech and opportunities to help others grow 📍Thanks for stopping by! If you ever want to talk Android, DSA, newsletters, or just good music, feel free to connect. And if you know of any exciting opportunities where I can add value, my DMs are always open. 😄"
+              - generic [ref=e202]: "👋🏻 Hey there! If you’ve landed here, I guess you’re curious to know a bit about Shubham Singh 😄 I’m a Computer Science graduate from the Batch of 2023, passionate about building technology that makes a difference. Here’s a snapshot of my professional journey so far: 📍 PhonePe (SDE - Android): In my current role, I'm building and scaling user-centric features for an application that empowers millions of users across India. 📍 Glance - InMobi Group: This is where I dove deep into product development across the Glance AI and Roposo Live platforms. I spearheaded the creation of two foundational SDKs, led complex platform migrations, and shipped high-impact features in live streaming and AI, contributing over 300 PRs in the process. 📍 Celebal Technologies (Junior Associate – Big Data & EDW): Here, I gained hands-on experience in the world of big data, working with enterprise data warehouses and contributing to large-scale data solutions. 📍 DKG Labs (Android Developer Intern): My first professional foray into Android, where I translated ideas into code and built a strong foundation in mobile application development. 👨‍💻 I’m passionate about learning by doing. From building systems like BookMyShow Backend and Covid-19 Detection using ML during college to building production-grade apps and SDKs — I’ve always preferred rolling up my sleeves and getting into the real tech. 💡 My tech stack: Primary: Java, Kotlin, Android (Jetpack Compose, MVVM, MVI, Clean Arch., Hilt, Dagger, KMP, Koin) Also worked with: Spring Boot, C++, Python Love solving: DSA problems (especially in Java) 🏆 I’m also a: ✅ Top Voice on LinkedIn, recognized for consistently creating high-impact content for the dev community ✅ 2x Microsoft Azure Certified ✅ 1x Databricks Certified ✅ 1x GitHub Certified Developer 📬 I run a weekly newsletter called \"The Code Report\" where I share curated opportunities, learning resources, and insights from my dev journey — now trusted by 4,000+ subscribers. 🧑‍🏫 I also actively mentor students and early-stage professionals via Topmate, helping them with Android, DSA, career growth, and cracking tech interviews. Outside work, you’ll find me: 🎧 Vibing to hip-hop & rap 📈 Keeping up with economic trends and market behavior ✍️ Or writing about tech and opportunities to help others grow 📍Thanks for stopping by! If you ever want to talk Android, DSA, newsletters, or just good music, feel free to connect. And if you know of any exciting opportunities where I can add value, my DMs are always open. 😄"
+            - list [ref=e205]:
+              - listitem [ref=e206]:
+                - generic [ref=e208]:
+                  - img "Top skills" [ref=e213]
+                  - generic [ref=e217]:
+                    - generic [ref=e221]:
+                      - generic [ref=e222]: Top skills
+                      - generic [ref=e223]: Top skills
+                    - generic [ref=e226]:
+                      - generic [ref=e227]: Android • Android Jetpack • Hilt • Kotlin • Kotlin MultiPlatform
+                      - generic [ref=e228]: Android • Android Jetpack • Hilt • Kotlin • Kotlin MultiPlatform
+                  - link "Show top skills" [ref=e232] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/shubham-0707/overlay/top-skills-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                    - img [ref=e234]
+          - generic [ref=e236]:
+            - heading "Services" [level=2] [ref=e241]:
+              - generic [ref=e242]: Services
+              - generic [ref=e243]: Services
+            - generic [ref=e244]:
+              - list [ref=e245]:
+                - listitem [ref=e246]:
+                  - list [ref=e248]:
+                    - listitem [ref=e249]:
+                      - generic [ref=e253]:
+                        - strong [ref=e255]: Android Development • Interview Preparation • Resume Review
+                        - strong [ref=e257]: Android Development • Interview Preparation • Resume Review
+                    - listitem [ref=e258]:
+                      - link "Request services" [ref=e261] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/shubham-0707/opportunities/services/request-proposal?servicePageVanityName=22842934372932bbb1
+                        - generic [ref=e262]: Request services
+              - link "Show all services" [ref=e266] [cursor=pointer]:
+                - /url: https://www.linkedin.com/services/page/22842934372932bbb1
+                - generic [ref=e267]: Show all services
+                - img [ref=e269]
+          - generic [ref=e271]:
+            - heading "Featured" [level=2] [ref=e276]:
+              - generic [ref=e277]: Featured
+              - generic [ref=e278]: Featured
+            - generic [ref=e280]:
+              - list [ref=e282]:
+                - listitem [ref=e283]:
+                  - generic [ref=e286]:
+                    - link "Document" [ref=e287] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1770232332441/single-media-viewer?type=DOCUMENT&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e289]:
+                        - generic [ref=e290]: Document
+                        - generic [ref=e291]: Document
+                    - link "Image for Resume Resume Hi there, Please consider this as my latest resume. Feel free to reach out if you come across any opportunity that might be a good fit for me." [ref=e292] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1770232332441/single-media-viewer?type=DOCUMENT&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e293]:
+                        - generic [ref=e294]:
+                          - img [ref=e295]:
+                            - img [ref=e296]
+                          - img "Image for Resume" [ref=e298]
+                        - generic [ref=e299]:
+                          - generic [ref=e304]:
+                            - generic [ref=e305]: Resume
+                            - generic [ref=e306]: Resume
+                          - generic [ref=e310]:
+                            - generic [ref=e311]: Hi there, Please consider this as my latest resume. Feel free to reach out if you come across any opportunity that might be a good fit for me.
+                            - generic [ref=e312]: Hi there, Please consider this as my latest resume. Feel free to reach out if you come across any opportunity that might be a good fit for me.
+                - listitem [ref=e313]:
+                  - generic [ref=e316]:
+                    - link "Link" [ref=e317] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1773757265864/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e319]:
+                        - generic [ref=e320]: Link
+                        - generic [ref=e321]: Link
+                    - link "Shubham Singh (@shubham0707) | Topmate topmate.io This is my TopMate account, please schedule calls on topmate with me for any kind of help you need in your career." [ref=e322] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1773757265864/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e323]:
+                        - img [ref=e325]:
+                          - img [ref=e326]
+                        - generic [ref=e328]:
+                          - generic [ref=e329]:
+                            - generic [ref=e333]:
+                              - generic [ref=e334]: Shubham Singh (@shubham0707) | Topmate
+                              - generic [ref=e335]: Shubham Singh (@shubham0707) | Topmate
+                            - generic [ref=e336]:
+                              - generic [ref=e337]: topmate.io
+                              - generic [ref=e338]: topmate.io
+                          - generic [ref=e342]:
+                            - generic [ref=e343]: This is my TopMate account, please schedule calls on topmate with me for any kind of help you need in your career.
+                            - generic [ref=e344]: This is my TopMate account, please schedule calls on topmate with me for any kind of help you need in your career.
+                - listitem [ref=e345]:
+                  - generic [ref=e348]:
+                    - link "Newsletter" [ref=e349] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/newsletters/7197864242228678656
+                      - generic [ref=e351]:
+                        - generic [ref=e352]: Newsletter
+                        - generic [ref=e353]: Newsletter
+                    - generic [ref=e355]:
+                      - 'link "Image for The Code Report The Code Report Published weekly · 4,647 subscribers Untangle the code: News, insights & dev drama." [ref=e356] [cursor=pointer]':
+                        - /url: https://www.linkedin.com/newsletters/7197864242228678656
+                        - generic [ref=e357]:
+                          - img [ref=e358]
+                          - img "Image for The Code Report" [ref=e359]
+                        - heading "The Code Report" [level=3] [ref=e360]:
+                          - generic [ref=e361]: The Code Report
+                          - generic [ref=e362]: The Code Report
+                        - paragraph [ref=e363]:
+                          - generic [ref=e364]: Published weekly · 4,647 subscribers
+                          - generic [ref=e365]: Published weekly · 4,647 subscribers
+                        - generic [ref=e369]:
+                          - generic [ref=e370]: "Untangle the code: News, insights & dev drama."
+                          - generic [ref=e371]: "Untangle the code: News, insights & dev drama."
+                      - button "Subscribe to The Code Report" [ref=e374] [cursor=pointer]:
+                        - img [ref=e375]
+                        - generic [ref=e377]: Subscribe
+                - listitem [ref=e378]:
+                  - generic [ref=e381]:
+                    - link "Link" [ref=e382] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1635514672758/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e384]:
+                        - generic [ref=e385]: Link
+                        - generic [ref=e386]: Link
+                    - link "Github GitHub This is the link to my GitHub profile. You can find all the projects there that I made till now." [ref=e387] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1635514672758/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e388]:
+                        - img [ref=e390]:
+                          - img [ref=e391]
+                        - generic [ref=e393]:
+                          - generic [ref=e394]:
+                            - generic [ref=e398]:
+                              - generic [ref=e399]: Github
+                              - generic [ref=e400]: Github
+                            - generic [ref=e401]:
+                              - generic [ref=e402]: GitHub
+                              - generic [ref=e403]: GitHub
+                          - generic [ref=e407]:
+                            - generic [ref=e408]: This is the link to my GitHub profile. You can find all the projects there that I made till now.
+                            - generic [ref=e409]: This is the link to my GitHub profile. You can find all the projects there that I made till now.
+                - listitem [ref=e410]:
+                  - generic [ref=e413]:
+                    - link "Link" [ref=e414] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1635514676222/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e416]:
+                        - generic [ref=e417]: Link
+                        - generic [ref=e418]: Link
+                    - link "Leetcode LeetCode This is the link to my leetcode profile." [ref=e419] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1635514676222/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                      - generic [ref=e420]:
+                        - img [ref=e422]:
+                          - img [ref=e423]
+                        - generic [ref=e425]:
+                          - generic [ref=e426]:
+                            - generic [ref=e430]:
+                              - generic [ref=e431]: Leetcode
+                              - generic [ref=e432]: Leetcode
+                            - generic [ref=e433]:
+                              - generic [ref=e434]: LeetCode
+                              - generic [ref=e435]: LeetCode
+                          - generic [ref=e439]:
+                            - generic [ref=e440]: This is the link to my leetcode profile.
+                            - generic [ref=e441]: This is the link to my leetcode profile.
+              - button "Navigate to the next item" [ref=e442] [cursor=pointer]:
+                - img [ref=e443]
+          - generic [ref=e447]:
+            - generic [ref=e450]:
+              - generic [ref=e451]:
+                - heading "Activity" [level=2] [ref=e452]:
+                  - generic [ref=e453]: Activity
+                  - generic [ref=e454]: Activity
+                - paragraph [ref=e455]:
+                  - generic [ref=e456]: 13,697 followers
+                  - generic [ref=e457]: 13,697 followers
+              - button "Follow Shubham Singh" [ref=e460] [cursor=pointer]:
+                - img [ref=e461]
+                - generic [ref=e463]: Follow
+            - group "Select type of recent activity" [ref=e466]:
+              - button "Posts" [pressed] [ref=e467] [cursor=pointer]:
+                - generic [ref=e468]: Posts
+              - button "Comments" [ref=e469] [cursor=pointer]:
+                - generic [ref=e470]: Comments
+              - button "Videos" [ref=e471] [cursor=pointer]:
+                - generic [ref=e472]: Videos
+              - button "Images" [ref=e473] [cursor=pointer]:
+                - generic [ref=e474]: Images
+              - button "Newsletter" [ref=e475] [cursor=pointer]:
+                - generic [ref=e476]: Newsletter
+            - generic [ref=e480]:
+              - generic [ref=e481]: Loaded 9 Posts posts
+              - generic [ref=e482]:
+                - list [ref=e486]:
+                  - listitem [ref=e487]:
+                    - article [ref=e491]:
+                      - generic [ref=e494]:
+                        - generic [ref=e496]:
+                          - link "Shubham’s profile photo" [ref=e497] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/in/shubham-0707?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                            - img "Shubham’s profile photo" [ref=e500]
+                          - generic [ref=e501]: Shubham Singh reposted this
+                        - button "Open control menu for post by Shubham Singh" [ref=e504] [cursor=pointer]:
+                          - img [ref=e505]
+                        - generic [ref=e508]:
+                          - link "View Shubham Singh’s graphic link" [ref=e509] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/in/shubham-0707?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                            - img "View Shubham Singh’s graphic link" [ref=e513]
+                          - generic [ref=e514]:
+                            - 'link "View: Shubham Singh Premium • 3rd+ SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate" [ref=e515] [cursor=pointer]':
+                              - /url: https://www.linkedin.com/in/shubham-0707?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                              - generic [ref=e516]:
+                                - generic [ref=e518]:
+                                  - generic [ref=e519]: Shubham Singh
+                                  - generic [ref=e520]: Shubham Singh
+                                - generic [ref=e521]:
+                                  - generic [ref=e522]:
+                                    - img [ref=e523]:
+                                      - img [ref=e524]
+                                    - text: • 3rd+
+                                  - generic [ref=e526]: Premium • 3rd+
+                              - generic [ref=e527]:
+                                - generic [ref=e528]: SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate
+                                - generic [ref=e529]: SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate
+                            - generic [ref=e530]:
+                              - generic [ref=e531]:
+                                - text: 1h •
+                                - img [ref=e534]
+                              - generic [ref=e536]: 1 hour ago • Visible to anyone on or off LinkedIn
+                        - generic [ref=e537]:
+                          - link [ref=e539] [cursor=pointer]:
+                            - /url: /feed/update/urn:li:activity:7461063573000105984/
+                            - generic [ref=e540]:
+                              - generic [ref=e543]:
+                                - text: I just got back from Pune after a 7 days work trip ! 💢
+                                - text: And somewhere between the clean roads and the suspiciously smooth auto rides, I started comparing because after 3 years in Bengaluru, you can't help it.
+                                - text: Pune is clean. Like, genuinely clean. The kind of clean that makes you look around and wonder why your city can't do this. The infrastructure is solid too wider roads, better planning, feels like someone actually sat down and thought about it before laying the first brick.
+                                - text: And the traffic? I was reaching places on time. 😍
+                                - text: Coming from Bengaluru where 2 hours for 10 km is just Tuesday, Pune's roads felt almost fictional. I kept checking if I had taken a wrong turn somewhere.
+                                - text: Nope. Just... no traffic. Wild concept. 😂
+                                - text: But then something happened that stuck with me.
+                                - text: An auto driver picked us up via
+                                - link "Rapido" [ref=e544]:
+                                  - /url: https://www.linkedin.com/company/rapido-bike/
+                                  - generic [ref=e546]: Rapido
+                                - text: ", drove for a bit, and just dropped us mid-way. No reason. No warning. Just done with us, I guess."
+                                - text: And I sat there thinking in 3 years of Bengaluru, this has never happened to me. Not once. No road rage. No bad encounter. Nothing.
+                                - text: That's when I realised, Bengaluru's real superpower isn't its startups or its weather or its craft coffee. It's its people. Warm, grounded, and quietly decent in a way you only notice when it's missing.
+                                - text: The tech culture here is something else too. You walk into a random café and someone at the next table is pitching their seed round. You attend a weekend meetup and leave with three new ideas and one potential collaborator. Pune has a tech scene but Bengaluru is the tech scene.
+                                - text: "So here's my honest take after 7 days away:"
+                                - text: Pune is a beautiful city. Clean, peaceful, easy to live in. If you want to slow down and breathe, go to Pune. Genuinely.
+                                - text: But if you're ambitious? If you're building something? If you need to be around people who are obsessed with growth the same way you are?
+                                - text: There's only one city for that. And I'm glad I'm back in it. 😄
+                                - text: Pune or Bengaluru, which one's your city? Drop it below in comments...👇
+                                - link "hashtag pune" [ref=e547]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23pune&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e548]: hashtag
+                                  - generic [ref=e549]: "#pune"
+                                - link "hashtag bengaluru" [ref=e550]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23bengaluru&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e551]: hashtag
+                                  - generic [ref=e552]: "#bengaluru"
+                                - link "hashtag worktrip" [ref=e553]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23worktrip&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e554]: hashtag
+                                  - generic [ref=e555]: "#worktrip"
+                                - link "hashtag phonepe" [ref=e556]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23phonepe&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e557]: hashtag
+                                  - generic [ref=e558]: "#phonepe"
+                                - link "hashtag tech" [ref=e559]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23tech&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e560]: hashtag
+                                  - generic [ref=e561]: "#tech"
+                                - link "hashtag traffic" [ref=e562]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23traffic&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e563]: hashtag
+                                  - generic [ref=e564]: "#traffic"
+                              - link "see more, visually reveals content which is already detected by screen readers" [ref=e565]:
+                                - generic [ref=e566]: …more
+                          - generic [ref=e568]:
+                            - generic [ref=e569]:
+                              - button "Activate to view larger image, No alternative text description for this image" [ref=e570] [cursor=pointer]:
+                                - generic [ref=e571]: Activate to view larger image,
+                                - img "No alternative text description for this image" [ref=e575]
+                              - generic [ref=e576]: 1/6
+                            - generic [ref=e577]: Activate to view larger image,
+                        - generic [ref=e578]:
+                          - list [ref=e582]:
+                            - listitem [ref=e583]:
+                              - link "25 reactions" [ref=e584] [cursor=pointer]:
+                                - img "like" [ref=e585]
+                                - img "love" [ref=e586]
+                                - img "insightful" [ref=e587]
+                                - generic [ref=e588]: "25"
+                              - text: ·
+                            - listitem [ref=e589]:
+                              - list [ref=e590]:
+                                - listitem [ref=e591]:
+                                  - link "1 repost of Shubham Singh’s post" [ref=e592] [cursor=pointer]:
+                                    - generic [ref=e593]: 1 repost
+                          - generic [ref=e594]:
+                            - generic [ref=e595]:
+                              - button "React Like" [ref=e596] [cursor=pointer]:
+                                - img [ref=e599]
+                              - button "Open reactions menu":
+                                - img [ref=e602] [cursor=pointer]
+                            - link "Comment" [ref=e606] [cursor=pointer]:
+                              - img [ref=e607]
+                            - button "Repost" [ref=e610] [cursor=pointer]:
+                              - img [ref=e611]
+                            - button "Send in a private message" [ref=e615] [cursor=pointer]:
+                              - img [ref=e616]
+                  - listitem [ref=e618]:
+                    - article [ref=e622]:
+                      - generic [ref=e625]:
+                        - generic [ref=e627]:
+                          - link "View Shubham Singh’s graphic link" [ref=e628] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/in/shubham-0707?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                            - img "View Shubham Singh’s graphic link" [ref=e632]
+                          - generic [ref=e633]:
+                            - 'link "View: Shubham Singh Premium • 3rd+ SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate" [ref=e634] [cursor=pointer]':
+                              - /url: https://www.linkedin.com/in/shubham-0707?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                              - generic [ref=e635]:
+                                - generic [ref=e637]:
+                                  - generic [ref=e638]: Shubham Singh
+                                  - generic [ref=e639]: Shubham Singh
+                                - generic [ref=e640]:
+                                  - generic [ref=e641]:
+                                    - img [ref=e642]:
+                                      - img [ref=e643]
+                                    - text: • 3rd+
+                                  - generic [ref=e645]: Premium • 3rd+
+                              - generic [ref=e646]:
+                                - generic [ref=e647]: SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate
+                                - generic [ref=e648]: SDE (Android) @ PhonePe | Followed by 13K+ curious minds | 4K+ Readers @ The Code Report 📬 | Ex-InMobi (Glance) | Mentor @ Topmate | Kotlin • Android • DSA | Open to collaborate
+                            - generic [ref=e649]:
+                              - generic [ref=e650]:
+                                - text: 1h •
+                                - img [ref=e653]
+                              - generic [ref=e655]: 1 hour ago • Visible to anyone on or off LinkedIn
+                        - button "Open control menu for post by Shubham Singh" [ref=e658] [cursor=pointer]:
+                          - img [ref=e659]
+                        - generic [ref=e661]:
+                          - link [ref=e663] [cursor=pointer]:
+                            - /url: /feed/update/urn:li:activity:7461055313182519296/
+                            - generic [ref=e664]:
+                              - generic [ref=e667]:
+                                - text: I just got back from Pune after a 7 days work trip ! 💢
+                                - text: And somewhere between the clean roads and the suspiciously smooth auto rides, I started comparing because after 3 years in Bengaluru, you can't help it.
+                                - text: Pune is clean. Like, genuinely clean. The kind of clean that makes you look around and wonder why your city can't do this. The infrastructure is solid too wider roads, better planning, feels like someone actually sat down and thought about it before laying the first brick.
+                                - text: And the traffic? I was reaching places on time. 😍
+                                - text: Coming from Bengaluru where 2 hours for 10 km is just Tuesday, Pune's roads felt almost fictional. I kept checking if I had taken a wrong turn somewhere.
+                                - text: Nope. Just... no traffic. Wild concept. 😂
+                                - text: But then something happened that stuck with me.
+                                - text: An auto driver picked us up via
+                                - link "Rapido" [ref=e668]:
+                                  - /url: https://www.linkedin.com/company/rapido-bike/
+                                  - generic [ref=e670]: Rapido
+                                - text: ", drove for a bit, and just dropped us mid-way. No reason. No warning. Just done with us, I guess."
+                                - text: And I sat there thinking in 3 years of Bengaluru, this has never happened to me. Not once. No road rage. No bad encounter. Nothing.
+                                - text: That's when I realised, Bengaluru's real superpower isn't its startups or its weather or its craft coffee. It's its people. Warm, grounded, and quietly decent in a way you only notice when it's missing.
+                                - text: The tech culture here is something else too. You walk into a random café and someone at the next table is pitching their seed round. You attend a weekend meetup and leave with three new ideas and one potential collaborator. Pune has a tech scene but Bengaluru is the tech scene.
+                                - text: "So here's my honest take after 7 days away:"
+                                - text: Pune is a beautiful city. Clean, peaceful, easy to live in. If you want to slow down and breathe, go to Pune. Genuinely.
+                                - text: But if you're ambitious? If you're building something? If you need to be around people who are obsessed with growth the same way you are?
+                                - text: There's only one city for that. And I'm glad I'm back in it. 😄
+                                - text: Pune or Bengaluru, which one's your city? Drop it below in comments...👇
+                                - link "hashtag pune" [ref=e671]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23pune&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e672]: hashtag
+                                  - generic [ref=e673]: "#pune"
+                                - link "hashtag bengaluru" [ref=e674]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23bengaluru&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e675]: hashtag
+                                  - generic [ref=e676]: "#bengaluru"
+                                - link "hashtag worktrip" [ref=e677]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23worktrip&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e678]: hashtag
+                                  - generic [ref=e679]: "#worktrip"
+                                - link "hashtag phonepe" [ref=e680]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23phonepe&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e681]: hashtag
+                                  - generic [ref=e682]: "#phonepe"
+                                - link "hashtag tech" [ref=e683]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23tech&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e684]: hashtag
+                                  - generic [ref=e685]: "#tech"
+                                - link "hashtag traffic" [ref=e686]:
+                                  - /url: https://www.linkedin.com/search/results/all/?keywords=%23traffic&origin=HASH_TAG_FROM_FEED
+                                  - generic [ref=e687]: hashtag
+                                  - generic [ref=e688]: "#traffic"
+                              - link "see more, visually reveals content which is already detected by screen readers" [ref=e689]:
+                                - generic [ref=e690]: …more
+                          - generic [ref=e692]:
+                            - generic [ref=e693]:
+                              - button "Activate to view larger image, No alternative text description for this image" [ref=e694] [cursor=pointer]:
+                                - generic [ref=e695]: Activate to view larger image,
+                                - img "No alternative text description for this image" [ref=e699]
+                              - generic [ref=e700]: 1/6
+                            - generic [ref=e701]: Activate to view larger image,
+                        - generic [ref=e702]:
+                          - list [ref=e706]:
+                            - listitem [ref=e707]:
+                              - link "25 reactions" [ref=e708] [cursor=pointer]:
+                                - img "like" [ref=e709]
+                                - img "love" [ref=e710]
+                                - img "insightful" [ref=e711]
+                                - generic [ref=e712]: "25"
+                              - text: ·
+                            - listitem [ref=e713]:
+                              - list [ref=e714]:
+                                - listitem [ref=e715]:
+                                  - link "1 repost of Shubham Singh’s post" [ref=e716] [cursor=pointer]:
+                                    - generic [ref=e717]: 1 repost
+                          - generic [ref=e718]:
+                            - generic [ref=e719]:
+                              - button "React Like" [ref=e720] [cursor=pointer]:
+                                - img [ref=e723]
+                              - button "Open reactions menu":
+                                - img [ref=e726] [cursor=pointer]
+                            - link "Comment" [ref=e730] [cursor=pointer]:
+                              - img [ref=e731]
+                            - button "Repost" [ref=e734] [cursor=pointer]:
+                              - img [ref=e735]
+                            - button "Send in a private message" [ref=e739] [cursor=pointer]:
+                              - img [ref=e740]
+                  - listitem [ref=e742]
+                  - listitem [ref=e744]
+                  - listitem [ref=e746]
+                  - listitem [ref=e748]
+                  - listitem [ref=e750]
+                  - listitem [ref=e752]
+                  - listitem [ref=e754]
+                - button "Navigate to next update" [ref=e757] [cursor=pointer]:
+                  - img [ref=e758]
+            - link "Show all posts" [ref=e762] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/shubham-0707/recent-activity/all/
+              - img [ref=e763]
+              - generic [ref=e765]: Show all posts
+          - generic [ref=e766]:
+            - heading "Experience" [level=2] [ref=e771]:
+              - generic [ref=e772]: Experience
+              - generic [ref=e773]: Experience
+            - generic [ref=e774]:
+              - list [ref=e775]:
+                - listitem [ref=e776]:
+                  - generic [ref=e777]:
+                    - link "PhonePe logo" [ref=e779] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/10479149/
+                      - img "PhonePe logo" [ref=e782]
+                    - generic [ref=e783]:
+                      - link "Software Development Engineer PhonePe · Full-time Jun 2025 to Present · 1 yr Bangalore Urban · On-site" [ref=e785] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/10479149/
+                        - generic [ref=e789]:
+                          - generic [ref=e790]: Software Development Engineer
+                          - generic [ref=e791]: Software Development Engineer
+                        - generic [ref=e792]:
+                          - generic [ref=e793]: PhonePe · Full-time
+                          - generic [ref=e794]: PhonePe · Full-time
+                        - generic [ref=e795]:
+                          - generic [ref=e796]: Jun 2025 - Present · 1 yr
+                          - generic [ref=e797]: Jun 2025 to Present · 1 yr
+                        - generic [ref=e798]:
+                          - generic [ref=e799]: Bangalore Urban · On-site
+                          - generic [ref=e800]: Bangalore Urban · On-site
+                      - list [ref=e802]:
+                        - listitem [ref=e803]:
+                          - generic [ref=e808]:
+                            - generic [ref=e809]:
+                              - img [ref=e811]
+                              - text: helped me get this job
+                            - generic [ref=e813]: LinkedIn helped me get this job
+                - listitem [ref=e814]:
+                  - generic [ref=e815]:
+                    - link "topmate.io logo" [ref=e817] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/79703243/
+                      - img "topmate.io logo" [ref=e820]
+                    - generic [ref=e821]:
+                      - link "topmate.io 1 yr 11 mos Bengaluru, Karnataka, India · Remote LinkedIn helped me get this job" [ref=e823] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/79703243/
+                        - generic [ref=e827]:
+                          - generic [ref=e828]: topmate.io
+                          - generic [ref=e829]: topmate.io
+                        - generic [ref=e830]:
+                          - generic [ref=e831]: 1 yr 11 mos
+                          - generic [ref=e832]: 1 yr 11 mos
+                        - generic [ref=e833]:
+                          - generic [ref=e834]: Bengaluru, Karnataka, India · Remote
+                          - generic [ref=e835]: Bengaluru, Karnataka, India · Remote
+                        - generic [ref=e836]:
+                          - generic [ref=e837]:
+                            - img [ref=e839]
+                            - text: helped me get this job
+                          - generic [ref=e841]: LinkedIn helped me get this job
+                      - list [ref=e843]:
+                        - listitem [ref=e844]:
+                          - generic [ref=e847]:
+                            - link "Software Engineering Evangelist Full-time May 2025 to Present · 1 yr 1 mo" [ref=e849] [cursor=pointer]:
+                              - /url: https://www.linkedin.com/company/79703243/
+                              - generic [ref=e853]:
+                                - generic [ref=e854]: Software Engineering Evangelist
+                                - generic [ref=e855]: Software Engineering Evangelist
+                              - generic [ref=e856]:
+                                - generic [ref=e857]: Full-time
+                                - generic [ref=e858]: Full-time
+                              - generic [ref=e859]:
+                                - generic [ref=e860]: May 2025 - Present · 1 yr 1 mo
+                                - generic [ref=e861]: May 2025 to Present · 1 yr 1 mo
+                            - list [ref=e863]:
+                              - listitem [ref=e864]:
+                                - list [ref=e866]:
+                                  - listitem [ref=e867]:
+                                    - generic [ref=e871]:
+                                      - generic [ref=e872]:
+                                        - text: "As a Software Engineering Evangelist at Topmate.io, I: -> Champion the value of 1:1 mentorship by guiding aspiring developers and early-career engineers."
+                                        - text: "-> Create and share high-quality technical content around Android, DSA, and career growth. -> Help scale the Topmate community by actively promoting mentorship culture and meaningful career support. -> Enable mentees to navigate interviews, system design, and real-world development practices through personalized sessions."
+                                      - generic [ref=e874]: "As a Software Engineering Evangelist at Topmate.io, I: -> Champion the value of 1:1 mentorship by guiding aspiring developers and early-career engineers. -> Create and share high-quality technical content around Android, DSA, and career growth. -> Help scale the Topmate community by actively promoting mentorship culture and meaningful career support. -> Enable mentees to navigate interviews, system design, and real-world development practices through personalized sessions."
+                        - listitem [ref=e875]:
+                          - generic [ref=e878]:
+                            - link "Mentor Self-employed Jul 2024 to May 2025 · 11 mos" [ref=e880] [cursor=pointer]:
+                              - /url: https://www.linkedin.com/company/79703243/
+                              - generic [ref=e884]:
+                                - generic [ref=e885]: Mentor
+                                - generic [ref=e886]: Mentor
+                              - generic [ref=e887]:
+                                - generic [ref=e888]: Self-employed
+                                - generic [ref=e889]: Self-employed
+                              - generic [ref=e890]:
+                                - generic [ref=e891]: Jul 2024 - May 2025 · 11 mos
+                                - generic [ref=e892]: Jul 2024 to May 2025 · 11 mos
+                            - list [ref=e894]:
+                              - listitem [ref=e895]:
+                                - list [ref=e897]:
+                                  - listitem [ref=e898]:
+                                    - generic [ref=e902]:
+                                      - generic [ref=e903]:
+                                        - text: "As a Mentor at TopMate, I: -> empower individuals on their career paths through personalized guidance and expertise."
+                                        - text: "-> provide targeted mentorship, conduct mock interviews -> offer practical insights to help mentees excel in their professional journeys."
+                                      - generic [ref=e905]: "As a Mentor at TopMate, I: -> empower individuals on their career paths through personalized guidance and expertise. -> provide targeted mentorship, conduct mock interviews -> offer practical insights to help mentees excel in their professional journeys."
+                              - listitem [ref=e906]:
+                                - list [ref=e908]:
+                                  - listitem [ref=e909]:
+                                    - link "Mentoring" [ref=e911] [cursor=pointer]:
+                                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profilePosition:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,2436811956)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                      - list [ref=e913]:
+                                        - listitem [ref=e914]:
+                                          - img [ref=e916]
+                                      - strong [ref=e921]: Mentoring
+                              - listitem [ref=e922]:
+                                - list [ref=e924]:
+                                  - listitem [ref=e925]:
+                                    - link "Thumbnail for Topmate Page Topmate Page Connect with me 1:1 on Topmate by following the link" [ref=e926] [cursor=pointer]:
+                                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1721160203622/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                      - generic [ref=e927]:
+                                        - generic "Thumbnail for Topmate Page" [ref=e929]:
+                                          - figure [ref=e930]
+                                        - generic [ref=e931]:
+                                          - generic [ref=e932]:
+                                            - generic [ref=e933]: Topmate Page
+                                            - generic [ref=e934]: Topmate Page
+                                          - generic [ref=e938]:
+                                            - generic [ref=e939]: Connect with me 1:1 on Topmate by following the link
+                                            - generic [ref=e940]: Connect with me 1:1 on Topmate by following the link
+                - listitem [ref=e941]:
+                  - generic [ref=e942]:
+                    - link "Glance logo" [ref=e944] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/14377175/
+                      - img "Glance logo" [ref=e947]
+                    - generic [ref=e948]:
+                      - link "Glance 2 yrs 3 mos" [ref=e950] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/14377175/
+                        - generic [ref=e954]:
+                          - generic [ref=e955]: Glance
+                          - generic [ref=e956]: Glance
+                        - generic [ref=e957]:
+                          - generic [ref=e958]: 2 yrs 3 mos
+                          - generic [ref=e959]: 2 yrs 3 mos
+                      - list [ref=e961]:
+                        - listitem [ref=e962]:
+                          - generic [ref=e965]:
+                            - link "SDE-1 Full-time Oct 2023 to Jun 2025 · 1 yr 9 mos Bengaluru, Karnataka, India · On-site" [ref=e967] [cursor=pointer]:
+                              - /url: https://www.linkedin.com/company/14377175/
+                              - generic [ref=e971]:
+                                - generic [ref=e972]: SDE-1
+                                - generic [ref=e973]: SDE-1
+                              - generic [ref=e974]:
+                                - generic [ref=e975]: Full-time
+                                - generic [ref=e976]: Full-time
+                              - generic [ref=e977]:
+                                - generic [ref=e978]: Oct 2023 - Jun 2025 · 1 yr 9 mos
+                                - generic [ref=e979]: Oct 2023 to Jun 2025 · 1 yr 9 mos
+                              - generic [ref=e980]:
+                                - generic [ref=e981]: Bengaluru, Karnataka, India · On-site
+                                - generic [ref=e982]: Bengaluru, Karnataka, India · On-site
+                            - list [ref=e984]:
+                              - listitem [ref=e985]:
+                                - list [ref=e987]:
+                                  - listitem [ref=e988]:
+                                    - generic [ref=e992]:
+                                      - generic [ref=e993]: "High-Impact Ownership & Leadership: -> Architected and shipped 2 major SDKs (HUB and Spaces) from scratch, handling onboarding flows, session management, deep linking, and analytics. Led critical platform migrations: → Kotlin 1.9 → 2.0 → KAPT → KSP → ExoPlayer2 → Media3 → SenseTime v8.3.0 → v9.3.1 (AR stack) Built AI-powered content creation features: → MoodBoard → Story About Screen → Video processing pipeline using repository pattern & DI Spearheaded Live streaming infra upgrades: → PreLive setup → Live End Card revamp → Dual Camera support → Creator widgets & WiFi-meter Authentication System Revamp: → Device ID logic, token lifecycle management, abstract account authenticator. -> Owned the whole of the authentication and Google login flow for the Glance AI app. Implemented observability tooling: → Sentry integration → API failure logging → Performance tracking for image load failures -> Delivered UI/UX features like dynamic island bottom sheets and complex collection detail pages. 📈 Technical Impact: 326+ PRs, 30+ major features, 75+ critical bugs resolved -> Established PR templates, Kotlin DSL migration, and CI quality gates -> Mentored peers, drove architecture discussions, and ensured high code quality"
+                                      - generic [ref=e994]: "High-Impact Ownership & Leadership: -> Architected and shipped 2 major SDKs (HUB and Spaces) from scratch, handling onboarding flows, session management, deep linking, and analytics. Led critical platform migrations: → Kotlin 1.9 → 2.0 → KAPT → KSP → ExoPlayer2 → Media3 → SenseTime v8.3.0 → v9.3.1 (AR stack) Built AI-powered content creation features: → MoodBoard → Story About Screen → Video processing pipeline using repository pattern & DI Spearheaded Live streaming infra upgrades: → PreLive setup → Live End Card revamp → Dual Camera support → Creator widgets & WiFi-meter Authentication System Revamp: → Device ID logic, token lifecycle management, abstract account authenticator. -> Owned the whole of the authentication and Google login flow for the Glance AI app. Implemented observability tooling: → Sentry integration → API failure logging → Performance tracking for image load failures -> Delivered UI/UX features like dynamic island bottom sheets and complex collection detail pages. 📈 Technical Impact: 326+ PRs, 30+ major features, 75+ critical bugs resolved -> Established PR templates, Kotlin DSL migration, and CI quality gates -> Mentored peers, drove architecture discussions, and ensured high code quality"
+                              - listitem [ref=e995]:
+                                - list [ref=e997]:
+                                  - listitem [ref=e998]:
+                                    - link "Model-view-viewmodel (MVVM), Kotlin and +8 skills" [ref=e1000] [cursor=pointer]:
+                                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profilePosition:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,2272837277)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                      - list [ref=e1002]:
+                                        - listitem [ref=e1003]:
+                                          - img [ref=e1005]
+                                      - strong [ref=e1010]: Model-view-viewmodel (MVVM), Kotlin and +8 skills
+                              - listitem [ref=e1011]:
+                                - list [ref=e1013]:
+                                  - listitem [ref=e1014]:
+                                    - generic [ref=e1016]:
+                                      - link "Thumbnail for Glance AI – Shop with AI - Apps on Google Play" [ref=e1017] [cursor=pointer]:
+                                        - /url: https://www.linkedin.com/in/shubham-0707/overlay/experience/2272837277/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1750514422016&type=LINK
+                                        - figure [ref=e1018]
+                                      - link "Thumbnail for avengers_award.pdf" [ref=e1019] [cursor=pointer]:
+                                        - /url: https://www.linkedin.com/in/shubham-0707/overlay/experience/2272837277/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1731865956460&type=DOCUMENT
+                                        - figure [ref=e1020]
+                                      - link "Thumbnail for rising_star_certificate.pdf" [ref=e1021] [cursor=pointer]:
+                                        - /url: https://www.linkedin.com/in/shubham-0707/overlay/experience/2272837277/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1716569864033&type=DOCUMENT
+                                        - figure [ref=e1022]
+                        - listitem [ref=e1023]:
+                          - generic [ref=e1026]:
+                            - link "SDE-Intern Internship Apr 2023 to Oct 2023 · 7 mos Bangalore Urban, Karnataka, India · Hybrid" [ref=e1028] [cursor=pointer]:
+                              - /url: https://www.linkedin.com/company/14377175/
+                              - generic [ref=e1032]:
+                                - generic [ref=e1033]: SDE-Intern
+                                - generic [ref=e1034]: SDE-Intern
+                              - generic [ref=e1035]:
+                                - generic [ref=e1036]: Internship
+                                - generic [ref=e1037]: Internship
+                              - generic [ref=e1038]:
+                                - generic [ref=e1039]: Apr 2023 - Oct 2023 · 7 mos
+                                - generic [ref=e1040]: Apr 2023 to Oct 2023 · 7 mos
+                              - generic [ref=e1041]:
+                                - generic [ref=e1042]: Bangalore Urban, Karnataka, India · Hybrid
+                                - generic [ref=e1043]: Bangalore Urban, Karnataka, India · Hybrid
+                            - list [ref=e1045]:
+                              - listitem [ref=e1046]:
+                                - list [ref=e1048]:
+                                  - listitem [ref=e1049]:
+                                    - generic [ref=e1053]:
+                                      - generic [ref=e1054]:
+                                        - text: "As a SDE-Intern in Android at Glance, I: -> Developed UI components and feature screens using Jetpack Compose."
+                                        - text: "-> Integrated BuzzNavigator for deep linking and internal navigation flows. -> Added partner-specific flags and config support to the existing SDK structure. -> Contributed to analytics tracking and basic session management. -> Worked on image loading optimizations and coroutine refactoring in ViewModels. -> Assisted in implementing feedback UI systems and product tile components."
+                                      - generic [ref=e1056]: "As a SDE-Intern in Android at Glance, I: -> Developed UI components and feature screens using Jetpack Compose. -> Integrated BuzzNavigator for deep linking and internal navigation flows. -> Added partner-specific flags and config support to the existing SDK structure. -> Contributed to analytics tracking and basic session management. -> Worked on image loading optimizations and coroutine refactoring in ViewModels. -> Assisted in implementing feedback UI systems and product tile components."
+                              - listitem [ref=e1057]:
+                                - list [ref=e1059]:
+                                  - listitem [ref=e1060]:
+                                    - link "OpenGL ES, Model-view-viewmodel (MVVM) and +10 skills" [ref=e1062] [cursor=pointer]:
+                                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profilePosition:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,2159208438)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                      - list [ref=e1064]:
+                                        - listitem [ref=e1065]:
+                                          - img [ref=e1067]
+                                      - strong [ref=e1072]: OpenGL ES, Model-view-viewmodel (MVVM) and +10 skills
+                              - listitem [ref=e1073]:
+                                - list [ref=e1075]:
+                                  - listitem [ref=e1076]:
+                                    - link "Thumbnail for Roposo App Roposo App -> In Glance, I am working here as an Android Developer for ROPOSO App. -> Developed many cool and exciting features for this app that will be rolled out to all in the near future with newer updates on the Play Store." [ref=e1077] [cursor=pointer]:
+                                      - /url: https://www.linkedin.com/in/shubham-0707/overlay/1635540214293/single-media-viewer?type=LINK&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                      - generic [ref=e1078]:
+                                        - generic "Thumbnail for Roposo App" [ref=e1080]:
+                                          - figure [ref=e1081]
+                                        - generic [ref=e1082]:
+                                          - generic [ref=e1083]:
+                                            - generic [ref=e1084]: Roposo App
+                                            - generic [ref=e1085]: Roposo App
+                                          - generic [ref=e1089]:
+                                            - generic [ref=e1090]: "-> In Glance, I am working here as an Android Developer for ROPOSO App. -> Developed many cool and exciting features for this app that will be rolled out to all in the near future with newer updates on the Play Store."
+                                            - generic [ref=e1091]: "-> In Glance, I am working here as an Android Developer for ROPOSO App. -> Developed many cool and exciting features for this app that will be rolled out to all in the near future with newer updates on the Play Store."
+                - listitem [ref=e1092]:
+                  - generic [ref=e1093]:
+                    - link "LogRocket logo" [ref=e1095] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/10821405/
+                      - img "LogRocket logo" [ref=e1098]
+                    - generic [ref=e1099]:
+                      - link "Content Advisory Board Member LogRocket · Freelance Oct 2023 to May 2025 · 1 yr 8 mos Remote · Remote" [ref=e1101] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/10821405/
+                        - generic [ref=e1105]:
+                          - generic [ref=e1106]: Content Advisory Board Member
+                          - generic [ref=e1107]: Content Advisory Board Member
+                        - generic [ref=e1108]:
+                          - generic [ref=e1109]: LogRocket · Freelance
+                          - generic [ref=e1110]: LogRocket · Freelance
+                        - generic [ref=e1111]:
+                          - generic [ref=e1112]: Oct 2023 - May 2025 · 1 yr 8 mos
+                          - generic [ref=e1113]: Oct 2023 to May 2025 · 1 yr 8 mos
+                        - generic [ref=e1114]:
+                          - generic [ref=e1115]: Remote · Remote
+                          - generic [ref=e1116]: Remote · Remote
+                      - list [ref=e1118]:
+                        - listitem [ref=e1119]:
+                          - list [ref=e1121]:
+                            - listitem [ref=e1122]:
+                              - generic [ref=e1126]:
+                                - generic [ref=e1127]:
+                                  - text: "-> While working as a Content Advisory Board Member I will be reviewing the articles that are published on their site at the end of each month."
+                                  - text: "-> I myself am a content writer and to pursue this hobby of mine continuously and simultaneously contributing somewhere I joined their team as a Content Advisory Board Member."
+                                - generic [ref=e1129]: "-> While working as a Content Advisory Board Member I will be reviewing the articles that are published on their site at the end of each month. -> I myself am a content writer and to pursue this hobby of mine continuously and simultaneously contributing somewhere I joined their team as a Content Advisory Board Member."
+                        - listitem [ref=e1130]:
+                          - list [ref=e1132]:
+                            - listitem [ref=e1133]:
+                              - link "Content Writing" [ref=e1135] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profilePosition:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,2275114220)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - list [ref=e1137]:
+                                  - listitem [ref=e1138]:
+                                    - img [ref=e1140]
+                                - strong [ref=e1145]: Content Writing
+                - listitem [ref=e1146]:
+                  - generic [ref=e1147]:
+                    - link "Celebal Technologies logo" [ref=e1149] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/27135632/
+                      - img "Celebal Technologies logo" [ref=e1152]
+                    - generic [ref=e1153]:
+                      - link "Jr. Associate (Big Data and EDW) Celebal Technologies · Internship Feb 2023 to Apr 2023 · 3 mos Noida, Uttar Pradesh, India · Remote" [ref=e1155] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/27135632/
+                        - generic [ref=e1159]:
+                          - generic [ref=e1160]: Jr. Associate (Big Data and EDW)
+                          - generic [ref=e1161]: Jr. Associate (Big Data and EDW)
+                        - generic [ref=e1162]:
+                          - generic [ref=e1163]: Celebal Technologies · Internship
+                          - generic [ref=e1164]: Celebal Technologies · Internship
+                        - generic [ref=e1165]:
+                          - generic [ref=e1166]: Feb 2023 - Apr 2023 · 3 mos
+                          - generic [ref=e1167]: Feb 2023 to Apr 2023 · 3 mos
+                        - generic [ref=e1168]:
+                          - generic [ref=e1169]: Noida, Uttar Pradesh, India · Remote
+                          - generic [ref=e1170]: Noida, Uttar Pradesh, India · Remote
+                      - list [ref=e1172]:
+                        - listitem [ref=e1173]:
+                          - list [ref=e1175]:
+                            - listitem [ref=e1176]:
+                              - generic [ref=e1180]:
+                                - generic [ref=e1181]: "As a Jr. Associate in Big Data and EDW, I: -> Cleared two very renowned certifications of Microsoft Azure named \"AZ-900\" and \"DP-900\" during the internship. -> Cleared \"Databricks Lakehouse Fundamentals Certification\" of Databricks during the internship. -> Worked on several tasks of web scraping using \"Selenium\" and \"BeautifulSoup\" and delivered on time. -> Also worked on a task of Data Warehousing using \"Azure Data Factory\" and delivered on time."
+                                - generic [ref=e1182]: "As a Jr. Associate in Big Data and EDW, I: -> Cleared two very renowned certifications of Microsoft Azure named \"AZ-900\" and \"DP-900\" during the internship. -> Cleared \"Databricks Lakehouse Fundamentals Certification\" of Databricks during the internship. -> Worked on several tasks of web scraping using \"Selenium\" and \"BeautifulSoup\" and delivered on time. -> Also worked on a task of Data Warehousing using \"Azure Data Factory\" and delivered on time."
+                        - listitem [ref=e1183]:
+                          - list [ref=e1185]:
+                            - listitem [ref=e1186]:
+                              - link "Python, Microsoft Azure and +3 skills" [ref=e1188] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profilePosition:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,2123261957)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - list [ref=e1190]:
+                                  - listitem [ref=e1191]:
+                                    - img [ref=e1193]
+                                - strong [ref=e1198]: Python, Microsoft Azure and +3 skills
+              - link "Show all 15 experiences" [ref=e1202] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/details/experience?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e1203]: Show all 15 experiences
+                - img [ref=e1205]
+          - generic [ref=e1207]:
+            - heading "Education" [level=2] [ref=e1212]:
+              - generic [ref=e1213]: Education
+              - generic [ref=e1214]: Education
+            - generic [ref=e1215]:
+              - list [ref=e1216]:
+                - listitem [ref=e1217]:
+                  - generic [ref=e1218]:
+                    - link "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e1220] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/69456783/
+                      - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e1223]
+                    - generic [ref=e1224]:
+                      - link "Dr. A.P.J. Abdul Kalam Technical University Bachelor of Technology - BTech, Computer Science and Engineering Jul 2019 - Jul 2023" [ref=e1226] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/69456783/
+                        - generic [ref=e1230]:
+                          - generic [ref=e1231]: Dr. A.P.J. Abdul Kalam Technical University
+                          - generic [ref=e1232]: Dr. A.P.J. Abdul Kalam Technical University
+                        - generic [ref=e1233]:
+                          - generic [ref=e1234]: Bachelor of Technology - BTech, Computer Science and Engineering
+                          - generic [ref=e1235]: Bachelor of Technology - BTech, Computer Science and Engineering
+                        - generic [ref=e1236]:
+                          - generic [ref=e1237]: Jul 2019 - Jul 2023
+                          - generic [ref=e1238]: Jul 2019 - Jul 2023
+                      - list [ref=e1240]:
+                        - listitem [ref=e1241]:
+                          - generic [ref=e1247]:
+                            - generic [ref=e1248]: "Grade: 8.71"
+                            - generic [ref=e1249]: "Grade: 8.71"
+                        - listitem [ref=e1250]:
+                          - generic [ref=e1256]:
+                            - generic [ref=e1257]: "Activities and societies: Computer Society of India, Public Speaking, Quizzes, Hackathons, Badminton"
+                            - generic [ref=e1258]: "Activities and societies: Computer Society of India, Public Speaking, Quizzes, Hackathons, Badminton"
+                        - listitem [ref=e1259]:
+                          - list [ref=e1261]:
+                            - listitem [ref=e1262]:
+                              - generic [ref=e1266]:
+                                - generic [ref=e1267]:
+                                  - text: "1st semester: 9.11 2nd semester: 9.15"
+                                  - text: "3rd semester: 8 4th semester: 8.95 5th semester: 8.5 6th semester: 8.86 7th semester: 8.5 8th semester: 8.67 Overall CGPA: 8.71 Overall Percentage: 8.71 * 10 = 87.1%"
+                                - generic [ref=e1269]: "1st semester: 9.11 2nd semester: 9.15 3rd semester: 8 4th semester: 8.95 5th semester: 8.5 6th semester: 8.86 7th semester: 8.5 8th semester: 8.67 Overall CGPA: 8.71 Overall Percentage: 8.71 * 10 = 87.1%"
+                        - listitem [ref=e1270]:
+                          - list [ref=e1272]:
+                            - listitem [ref=e1273]:
+                              - link "Python, Android Development and +8 skills" [ref=e1275] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profileEducation:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,668442164)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - list [ref=e1277]:
+                                  - listitem [ref=e1278]:
+                                    - img [ref=e1280]
+                                - strong [ref=e1285]: Python, Android Development and +8 skills
+                        - listitem [ref=e1286]:
+                          - list [ref=e1288]:
+                            - listitem [ref=e1289]:
+                              - generic [ref=e1291]:
+                                - link "Thumbnail for B.Tech_Degree.pdf" [ref=e1292] [cursor=pointer]:
+                                  - /url: https://www.linkedin.com/in/shubham-0707/overlay/education/668442164/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1635555416363&type=DOCUMENT
+                                  - figure [ref=e1293]
+                                - link "Thumbnail for Marksheets.pdf" [ref=e1294] [cursor=pointer]:
+                                  - /url: https://www.linkedin.com/in/shubham-0707/overlay/education/668442164/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1635555416364&type=DOCUMENT
+                                  - figure [ref=e1295]
+                - listitem [ref=e1296]:
+                  - generic [ref=e1297]:
+                    - link "Green Field Academy" [ref=e1299] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/search/results/all/?keywords=Green+Field+Academy
+                      - generic [ref=e1303]: Green Field Academy
+                    - generic [ref=e1304]:
+                      - link "Green Field Academy Intermediate, Science 2018 - 2019" [ref=e1306] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/search/results/all/?keywords=Green+Field+Academy
+                        - generic [ref=e1310]:
+                          - generic [ref=e1311]: Green Field Academy
+                          - generic [ref=e1312]: Green Field Academy
+                        - generic [ref=e1313]:
+                          - generic [ref=e1314]: Intermediate, Science
+                          - generic [ref=e1315]: Intermediate, Science
+                        - generic [ref=e1316]:
+                          - generic [ref=e1317]: 2018 - 2019
+                          - generic [ref=e1318]: 2018 - 2019
+                      - list [ref=e1320]:
+                        - listitem [ref=e1321]:
+                          - generic [ref=e1327]:
+                            - generic [ref=e1328]: "Grade: 95.4%"
+                            - generic [ref=e1329]: "Grade: 95.4%"
+                        - listitem [ref=e1330]:
+                          - generic [ref=e1336]:
+                            - generic [ref=e1337]: "Activities and societies: Head Boy of School, House Captain, Cricket"
+                            - generic [ref=e1338]: "Activities and societies: Head Boy of School, House Captain, Cricket"
+                        - listitem [ref=e1339]:
+                          - list [ref=e1341]:
+                            - listitem [ref=e1342]:
+                              - generic [ref=e1346]:
+                                - generic [ref=e1347]: "-> got 95.4% in CBSE 2019 Examination. -> stood at 5th place in my district."
+                                - generic [ref=e1348]: "-> got 95.4% in CBSE 2019 Examination. -> stood at 5th place in my district."
+                        - listitem [ref=e1349]:
+                          - list [ref=e1351]:
+                            - listitem [ref=e1352]:
+                              - link "Mathematics, Chemistry and +1 skill" [ref=e1354] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profileEducation:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,669586684)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - list [ref=e1356]:
+                                  - listitem [ref=e1357]:
+                                    - img [ref=e1359]
+                                - strong [ref=e1364]: Mathematics, Chemistry and +1 skill
+                        - listitem [ref=e1365]:
+                          - list [ref=e1367]:
+                            - listitem [ref=e1368]:
+                              - generic [ref=e1370]:
+                                - link "Thumbnail for Intermediate Marksheet.jpg" [ref=e1371] [cursor=pointer]:
+                                  - /url: https://www.linkedin.com/in/shubham-0707/overlay/education/669586684/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1635521798231&type=IMAGE
+                                  - figure [ref=e1372]
+                                - link "Thumbnail for Intermediate Passing Certificate.jpg" [ref=e1373] [cursor=pointer]:
+                                  - /url: https://www.linkedin.com/in/shubham-0707/overlay/education/669586684/multiple-media-viewer?profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&treasuryMediaId=1635521797287&type=IMAGE
+                                  - figure [ref=e1374]
+              - link "Show all 4 educations" [ref=e1378] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/details/education?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e1379]: Show all 4 educations
+                - img [ref=e1381]
+          - generic [ref=e1383]:
+            - heading "Licenses & certifications" [level=2] [ref=e1388]:
+              - generic [ref=e1389]: Licenses & certifications
+              - generic [ref=e1390]: Licenses & certifications
+            - generic [ref=e1391]:
+              - list [ref=e1392]:
+                - listitem [ref=e1393]:
+                  - generic [ref=e1394]:
+                    - link "PhonePe logo" [ref=e1396] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/10479149/
+                      - img "PhonePe logo" [ref=e1399]
+                    - generic [ref=e1400]:
+                      - link "Fundamentals of Engineering PhonePe Issued Jul 2025 · Expires Jul 2026 Credential ID 5382650" [ref=e1402] [cursor=pointer]:
+                        - /url: https://phonepe.exceedlms.eu/student/award/Te7rgQxszn31HQMhU1rdTi9V
+                        - generic [ref=e1406]:
+                          - generic [ref=e1407]: Fundamentals of Engineering
+                          - generic [ref=e1408]: Fundamentals of Engineering
+                        - generic [ref=e1409]:
+                          - generic [ref=e1410]: PhonePe
+                          - generic [ref=e1411]: PhonePe
+                        - generic [ref=e1412]:
+                          - generic [ref=e1413]: Issued Jul 2025 · Expires Jul 2026
+                          - generic [ref=e1414]: Issued Jul 2025 · Expires Jul 2026
+                        - generic [ref=e1415]:
+                          - generic [ref=e1416]: Credential ID 5382650
+                          - generic [ref=e1417]: Credential ID 5382650
+                      - list [ref=e1419]:
+                        - listitem [ref=e1420]:
+                          - link "Show credential for Fundamentals of Engineering" [ref=e1423] [cursor=pointer]:
+                            - /url: https://phonepe.exceedlms.eu/student/award/Te7rgQxszn31HQMhU1rdTi9V
+                            - generic [ref=e1424]: Show credential
+                            - img [ref=e1426]
+                        - listitem [ref=e1428]:
+                          - list [ref=e1430]:
+                            - listitem [ref=e1431]:
+                              - link "Android Development" [ref=e1433] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profileCertification:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,1173405413)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - list [ref=e1435]:
+                                  - listitem [ref=e1436]:
+                                    - img [ref=e1438]
+                                - strong [ref=e1443]: Android Development
+                        - listitem [ref=e1444]:
+                          - list [ref=e1446]:
+                            - listitem [ref=e1447]:
+                              - link "Thumbnail for Fundamentals of Engineering _ PhonePe University.pdf Fundamentals of Engineering _ PhonePe University.pdf" [ref=e1448] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/1751372579677/single-media-viewer?type=DOCUMENT&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - generic [ref=e1449]:
+                                  - generic "Thumbnail for Fundamentals of Engineering _ PhonePe University.pdf" [ref=e1451]:
+                                    - figure [ref=e1452]
+                                  - generic [ref=e1454]:
+                                    - generic [ref=e1455]: Fundamentals of Engineering _ PhonePe University.pdf
+                                    - generic [ref=e1456]: Fundamentals of Engineering _ PhonePe University.pdf
+                - listitem [ref=e1457]:
+                  - generic [ref=e1458]:
+                    - link "GitHub logo" [ref=e1460] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/1418841/
+                      - img "GitHub logo" [ref=e1463]
+                    - generic [ref=e1464]:
+                      - link "Github Foundations GitHub Issued Jun 2024 · Expires Jun 2027" [ref=e1466] [cursor=pointer]:
+                        - /url: https://www.credly.com/go/VZA0IppP
+                        - generic [ref=e1470]:
+                          - generic [ref=e1471]: Github Foundations
+                          - generic [ref=e1472]: Github Foundations
+                        - generic [ref=e1473]:
+                          - generic [ref=e1474]: GitHub
+                          - generic [ref=e1475]: GitHub
+                        - generic [ref=e1476]:
+                          - generic [ref=e1477]: Issued Jun 2024 · Expires Jun 2027
+                          - generic [ref=e1478]: Issued Jun 2024 · Expires Jun 2027
+                      - list [ref=e1480]:
+                        - listitem [ref=e1481]:
+                          - link "Show credential for Github Foundations" [ref=e1484] [cursor=pointer]:
+                            - /url: https://www.credly.com/go/VZA0IppP
+                            - generic [ref=e1485]: Show credential
+                            - img [ref=e1487]
+                        - listitem [ref=e1489]:
+                          - list [ref=e1491]:
+                            - listitem [ref=e1492]:
+                              - link "Continuous Integration and Continuous Delivery (CI/CD), DevOps and +2 skills" [ref=e1494] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profileCertification:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,1143958841)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - list [ref=e1496]:
+                                  - listitem [ref=e1497]:
+                                    - img [ref=e1499]
+                                - strong [ref=e1504]: Continuous Integration and Continuous Delivery (CI/CD), DevOps and +2 skills
+                        - listitem [ref=e1505]:
+                          - list [ref=e1507]:
+                            - listitem [ref=e1508]:
+                              - link "Thumbnail for github-foundations.png github-foundations.png" [ref=e1509] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/in/shubham-0707/overlay/1719130879088/single-media-viewer?type=IMAGE&profileId=ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                                - generic [ref=e1510]:
+                                  - generic "Thumbnail for github-foundations.png" [ref=e1512]:
+                                    - figure [ref=e1513]
+                                  - generic [ref=e1515]:
+                                    - generic [ref=e1516]: github-foundations.png
+                                    - generic [ref=e1517]: github-foundations.png
+              - link "Show all 45 licenses & certifications" [ref=e1521] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/details/certifications?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e1522]: Show all 45 licenses & certifications
+                - img [ref=e1524]
+          - generic [ref=e1526]:
+            - heading "Projects" [level=2] [ref=e1531]:
+              - generic [ref=e1532]: Projects
+              - generic [ref=e1533]: Projects
+            - generic [ref=e1534]:
+              - list [ref=e1535]:
+                - listitem [ref=e1536]:
+                  - generic [ref=e1538]:
+                    - generic [ref=e1540]:
+                      - generic [ref=e1544]:
+                        - generic [ref=e1545]: Backend of Movie Ticket Booking App
+                        - generic [ref=e1546]: Backend of Movie Ticket Booking App
+                      - generic [ref=e1547]:
+                        - generic [ref=e1548]: Nov 2022 - Dec 2022
+                        - generic [ref=e1549]: Nov 2022 - Dec 2022
+                    - list [ref=e1551]:
+                      - listitem [ref=e1552]:
+                        - generic [ref=e1554]:
+                          - list [ref=e1556]:
+                            - listitem [ref=e1557]:
+                              - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e1559]
+                          - generic [ref=e1562]:
+                            - generic [ref=e1563]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                            - generic [ref=e1564]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                      - listitem [ref=e1565]:
+                        - link "Show project" [ref=e1568] [cursor=pointer]:
+                          - /url: https://github.com/shubham-0707/Book_My_Show_Backend_Monolith
+                          - generic [ref=e1569]: Show project
+                          - img [ref=e1571]
+                      - listitem [ref=e1573]:
+                        - list [ref=e1575]:
+                          - listitem [ref=e1576]:
+                            - generic [ref=e1580]:
+                              - generic [ref=e1581]:
+                                - text: "-> In this project, I have tried to mimic the backend of the Book My Show Application -> The whole architecture of this application is built in a Monolithic way."
+                                - text: "-> But the real Book My Show Application is built in MicroServices architecture. -> I have made Controllers, Services with their implementation, Repositories, and their model classes also. -> The major tech stacks used in the project are SpringBoot, REST APIs, JPA Hibernate, etc. -> The MySQL database is used in this project for all the model classes. -> Feel free to use this source code whenever and wherever needed. -> You are invited to contribute and improve this project."
+                              - generic [ref=e1583]: "-> In this project, I have tried to mimic the backend of the Book My Show Application -> The whole architecture of this application is built in a Monolithic way. -> But the real Book My Show Application is built in MicroServices architecture. -> I have made Controllers, Services with their implementation, Repositories, and their model classes also. -> The major tech stacks used in the project are SpringBoot, REST APIs, JPA Hibernate, etc. -> The MySQL database is used in this project for all the model classes. -> Feel free to use this source code whenever and wherever needed. -> You are invited to contribute and improve this project."
+                      - listitem [ref=e1584]:
+                        - list [ref=e1586]:
+                          - listitem [ref=e1587]:
+                            - link "Spring Boot" [ref=e1589] [cursor=pointer]:
+                              - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profileProject:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,1467795486)/skill-associations-details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                              - list [ref=e1591]:
+                                - listitem [ref=e1592]:
+                                  - img [ref=e1594]
+                              - strong [ref=e1599]: Spring Boot
+                - listitem [ref=e1600]:
+                  - generic [ref=e1602]:
+                    - generic [ref=e1604]:
+                      - generic [ref=e1608]:
+                        - generic [ref=e1609]: Detection of Covid-19 cases using Supervised Learning
+                        - generic [ref=e1610]: Detection of Covid-19 cases using Supervised Learning
+                      - generic [ref=e1611]:
+                        - generic [ref=e1612]: Jul 2022 - Aug 2022
+                        - generic [ref=e1613]: Jul 2022 - Aug 2022
+                    - list [ref=e1615]:
+                      - listitem [ref=e1616]:
+                        - generic [ref=e1618]:
+                          - list [ref=e1620]:
+                            - listitem [ref=e1621]:
+                              - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e1623]
+                          - generic [ref=e1626]:
+                            - generic [ref=e1627]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                            - generic [ref=e1628]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                      - listitem [ref=e1629]:
+                        - link "Show project" [ref=e1632] [cursor=pointer]:
+                          - /url: https://github.com/shubham-0707/Detection-of-covid-19-cases-using-Supervised-Learning
+                          - generic [ref=e1633]: Show project
+                          - img [ref=e1635]
+                      - listitem [ref=e1637]:
+                        - list [ref=e1639]:
+                          - listitem [ref=e1640]:
+                            - generic [ref=e1644]:
+                              - generic [ref=e1645]:
+                                - text: "-> In this project I have downloaded a publicly available data from Kaggle website. And then the data is cleaned and checked for null values."
+                                - text: "-> Then data is checked for duplicate values and then duplicate values are removed. -> Then the data is divided into four parts i.e. x_train ,y_train , x-test , y_test using sk_learn library. -> And then using Logistic Regression the model is trained. -> Then the accuracy is checked and the accuracy was way less than the desired. -> To increase the accuracy I have used RandomForestClassifier to train the model. -> And after using the RandomForestClassifier the model was trained using the XGBoost Classifier. -> At last the final accuracy score of the model wad 91.59% which is a decent score but not best. -> This model is working fine in detecting the probability of covid-19 test result based on the symptoms provided and gender provided. -> If anyone wants to work on this project or do correction in this model you are most welcome."
+                              - generic [ref=e1647]: "-> In this project I have downloaded a publicly available data from Kaggle website. And then the data is cleaned and checked for null values. -> Then data is checked for duplicate values and then duplicate values are removed. -> Then the data is divided into four parts i.e. x_train ,y_train , x-test , y_test using sk_learn library. -> And then using Logistic Regression the model is trained. -> Then the accuracy is checked and the accuracy was way less than the desired. -> To increase the accuracy I have used RandomForestClassifier to train the model. -> And after using the RandomForestClassifier the model was trained using the XGBoost Classifier. -> At last the final accuracy score of the model wad 91.59% which is a decent score but not best. -> This model is working fine in detecting the probability of covid-19 test result based on the symptoms provided and gender provided. -> If anyone wants to work on this project or do correction in this model you are most welcome."
+              - link "Show all 11 projects" [ref=e1651] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/details/projects?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e1652]: Show all 11 projects
+                - img [ref=e1654]
+          - generic [ref=e1656]:
+            - heading "Volunteering" [level=2] [ref=e1661]:
+              - generic [ref=e1662]: Volunteering
+              - generic [ref=e1663]: Volunteering
+            - list [ref=e1665]:
+              - listitem [ref=e1666]:
+                - generic [ref=e1667]:
+                  - link "eArth Samvarta Foundation logo" [ref=e1669] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/14418754/
+                    - img "eArth Samvarta Foundation logo" [ref=e1672]
+                  - generic [ref=e1673]:
+                    - generic [ref=e1675]:
+                      - generic [ref=e1679]:
+                        - generic [ref=e1680]: Intern
+                        - generic [ref=e1681]: Intern
+                      - generic [ref=e1682]:
+                        - generic [ref=e1683]: eArth Samvarta Foundation
+                        - generic [ref=e1684]: eArth Samvarta Foundation
+                      - generic [ref=e1685]:
+                        - generic [ref=e1686]: Jun 2020 - Sep 2020 · 4 mos
+                        - generic [ref=e1687]: Jun 2020 - Sep 2020 · 4 mos
+                      - generic [ref=e1688]:
+                        - generic [ref=e1689]: Environment
+                        - generic [ref=e1690]: Environment
+                    - list [ref=e1692]:
+                      - listitem [ref=e1693]:
+                        - generic [ref=e1697]:
+                          - generic [ref=e1698]:
+                            - text: "-> volunteered in an Organisation named eArth Samvarta. -> volunteered virtually due to Covid-19."
+                            - text: "-> created awareness to protect Environment. -> completed 3 months of internship."
+                          - generic [ref=e1700]: "-> volunteered in an Organisation named eArth Samvarta. -> volunteered virtually due to Covid-19. -> created awareness to protect Environment. -> completed 3 months of internship."
+              - listitem [ref=e1701]:
+                - generic [ref=e1702]:
+                  - link "HCLFoundation logo" [ref=e1704] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/13199583/
+                    - img "HCLFoundation logo" [ref=e1707]
+                  - generic [ref=e1708]:
+                    - generic [ref=e1710]:
+                      - generic [ref=e1714]:
+                        - generic [ref=e1715]: Learner
+                        - generic [ref=e1716]: Learner
+                      - generic [ref=e1717]:
+                        - generic [ref=e1718]: HCL Foundation
+                        - generic [ref=e1719]: HCL Foundation
+                      - generic [ref=e1720]:
+                        - generic [ref=e1721]: Nov 2020 - Dec 2020 · 2 mos
+                        - generic [ref=e1722]: Nov 2020 - Dec 2020 · 2 mos
+                      - generic [ref=e1723]:
+                        - generic [ref=e1724]: Environment
+                        - generic [ref=e1725]: Environment
+                    - list [ref=e1727]:
+                      - listitem [ref=e1728]:
+                        - generic [ref=e1732]:
+                          - generic [ref=e1733]:
+                            - text: "-> volunteered HCL Foundation to learn household Waste Management Techniques. -> volunteered virtually due to Covid-19."
+                            - text: "-> learned many things during the program through various tasks and activities. -> It was a 1-month program and it was all fun."
+                          - generic [ref=e1735]: "-> volunteered HCL Foundation to learn household Waste Management Techniques. -> volunteered virtually due to Covid-19. -> learned many things during the program through various tasks and activities. -> It was a 1-month program and it was all fun."
+          - generic [ref=e1736]:
+            - heading "Skills" [level=2] [ref=e1741]:
+              - generic [ref=e1742]: Skills
+              - generic [ref=e1743]: Skills
+            - generic [ref=e1744]:
+              - list [ref=e1745]:
+                - listitem [ref=e1746]:
+                  - generic [ref=e1748]:
+                    - link "Android" [ref=e1750] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/search/results/all/?keywords=Android&origin=PROFILE_PAGE_SKILL_NAVIGATION
+                      - generic [ref=e1754]:
+                        - generic [ref=e1755]: Android
+                        - generic [ref=e1756]: Android
+                    - list [ref=e1758]:
+                      - listitem [ref=e1759]:
+                        - link "Company logo 4 experiences across Glance and 2 other companies" [ref=e1761] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_skill:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,19)/skill-insights?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&tabIndex=0&modalTabIndex=0
+                          - list [ref=e1763]:
+                            - listitem [ref=e1764]:
+                              - img "Company logo" [ref=e1766]
+                          - generic [ref=e1770]:
+                            - generic [ref=e1771]: 4 experiences across Glance and 2 other companies
+                            - generic [ref=e1772]: 4 experiences across Glance and 2 other companies
+                      - listitem [ref=e1773]:
+                        - generic [ref=e1775]:
+                          - list [ref=e1777]:
+                            - listitem [ref=e1778]:
+                              - img "Company logo" [ref=e1780]
+                          - generic [ref=e1784]:
+                            - generic [ref=e1785]: Dr. A.P.J. Abdul Kalam Technical University
+                            - generic [ref=e1786]: Dr. A.P.J. Abdul Kalam Technical University
+                      - listitem [ref=e1787]:
+                        - generic [ref=e1789]:
+                          - list [ref=e1791]:
+                            - listitem [ref=e1792]:
+                              - img [ref=e1794]
+                          - generic [ref=e1799]:
+                            - generic [ref=e1800]: Passed LinkedIn Skill Assessment
+                            - generic [ref=e1801]: Passed LinkedIn Skill Assessment
+                      - listitem [ref=e1802]:
+                        - link "Show all 5 details" [ref=e1805] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_skill:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,19)/skill-insights?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&tabIndex=0&modalTabIndex=0
+                          - generic [ref=e1806]: Show all 5 details
+                          - img [ref=e1808]
+                - listitem [ref=e1810]:
+                  - generic [ref=e1812]:
+                    - link "Kotlin" [ref=e1814] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/search/results/all/?keywords=Kotlin&origin=PROFILE_PAGE_SKILL_NAVIGATION
+                      - generic [ref=e1818]:
+                        - generic [ref=e1819]: Kotlin
+                        - generic [ref=e1820]: Kotlin
+                    - list [ref=e1822]:
+                      - listitem [ref=e1823]:
+                        - link "Company logo 2 experiences at Glance" [ref=e1825] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_skill:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,45)/skill-insights?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&tabIndex=0&modalTabIndex=0
+                          - list [ref=e1827]:
+                            - listitem [ref=e1828]:
+                              - img "Company logo" [ref=e1830]
+                          - generic [ref=e1834]:
+                            - generic [ref=e1835]: 2 experiences at Glance
+                            - generic [ref=e1836]: 2 experiences at Glance
+                      - listitem [ref=e1837]:
+                        - link "5 endorsements" [ref=e1839] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/in/shubham-0707/details/skills/urn:li:fsd_skill:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,45)/endorsers?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&tabIndex=0&modalTabIndex=0&detailScreenTabIndex=0
+                          - list [ref=e1841]:
+                            - listitem [ref=e1842]:
+                              - img [ref=e1844]
+                          - generic [ref=e1848]:
+                            - generic [ref=e1849]: 5 endorsements
+                            - generic [ref=e1850]: 5 endorsements
+              - link "Show all 55 skills" [ref=e1854] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/details/skills?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e1855]: Show all 55 skills
+                - img [ref=e1857]
+          - generic [ref=e1859]:
+            - heading "Recommendations" [level=2] [ref=e1864]:
+              - generic [ref=e1865]: Recommendations
+              - generic [ref=e1866]: Recommendations
+            - generic [ref=e1867]:
+              - tablist [ref=e1868]:
+                - tab "Received" [selected] [ref=e1869] [cursor=pointer]:
+                  - generic [ref=e1870]: Received
+                  - generic [ref=e1871]: Received
+                - tab "Given" [ref=e1872] [cursor=pointer]:
+                  - generic [ref=e1873]: Given
+                  - generic [ref=e1874]: Given
+              - tabpanel "Received" [ref=e1875]:
+                - list [ref=e1877]:
+                  - listitem [ref=e1878]:
+                    - generic [ref=e1879]:
+                      - link "Vipin Sharma" [ref=e1881] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/vipin-sharma-8ab22547
+                        - img "Vipin Sharma" [ref=e1884]
+                      - generic [ref=e1885]:
+                        - link "Vipin Sharma Java Developer | Mobile Developer | RFID EToll System | FasTag | IOT | Digital Payments April 22, 2025, Vipin managed Shubham directly" [ref=e1887] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/in/vipin-sharma-8ab22547
+                          - generic [ref=e1891]:
+                            - generic [ref=e1892]: Vipin Sharma
+                            - generic [ref=e1893]: Vipin Sharma
+                          - generic [ref=e1894]:
+                            - generic [ref=e1895]: Java Developer | Mobile Developer | RFID EToll System | FasTag | IOT | Digital Payments
+                            - generic [ref=e1896]: Java Developer | Mobile Developer | RFID EToll System | FasTag | IOT | Digital Payments
+                          - generic [ref=e1897]:
+                            - generic [ref=e1898]: April 22, 2025, Vipin managed Shubham directly
+                            - generic [ref=e1899]: April 22, 2025, Vipin managed Shubham directly
+                        - list [ref=e1901]:
+                          - listitem [ref=e1902]:
+                            - list [ref=e1904]:
+                              - listitem [ref=e1905]:
+                                - generic [ref=e1909]:
+                                  - generic [ref=e1910]: Shubham was an exceptional intern who brought enthusiasm, dedication, and a willingness to learn to our team. During his internship, he demonstrated a keen interest in Mobile technology and quickly grasped complex concepts. His contributions to our projects was valuable, and his positive attitude made him a joy to work with. I wholeheartedly recommend Shubham for any future opportunities. He have a bright future ahead, and I look forward to seeing his continued growth and success.
+                                  - generic [ref=e1911]: Shubham was an exceptional intern who brought enthusiasm, dedication, and a willingness to learn to our team. During his internship, he demonstrated a keen interest in Mobile technology and quickly grasped complex concepts. His contributions to our projects was valuable, and his positive attitude made him a joy to work with. I wholeheartedly recommend Shubham for any future opportunities. He have a bright future ahead, and I look forward to seeing his continued growth and success.
+          - generic [ref=e1912]:
+            - heading "Publications" [level=2] [ref=e1917]:
+              - generic [ref=e1918]: Publications
+              - generic [ref=e1919]: Publications
+            - list [ref=e1921]:
+              - listitem [ref=e1922]:
+                - generic [ref=e1924]:
+                  - generic [ref=e1926]:
+                    - generic [ref=e1930]:
+                      - generic [ref=e1931]: "Exploring the Role of Artificial Intelligence in Enhancing Blogging Platforms : Opportunities and Challenges"
+                      - generic [ref=e1932]: "Exploring the Role of Artificial Intelligence in Enhancing Blogging Platforms : Opportunities and Challenges"
+                    - generic [ref=e1933]:
+                      - generic [ref=e1934]: International Conference on "Data Analytics and Intelligent Computing" (ICDAIC-2023) · Sep 21, 2023
+                      - generic [ref=e1935]: International Conference on "Data Analytics and Intelligent Computing" (ICDAIC-2023) · Sep 21, 2023
+                  - list [ref=e1937]:
+                    - listitem [ref=e1938]:
+                      - list [ref=e1940]:
+                        - listitem [ref=e1941]:
+                          - generic [ref=e1945]:
+                            - generic [ref=e1946]: This research paper examines how artificial intelligence (AI) can improve blogging platforms with the goal of identifying the benefits of incorporating AI technologies. The study explores the possibilities of AI in several blogging-related areas, such as content production, curation, personalization, user interaction, and search engine optimization. The ramifications of AI are also covered, including explainability, transparency, bias, privacy, and collaboration. The results show how AI has completely changed blogging platforms, but they also emphasize the necessity of dealing with issues like explainability, fairness, privacy, user acceptance, and content quality. This study advances our knowledge of how AI could fundamentally alter blogging practices and offers insightful information to researchers, developers, and bloggers.
+                            - generic [ref=e1947]: This research paper examines how artificial intelligence (AI) can improve blogging platforms with the goal of identifying the benefits of incorporating AI technologies. The study explores the possibilities of AI in several blogging-related areas, such as content production, curation, personalization, user interaction, and search engine optimization. The ramifications of AI are also covered, including explainability, transparency, bias, privacy, and collaboration. The results show how AI has completely changed blogging platforms, but they also emphasize the necessity of dealing with issues like explainability, fairness, privacy, user acceptance, and content quality. This study advances our knowledge of how AI could fundamentally alter blogging practices and offers insightful information to researchers, developers, and bloggers.
+                    - listitem [ref=e1948]:
+                      - list [ref=e1950]:
+                        - listitem [ref=e1951]:
+                          - generic [ref=e1952]:
+                            - generic [ref=e1953]:
+                              - generic [ref=e1954]: Other authors
+                              - generic [ref=e1955]: Other authors
+                            - 'link "View all authors of Exploring the Role of Artificial Intelligence in Enhancing Blogging Platforms : Opportunities and Challenges" [ref=e1956] [cursor=pointer]':
+                              - /url: https://www.linkedin.com/in/shubham-0707/overlay/urn:li:fsd_profilePublication:(ACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM,1056534153)/authors?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                              - list [ref=e1957]:
+                                - listitem [ref=e1958]
+                                - listitem [ref=e1961]
+                                - listitem [ref=e1963]
+          - generic [ref=e1965]:
+            - heading "Courses" [level=2] [ref=e1970]:
+              - generic [ref=e1971]: Courses
+              - generic [ref=e1972]: Courses
+            - generic [ref=e1973]:
+              - list [ref=e1974]:
+                - listitem [ref=e1975]:
+                  - generic [ref=e1977]:
+                    - generic [ref=e1983]:
+                      - generic [ref=e1984]: AI Foundations
+                      - generic [ref=e1985]: AI Foundations
+                    - list [ref=e1987]:
+                      - listitem [ref=e1988]:
+                        - generic [ref=e1990]:
+                          - list [ref=e1992]:
+                            - listitem [ref=e1993]:
+                              - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e1995]
+                          - generic [ref=e1998]:
+                            - generic [ref=e1999]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                            - generic [ref=e2000]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                - listitem [ref=e2001]:
+                  - generic [ref=e2003]:
+                    - generic [ref=e2009]:
+                      - generic [ref=e2010]: AWS Cloud Practitioner Essentials
+                      - generic [ref=e2011]: AWS Cloud Practitioner Essentials
+                    - list [ref=e2013]:
+                      - listitem [ref=e2014]:
+                        - generic [ref=e2016]:
+                          - list [ref=e2018]:
+                            - listitem [ref=e2019]:
+                              - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e2021]
+                          - generic [ref=e2024]:
+                            - generic [ref=e2025]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                            - generic [ref=e2026]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+              - link "Show all 8 courses" [ref=e2030] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/details/courses?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e2031]: Show all 8 courses
+                - img [ref=e2033]
+          - generic [ref=e2035]:
+            - heading "Test scores" [level=2] [ref=e2040]:
+              - generic [ref=e2041]: Test scores
+              - generic [ref=e2042]: Test scores
+            - list [ref=e2044]:
+              - listitem [ref=e2045]:
+                - generic [ref=e2047]:
+                  - generic [ref=e2049]:
+                    - generic [ref=e2053]:
+                      - generic [ref=e2054]: Intermediate Score
+                      - generic [ref=e2055]: Intermediate Score
+                    - generic [ref=e2056]:
+                      - generic [ref=e2057]: "Score: 95.4% · Mar 2019"
+                      - generic [ref=e2058]: "Score: 95.4% · Mar 2019"
+                  - list [ref=e2060]:
+                    - listitem [ref=e2061]:
+                      - generic [ref=e2063]:
+                        - list [ref=e2065]:
+                          - listitem [ref=e2066]
+                        - generic [ref=e2071]:
+                          - generic [ref=e2072]: Associated with Green Field Academy
+                          - generic [ref=e2073]: Associated with Green Field Academy
+                    - listitem [ref=e2074]:
+                      - list [ref=e2076]:
+                        - listitem [ref=e2077]:
+                          - generic [ref=e2081]:
+                            - generic [ref=e2082]:
+                              - text: "-> Got 95.4% in Intermediate Examination 2019 conducted by CBSE. -> Secured 5th rank in the district."
+                              - text: "-> Maths 98/100 -> Physics 99/100 -> Chemistry 98/100 -> Phy.Edu. 95/100 -> English 87/100 😑"
+                            - generic [ref=e2084]: "-> Got 95.4% in Intermediate Examination 2019 conducted by CBSE. -> Secured 5th rank in the district. -> Maths 98/100 -> Physics 99/100 -> Chemistry 98/100 -> Phy.Edu. 95/100 -> English 87/100 😑"
+              - listitem [ref=e2085]:
+                - generic [ref=e2087]:
+                  - generic [ref=e2089]:
+                    - generic [ref=e2093]:
+                      - generic [ref=e2094]: 10th Score
+                      - generic [ref=e2095]: 10th Score
+                    - generic [ref=e2096]:
+                      - generic [ref=e2097]: "Score: 9.4 CGPA · Mar 2017"
+                      - generic [ref=e2098]: "Score: 9.4 CGPA · Mar 2017"
+                  - list [ref=e2100]:
+                    - listitem [ref=e2101]:
+                      - generic [ref=e2103]:
+                        - list [ref=e2105]:
+                          - listitem [ref=e2106]
+                        - generic [ref=e2111]:
+                          - generic [ref=e2112]: Associated with Green Field Academy
+                          - generic [ref=e2113]: Associated with Green Field Academy
+                    - listitem [ref=e2114]:
+                      - list [ref=e2116]:
+                        - listitem [ref=e2117]:
+                          - generic [ref=e2121]:
+                            - generic [ref=e2122]: "-> Got 9.4 CGPA in the 10th Examination conducted by CBSE."
+                            - generic [ref=e2123]: "-> Got 9.4 CGPA in the 10th Examination conducted by CBSE."
+          - generic [ref=e2124]:
+            - heading "Languages" [level=2] [ref=e2129]:
+              - generic [ref=e2130]: Languages
+              - generic [ref=e2131]: Languages
+            - list [ref=e2133]:
+              - listitem [ref=e2134]:
+                - generic [ref=e2138]:
+                  - generic [ref=e2142]:
+                    - generic [ref=e2143]: English
+                    - generic [ref=e2144]: English
+                  - generic [ref=e2145]:
+                    - generic [ref=e2146]: Full professional proficiency
+                    - generic [ref=e2147]: Full professional proficiency
+              - listitem [ref=e2148]:
+                - generic [ref=e2152]:
+                  - generic [ref=e2156]:
+                    - generic [ref=e2157]: Hindi
+                    - generic [ref=e2158]: Hindi
+                  - generic [ref=e2159]:
+                    - generic [ref=e2160]: Native or bilingual proficiency
+                    - generic [ref=e2161]: Native or bilingual proficiency
+          - generic [ref=e2162]:
+            - heading "Organizations" [level=2] [ref=e2167]:
+              - generic [ref=e2168]: Organizations
+              - generic [ref=e2169]: Organizations
+            - list [ref=e2171]:
+              - listitem [ref=e2172]:
+                - generic [ref=e2174]:
+                  - generic [ref=e2176]:
+                    - generic [ref=e2180]:
+                      - generic [ref=e2181]: Computer Society of India
+                      - generic [ref=e2182]: Computer Society of India
+                    - generic [ref=e2183]:
+                      - generic [ref=e2184]: Member · Sep 2022 - Present
+                      - generic [ref=e2185]: Member · Sep 2022 - Present
+                  - list [ref=e2187]:
+                    - listitem [ref=e2188]:
+                      - generic [ref=e2190]:
+                        - list [ref=e2192]:
+                          - listitem [ref=e2193]:
+                            - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e2195]
+                        - generic [ref=e2198]:
+                          - generic [ref=e2199]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                          - generic [ref=e2200]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+              - listitem [ref=e2201]:
+                - generic [ref=e2203]:
+                  - generic [ref=e2205]:
+                    - generic [ref=e2209]:
+                      - generic [ref=e2210]: All India Council for Technical Skill Development
+                      - generic [ref=e2211]: All India Council for Technical Skill Development
+                    - generic [ref=e2212]:
+                      - generic [ref=e2213]: Member · Oct 2020 - Present
+                      - generic [ref=e2214]: Member · Oct 2020 - Present
+                  - list [ref=e2216]:
+                    - listitem [ref=e2217]:
+                      - generic [ref=e2219]:
+                        - list [ref=e2221]:
+                          - listitem [ref=e2222]:
+                            - img "Dr. A.P.J. Abdul Kalam Technical University logo" [ref=e2224]
+                        - generic [ref=e2227]:
+                          - generic [ref=e2228]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+                          - generic [ref=e2229]: Associated with Dr. A.P.J. Abdul Kalam Technical University
+          - generic [ref=e2230]:
+            - heading "Interests" [level=2] [ref=e2235]:
+              - generic [ref=e2236]: Interests
+              - generic [ref=e2237]: Interests
+            - generic [ref=e2238]:
+              - tablist [ref=e2239]:
+                - tab "Companies" [selected] [ref=e2240] [cursor=pointer]:
+                  - generic [ref=e2241]: Companies
+                  - generic [ref=e2242]: Companies
+                - tab "Groups" [ref=e2243] [cursor=pointer]:
+                  - generic [ref=e2244]: Groups
+                  - generic [ref=e2245]: Groups
+                - tab "Newsletters" [ref=e2246] [cursor=pointer]:
+                  - generic [ref=e2247]: Newsletters
+                  - generic [ref=e2248]: Newsletters
+                - tab "Schools" [ref=e2249] [cursor=pointer]:
+                  - generic [ref=e2250]: Schools
+                  - generic [ref=e2251]: Schools
+              - tabpanel "Companies" [ref=e2252]:
+                - generic [ref=e2253]:
+                  - list [ref=e2254]:
+                    - listitem [ref=e2255]:
+                      - generic [ref=e2256]:
+                        - link "JPMorganChase logo" [ref=e2258] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/company/1068/
+                          - img "JPMorganChase logo" [ref=e2261]
+                        - generic [ref=e2262]:
+                          - link "JPMorganChase 7,282,277 followers" [ref=e2264] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/1068/
+                            - generic [ref=e2268]:
+                              - generic [ref=e2269]: JPMorganChase
+                              - generic [ref=e2270]: JPMorganChase
+                            - generic [ref=e2271]:
+                              - generic [ref=e2272]: 7,282,277 followers
+                              - generic [ref=e2273]: 7,282,277 followers
+                          - list [ref=e2275]:
+                            - listitem [ref=e2276]:
+                              - button "Follow JPMorganChase" [ref=e2278] [cursor=pointer]:
+                                - img [ref=e2279]
+                                - generic [ref=e2281]: Follow
+                    - listitem [ref=e2282]:
+                      - generic [ref=e2283]:
+                        - link "LinkedIn logo" [ref=e2285] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/company/1337/
+                          - img "LinkedIn logo" [ref=e2288]
+                        - generic [ref=e2289]:
+                          - link "LinkedIn 33,673,650 followers" [ref=e2291] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/1337/
+                            - generic [ref=e2295]:
+                              - generic [ref=e2296]: LinkedIn
+                              - generic [ref=e2297]: LinkedIn
+                            - generic [ref=e2298]:
+                              - generic [ref=e2299]: 33,673,650 followers
+                              - generic [ref=e2300]: 33,673,650 followers
+                          - list [ref=e2302]:
+                            - listitem [ref=e2303]:
+                              - button "Follow LinkedIn" [ref=e2305] [cursor=pointer]:
+                                - img [ref=e2306]
+                                - generic [ref=e2308]: Follow
+                  - link "Show all companies" [ref=e2312] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/shubham-0707/details/interests?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM&tabIndex=0&detailScreenTabIndex=0
+                    - generic [ref=e2313]: Show all companies
+                    - img [ref=e2315]
+          - generic [ref=e2317]:
+            - heading "Causes" [level=2] [ref=e2322]:
+              - generic [ref=e2323]: Causes
+              - generic [ref=e2324]: Causes
+            - generic [ref=e2328]:
+              - generic [ref=e2329]: Children • Education • Environment • Science and Technology • Social Services • Animal Welfare • Health • Economic Empowerment
+              - generic [ref=e2330]: Children • Education • Environment • Science and Technology • Social Services • Animal Welfare • Health • Economic Empowerment
+        - complementary [ref=e2331]:
+          - iframe [ref=e2333]:
+            
+          - generic [ref=e2334]:
+            - heading "More profiles for you" [level=2] [ref=e2339]:
+              - generic [ref=e2340]: More profiles for you
+              - generic [ref=e2341]: More profiles for you
+            - generic [ref=e2342]:
+              - list [ref=e2343]:
+                - listitem [ref=e2344]:
+                  - generic [ref=e2345]:
+                    - link "Aditya Jamwal" [ref=e2347] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/adityajamwal02?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADRTlV4BgaE-k19s33LJ9S9q0JVdKaPtpaw
+                      - img "Aditya Jamwal" [ref=e2350]
+                    - generic [ref=e2351]:
+                      - link "Aditya Jamwal 3rd+ degree connection SWE @Microsoft | Ex-Cisco | Specialist @Codeforces | Knight @Leetcode | AI • Tech • Marketing | DSA | System Design | Open for Brand Collaborations" [ref=e2353] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/adityajamwal02?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADRTlV4BgaE-k19s33LJ9S9q0JVdKaPtpaw
+                        - generic [ref=e2354]:
+                          - generic [ref=e2357]:
+                            - generic [ref=e2358]: Aditya Jamwal
+                            - generic [ref=e2359]: Aditya Jamwal
+                          - img [ref=e2362]
+                          - generic [ref=e2364]:
+                            - generic [ref=e2365]: · 3rd+
+                            - generic [ref=e2366]: 3rd+ degree connection
+                        - generic [ref=e2370]:
+                          - generic [ref=e2371]: SWE @Microsoft | Ex-Cisco | Specialist @Codeforces | Knight @Leetcode | AI • Tech • Marketing | DSA | System Design | Open for Brand Collaborations
+                          - generic [ref=e2372]: SWE @Microsoft | Ex-Cisco | Specialist @Codeforces | Knight @Leetcode | AI • Tech • Marketing | DSA | System Design | Open for Brand Collaborations
+                      - list [ref=e2374]:
+                        - listitem [ref=e2375]:
+                          - button "Follow Aditya Jamwal" [ref=e2377] [cursor=pointer]:
+                            - img [ref=e2378]
+                            - generic [ref=e2380]: Follow
+                - listitem [ref=e2381]:
+                  - generic [ref=e2382]:
+                    - link "Srishti Manna" [ref=e2384] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/srishti-manna?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADViNMABbsgn4s0cR-nzCV95pYia1MDyTCk
+                      - img "Srishti Manna" [ref=e2387]
+                    - generic [ref=e2388]:
+                      - link "Srishti Manna 3rd+ degree connection Engineering @PhonePe | Ex-Deloitte USI | Microsoft Engage ’22 | HPAIR ’23 delegate | Harvard WEAmplify’23 Scholar | Gold MLSA" [ref=e2390] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/srishti-manna?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADViNMABbsgn4s0cR-nzCV95pYia1MDyTCk
+                        - generic [ref=e2391]:
+                          - generic [ref=e2394]:
+                            - generic [ref=e2395]: Srishti Manna
+                            - generic [ref=e2396]: Srishti Manna
+                          - img [ref=e2399]
+                          - generic [ref=e2401]:
+                            - generic [ref=e2402]: · 3rd+
+                            - generic [ref=e2403]: 3rd+ degree connection
+                        - generic [ref=e2407]:
+                          - generic [ref=e2408]: Engineering @PhonePe | Ex-Deloitte USI | Microsoft Engage ’22 | HPAIR ’23 delegate | Harvard WEAmplify’23 Scholar | Gold MLSA
+                          - generic [ref=e2409]: Engineering @PhonePe | Ex-Deloitte USI | Microsoft Engage ’22 | HPAIR ’23 delegate | Harvard WEAmplify’23 Scholar | Gold MLSA
+                      - list [ref=e2411]:
+                        - listitem [ref=e2412]:
+                          - button "Follow Srishti Manna" [ref=e2414] [cursor=pointer]:
+                            - img [ref=e2415]
+                            - generic [ref=e2417]: Follow
+                - listitem [ref=e2418]:
+                  - generic [ref=e2419]:
+                    - link "Anchal Sharma" [ref=e2421] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/anchal-sharma-57a08714a?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACP2Wm4BXA5xsn0cM5paPiPx_m8C1YhA_Vk
+                      - img "Anchal Sharma" [ref=e2424]
+                    - generic [ref=e2425]:
+                      - link "Anchal Sharma 3rd+ degree connection Engineering @Myntra (Flipkart) || Ex-SDE@PayPal || 190K+ @LinkedIn || Mentor" [ref=e2427] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/anchal-sharma-57a08714a?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACP2Wm4BXA5xsn0cM5paPiPx_m8C1YhA_Vk
+                        - generic [ref=e2428]:
+                          - generic [ref=e2431]:
+                            - generic [ref=e2432]: Anchal Sharma
+                            - generic [ref=e2433]: Anchal Sharma
+                          - img [ref=e2436]:
+                            - img [ref=e2437]
+                          - generic [ref=e2439]:
+                            - generic [ref=e2440]: · 3rd+
+                            - generic [ref=e2441]: 3rd+ degree connection
+                        - generic [ref=e2445]:
+                          - generic [ref=e2446]: Engineering @Myntra (Flipkart) || Ex-SDE@PayPal || 190K+ @LinkedIn || Mentor
+                          - generic [ref=e2447]: Engineering @Myntra (Flipkart) || Ex-SDE@PayPal || 190K+ @LinkedIn || Mentor
+                      - list [ref=e2449]:
+                        - listitem [ref=e2450]:
+                          - button "Follow Anchal Sharma" [ref=e2452] [cursor=pointer]:
+                            - img [ref=e2453]
+                            - generic [ref=e2455]: Follow
+                - listitem [ref=e2456]:
+                  - generic [ref=e2457]:
+                    - link "Eswar Bhageerath" [ref=e2459] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/eswarbhageerathkesari?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADSqkVUByxmLOWkLLLsa3WcI62f9eChYOsg
+                      - img "Eswar Bhageerath" [ref=e2462]
+                    - generic [ref=e2463]:
+                      - link "Eswar Bhageerath 3rd+ degree connection Software Engineer @Microsoft | Former - SWE Intern @Microsoft, Research Intern @CSIR | Top 1% Mentor @Topmate | Cloud & DevOps, Azure, C#, Cloud Automation | 50k+ @LinkedIn | 4M+ Impressions | Open for collabs" [ref=e2465] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/eswarbhageerathkesari?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADSqkVUByxmLOWkLLLsa3WcI62f9eChYOsg
+                        - generic [ref=e2466]:
+                          - generic [ref=e2469]:
+                            - generic [ref=e2470]: Eswar Bhageerath
+                            - generic [ref=e2471]: Eswar Bhageerath
+                          - img [ref=e2474]
+                          - generic [ref=e2476]:
+                            - generic [ref=e2477]: · 3rd+
+                            - generic [ref=e2478]: 3rd+ degree connection
+                        - generic [ref=e2482]:
+                          - generic [ref=e2483]: Software Engineer @Microsoft | Former - SWE Intern @Microsoft, Research Intern @CSIR | Top 1% Mentor @Topmate | Cloud & DevOps, Azure, C#, Cloud Automation | 50k+ @LinkedIn | 4M+ Impressions | Open for collabs
+                          - generic [ref=e2484]: Software Engineer @Microsoft | Former - SWE Intern @Microsoft, Research Intern @CSIR | Top 1% Mentor @Topmate | Cloud & DevOps, Azure, C#, Cloud Automation | 50k+ @LinkedIn | 4M+ Impressions | Open for collabs
+                      - list [ref=e2486]:
+                        - listitem [ref=e2487]:
+                          - button "Follow Eswar Bhageerath" [ref=e2489] [cursor=pointer]:
+                            - img [ref=e2490]
+                            - generic [ref=e2492]: Follow
+                - listitem [ref=e2493]:
+                  - generic [ref=e2494]:
+                    - link "Vanshika Shah" [ref=e2496] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/vanshika-shah-a8356821b?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADdvDgMBJIHKeAAMUtM5ER0JpaJkSmOmx5Q
+                      - img "Vanshika Shah" [ref=e2499]
+                    - generic [ref=e2500]:
+                      - link "Vanshika Shah 3rd+ degree connection SDE @PhonePe | Full Stack Developer" [ref=e2502] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/vanshika-shah-a8356821b?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADdvDgMBJIHKeAAMUtM5ER0JpaJkSmOmx5Q
+                        - generic [ref=e2503]:
+                          - generic [ref=e2506]:
+                            - generic [ref=e2507]: Vanshika Shah
+                            - generic [ref=e2508]: Vanshika Shah
+                          - img [ref=e2511]
+                          - generic [ref=e2513]:
+                            - generic [ref=e2514]: · 3rd+
+                            - generic [ref=e2515]: 3rd+ degree connection
+                        - generic [ref=e2519]:
+                          - generic [ref=e2520]: SDE @PhonePe | Full Stack Developer
+                          - generic [ref=e2521]: SDE @PhonePe | Full Stack Developer
+                      - list [ref=e2523]:
+                        - listitem [ref=e2524]:
+                          - button "Follow Vanshika Shah" [ref=e2526] [cursor=pointer]:
+                            - img [ref=e2527]
+                            - generic [ref=e2529]: Follow
+              - link "Show all other similar profiles" [ref=e2533] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/overlay/browsemap-recommendations?isPrefetched=true&profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e2534]: Show all
+          - generic [ref=e2535]:
+            - heading "Explore Premium profiles" [level=2] [ref=e2540]:
+              - generic [ref=e2541]: Explore Premium profiles
+              - generic [ref=e2542]: Explore Premium profiles
+            - list [ref=e2544]:
+              - listitem [ref=e2545]:
+                - generic [ref=e2546]:
+                  - link "Stalin junior Davila Briceño" [ref=e2548] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/stalin-junior-davila-brice%C3%B1o-b98032384?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAF6wRyQBYKrVS6yO3B2xlt9y2K74PqPwCR4
+                    - img "Stalin junior Davila Briceño" [ref=e2551]
+                  - generic [ref=e2552]:
+                    - link "Stalin junior Davila Briceño 3rd+ degree connection --" [ref=e2554] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/stalin-junior-davila-brice%C3%B1o-b98032384?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAF6wRyQBYKrVS6yO3B2xlt9y2K74PqPwCR4
+                      - generic [ref=e2555]:
+                        - generic [ref=e2558]:
+                          - generic [ref=e2559]: Stalin junior Davila Briceño
+                          - generic [ref=e2560]: Stalin junior Davila Briceño
+                        - img [ref=e2563]:
+                          - img [ref=e2564]
+                        - generic [ref=e2566]:
+                          - generic [ref=e2567]: · 3rd+
+                          - generic [ref=e2568]: 3rd+ degree connection
+                      - generic [ref=e2572]:
+                        - generic [ref=e2573]: "--"
+                        - generic [ref=e2574]: "--"
+                    - list [ref=e2576]:
+                      - listitem [ref=e2577]:
+                        - button "Message" [ref=e2580] [cursor=pointer]:
+                          - generic [ref=e2581]: Message
+              - listitem [ref=e2582]:
+                - generic [ref=e2583]:
+                  - link "ramazan yılmaz" [ref=e2585] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/ramazan-y%C4%B1lmaz-854a36372?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAFxYeEABWnMQJwtkomL3hAN-LUnqSVy3044
+                    - img "ramazan yılmaz" [ref=e2588]
+                  - generic [ref=e2589]:
+                    - link "ramazan yılmaz 3rd+ degree connection --" [ref=e2591] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/ramazan-y%C4%B1lmaz-854a36372?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAFxYeEABWnMQJwtkomL3hAN-LUnqSVy3044
+                      - generic [ref=e2592]:
+                        - generic [ref=e2595]:
+                          - generic [ref=e2596]: ramazan yılmaz
+                          - generic [ref=e2597]: ramazan yılmaz
+                        - img [ref=e2600]:
+                          - img [ref=e2601]
+                        - generic [ref=e2603]:
+                          - generic [ref=e2604]: · 3rd+
+                          - generic [ref=e2605]: 3rd+ degree connection
+                      - generic [ref=e2609]:
+                        - generic [ref=e2610]: "--"
+                        - generic [ref=e2611]: "--"
+                    - list [ref=e2613]:
+                      - listitem [ref=e2614]:
+                        - button "Message" [ref=e2617] [cursor=pointer]:
+                          - generic [ref=e2618]: Message
+              - listitem [ref=e2619]:
+                - generic [ref=e2620]:
+                  - link "Erfan Efendi" [ref=e2622] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/erfan-efendi-5268b7323?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAFHTPS4BpBuWhEKgKk6QFlen8uwVj-PCyMQ
+                    - img "Erfan Efendi" [ref=e2625]
+                  - generic [ref=e2626]:
+                    - link "Erfan Efendi 3rd+ degree connection --" [ref=e2628] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/erfan-efendi-5268b7323?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAFHTPS4BpBuWhEKgKk6QFlen8uwVj-PCyMQ
+                      - generic [ref=e2629]:
+                        - generic [ref=e2632]:
+                          - generic [ref=e2633]: Erfan Efendi
+                          - generic [ref=e2634]: Erfan Efendi
+                        - img [ref=e2637]:
+                          - img [ref=e2638]
+                        - generic [ref=e2640]:
+                          - generic [ref=e2641]: · 3rd+
+                          - generic [ref=e2642]: 3rd+ degree connection
+                      - generic [ref=e2646]:
+                        - generic [ref=e2647]: "--"
+                        - generic [ref=e2648]: "--"
+                    - list [ref=e2650]:
+                      - listitem [ref=e2651]:
+                        - button "Message" [ref=e2654] [cursor=pointer]:
+                          - generic [ref=e2655]: Message
+              - listitem [ref=e2656]:
+                - generic [ref=e2657]:
+                  - link "berk gökmen" [ref=e2659] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/berk-g%C3%B6kmen-78374829b?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAEiMAlMBWMLbsHR7DZiMDNl5ECD9udpZNvE
+                    - img "berk gökmen" [ref=e2662]
+                  - generic [ref=e2663]:
+                    - link "berk gökmen 3rd+ degree connection --" [ref=e2665] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/berk-g%C3%B6kmen-78374829b?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAEiMAlMBWMLbsHR7DZiMDNl5ECD9udpZNvE
+                      - generic [ref=e2666]:
+                        - generic [ref=e2669]:
+                          - generic [ref=e2670]: berk gökmen
+                          - generic [ref=e2671]: berk gökmen
+                        - img [ref=e2674]:
+                          - img [ref=e2675]
+                        - generic [ref=e2677]:
+                          - generic [ref=e2678]: · 3rd+
+                          - generic [ref=e2679]: 3rd+ degree connection
+                      - generic [ref=e2683]:
+                        - generic [ref=e2684]: "--"
+                        - generic [ref=e2685]: "--"
+                    - list [ref=e2687]:
+                      - listitem [ref=e2688]:
+                        - button "Message" [ref=e2691] [cursor=pointer]:
+                          - generic [ref=e2692]: Message
+          - generic [ref=e2693]:
+            - generic [ref=e2697]:
+              - heading "People you may know" [level=2] [ref=e2698]:
+                - generic [ref=e2699]: People you may know
+                - generic [ref=e2700]: People you may know
+              - paragraph [ref=e2701]:
+                - generic [ref=e2702]: From Shubham's job title
+                - generic [ref=e2703]: From Shubham's job title
+            - generic [ref=e2704]:
+              - list [ref=e2705]:
+                - listitem [ref=e2706]:
+                  - generic [ref=e2707]:
+                    - link "Ryan Champagne" [ref=e2709] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/ryanchampagne
+                      - img "Ryan Champagne" [ref=e2712]
+                    - generic [ref=e2713]:
+                      - link "Ryan Champagne Principal Architect – Solutions | Enterprise Sales Engineering | Physical Security | AI, IoT & Distributed Infrastructure | End-to-End Architecture | Edge & Communications Systems" [ref=e2715] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/ryanchampagne?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAE9fdoBy-E81JG1kpuhrmvq5qGIvfpT_BM
+                        - generic [ref=e2716]:
+                          - generic [ref=e2719]:
+                            - generic [ref=e2720]: Ryan Champagne
+                            - generic [ref=e2721]: Ryan Champagne
+                          - img [ref=e2724]:
+                            - img [ref=e2725]
+                        - generic [ref=e2730]:
+                          - generic [ref=e2731]: Principal Architect – Solutions | Enterprise Sales Engineering | Physical Security | AI, IoT & Distributed Infrastructure | End-to-End Architecture | Edge & Communications Systems
+                          - generic [ref=e2732]: Principal Architect – Solutions | Enterprise Sales Engineering | Physical Security | AI, IoT & Distributed Infrastructure | End-to-End Architecture | Edge & Communications Systems
+                      - list [ref=e2734]:
+                        - listitem [ref=e2735]:
+                          - button "Invite Ryan Champagne to connect" [ref=e2737] [cursor=pointer]:
+                            - img [ref=e2738]
+                            - generic [ref=e2740]: Connect
+                - listitem [ref=e2741]:
+                  - generic [ref=e2742]:
+                    - link "Zytraxis Business Automation" [ref=e2744] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/zytraxis-business-automation-393201405
+                      - img "Zytraxis Business Automation" [ref=e2747]
+                    - generic [ref=e2748]:
+                      - link "Zytraxis Business Automation We design and implement AI automation systems that scale and run your business 24/7. 📩 DM us for a quick automation audit" [ref=e2750] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/zytraxis-business-automation-393201405?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAGdvcN8BJUykyl13c1jjSFLXS72BX9dv2QU
+                        - generic [ref=e2754]:
+                          - generic [ref=e2755]: Zytraxis Business Automation
+                          - generic [ref=e2756]: Zytraxis Business Automation
+                        - generic [ref=e2760]:
+                          - generic [ref=e2761]: We design and implement AI automation systems that scale and run your business 24/7. 📩 DM us for a quick automation audit
+                          - generic [ref=e2762]: We design and implement AI automation systems that scale and run your business 24/7. 📩 DM us for a quick automation audit
+                      - list [ref=e2764]:
+                        - listitem [ref=e2765]:
+                          - button "Invite Zytraxis Business Automation to connect" [ref=e2767] [cursor=pointer]:
+                            - img [ref=e2768]
+                            - generic [ref=e2770]: Connect
+                - listitem [ref=e2771]:
+                  - generic [ref=e2772]:
+                    - link "Agha Awais" [ref=e2774] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/agha-awais
+                      - img "Agha Awais" [ref=e2777]
+                    - generic [ref=e2778]:
+                      - link "Agha Awais Senior Software Engineer Tech Lead @ Huawei | AI Agent Tooling & SDK Developer | Building Data Platforms with Kafka, Spark & Airflow | Open Source Contributor | Python, TypeScript, FastAPI" [ref=e2780] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/agha-awais?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA2EbwwBbG8D5nmDEUl5vc9eCiY6CyQBboU
+                        - generic [ref=e2781]:
+                          - generic [ref=e2784]:
+                            - generic [ref=e2785]: Agha Awais
+                            - generic [ref=e2786]: Agha Awais
+                          - img [ref=e2789]
+                        - generic [ref=e2794]:
+                          - generic [ref=e2795]: Senior Software Engineer Tech Lead @ Huawei | AI Agent Tooling & SDK Developer | Building Data Platforms with Kafka, Spark & Airflow | Open Source Contributor | Python, TypeScript, FastAPI
+                          - generic [ref=e2796]: Senior Software Engineer Tech Lead @ Huawei | AI Agent Tooling & SDK Developer | Building Data Platforms with Kafka, Spark & Airflow | Open Source Contributor | Python, TypeScript, FastAPI
+                      - list [ref=e2798]:
+                        - listitem [ref=e2799]:
+                          - button "Invite Agha Awais to connect" [ref=e2801] [cursor=pointer]:
+                            - img [ref=e2802]
+                            - generic [ref=e2804]: Connect
+                - listitem [ref=e2805]:
+                  - generic [ref=e2806]:
+                    - link "Dylan Capaldi" [ref=e2808] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/dylan-capaldi-1343a3406
+                      - img "Dylan Capaldi" [ref=e2811]
+                    - generic [ref=e2812]:
+                      - link "Dylan Capaldi Agentic AI & IoT Systems Builder | LLMs · Local AI · Smart Home Automation | Applied AI & IoT Student @ FIU" [ref=e2814] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/dylan-capaldi-1343a3406?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAGekAvgB4nFu0vRJ48jq5P66JdNoWXluRDU
+                        - generic [ref=e2815]:
+                          - generic [ref=e2818]:
+                            - generic [ref=e2819]: Dylan Capaldi
+                            - generic [ref=e2820]: Dylan Capaldi
+                          - img [ref=e2823]:
+                            - img [ref=e2824]
+                        - generic [ref=e2829]:
+                          - generic [ref=e2830]: Agentic AI & IoT Systems Builder | LLMs · Local AI · Smart Home Automation | Applied AI & IoT Student @ FIU
+                          - generic [ref=e2831]: Agentic AI & IoT Systems Builder | LLMs · Local AI · Smart Home Automation | Applied AI & IoT Student @ FIU
+                      - list [ref=e2833]:
+                        - listitem [ref=e2834]:
+                          - button "Invite Dylan Capaldi to connect" [ref=e2836] [cursor=pointer]:
+                            - img [ref=e2837]
+                            - generic [ref=e2839]: Connect
+                - listitem [ref=e2840]:
+                  - generic [ref=e2841]:
+                    - link "Hasanta Sumudupriya" [ref=e2843] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/hsumudupriya
+                      - img "Hasanta Sumudupriya" [ref=e2846]
+                    - generic [ref=e2847]:
+                      - link "Hasanta Sumudupriya Senior Software Engineer | PHP | Laravel | DevOps | AWS | Docker" [ref=e2849] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/hsumudupriya?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACxJLT0Bcnlbe3_26vii3vz7GR0OjDkQuYc
+                        - generic [ref=e2853]:
+                          - generic [ref=e2854]: Hasanta Sumudupriya
+                          - generic [ref=e2855]: Hasanta Sumudupriya
+                        - generic [ref=e2859]:
+                          - generic [ref=e2860]: Senior Software Engineer | PHP | Laravel | DevOps | AWS | Docker
+                          - generic [ref=e2861]: Senior Software Engineer | PHP | Laravel | DevOps | AWS | Docker
+                      - list [ref=e2863]:
+                        - listitem [ref=e2864]:
+                          - button "Invite Hasanta Sumudupriya to connect" [ref=e2866] [cursor=pointer]:
+                            - img [ref=e2867]
+                            - generic [ref=e2869]: Connect
+              - link "Show all people you may know" [ref=e2873] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/overlay/pymk-recommendations-from-title?isPrefetched=true&profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e2874]: Show all
+          - generic [ref=e2875]:
+            - generic [ref=e2879]:
+              - heading "You might like" [level=2] [ref=e2880]:
+                - generic [ref=e2881]: You might like
+                - generic [ref=e2882]: You might like
+              - paragraph [ref=e2883]:
+                - generic [ref=e2884]: Pages for you
+                - generic [ref=e2885]: Pages for you
+            - generic [ref=e2886]:
+              - list [ref=e2887]:
+                - listitem [ref=e2888]:
+                  - generic [ref=e2889]:
+                    - link "Claude logo" [ref=e2891] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/106863934/
+                      - img "Claude logo" [ref=e2894]
+                    - generic [ref=e2895]:
+                      - link "Claude Technology, Information and Internet 2,048,104 followers" [ref=e2897] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/106863934/
+                        - generic [ref=e2901]:
+                          - generic [ref=e2902]: Claude
+                          - generic [ref=e2903]: Claude
+                        - generic [ref=e2907]:
+                          - generic [ref=e2908]: Technology, Information and Internet
+                          - generic [ref=e2909]: Technology, Information and Internet
+                        - generic [ref=e2910]:
+                          - generic [ref=e2911]: 2,048,104 followers
+                          - generic [ref=e2912]: 2,048,104 followers
+                      - list [ref=e2914]:
+                        - listitem [ref=e2915]:
+                          - button "Follow Claude" [ref=e2917] [cursor=pointer]:
+                            - img [ref=e2918]
+                            - generic [ref=e2920]: Follow
+                - listitem [ref=e2921]:
+                  - generic [ref=e2922]:
+                    - link "Walmart logo" [ref=e2924] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/2646/
+                      - img "Walmart logo" [ref=e2927]
+                    - generic [ref=e2928]:
+                      - link "Walmart Retail 5,018,467 followers" [ref=e2930] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/2646/
+                        - generic [ref=e2934]:
+                          - generic [ref=e2935]: Walmart
+                          - generic [ref=e2936]: Walmart
+                        - generic [ref=e2940]:
+                          - generic [ref=e2941]: Retail
+                          - generic [ref=e2942]: Retail
+                        - generic [ref=e2943]:
+                          - generic [ref=e2944]: 5,018,467 followers
+                          - generic [ref=e2945]: 5,018,467 followers
+                      - list [ref=e2947]:
+                        - listitem [ref=e2948]:
+                          - button "Follow Walmart" [ref=e2950] [cursor=pointer]:
+                            - img [ref=e2951]
+                            - generic [ref=e2953]: Follow
+              - link "Show all you might like" [ref=e2957] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/shubham-0707/overlay/company-recommendations?isPrefetched=true&profileUrn=urn%3Ali%3Afsd_profile%3AACoAADG1yeEB_TBckdLX50afgyEQMIaPCkod-pM
+                - generic [ref=e2958]: Show all
+          - iframe [ref=e2963]:
+            
+      - contentinfo [ref=e2964]
+    - generic:
+      - generic:
+        - complementary:
+          - generic [ref=e2967]:
+            - generic [ref=e2969] [cursor=pointer]:
+              - img "Igor G." [ref=e2971]
+              - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e2972]:
+                - generic [ref=e2973]:
+                  - generic [ref=e2974]: Messaging
+                  - generic [ref=e2975]: You are on the messaging overlay. Press enter to open the list of conversations.
+            - generic [ref=e2976]:
+              - button "Open messenger dropdown menu" [ref=e2978] [cursor=pointer]:
+                - img "Open messenger dropdown menu" [ref=e2979]
+              - button "Compose message" [ref=e2982] [cursor=pointer]:
+                - img [ref=e2983]
+                - generic [ref=e2985]: Compose message
+              - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e2986] [cursor=pointer]:
+                - img [ref=e2987]
+                - generic [ref=e2989]: You are on the messaging overlay. Press enter to open the list of conversations.
+        - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - region [ref=e2990]
