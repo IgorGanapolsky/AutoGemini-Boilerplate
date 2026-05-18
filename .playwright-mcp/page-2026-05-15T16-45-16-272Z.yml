@@ -1,0 +1,103 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=e4]: Skip to main content
+  - generic [ref=e6]:
+    - generic:
+      - banner [ref=e7]:
+        - generic [ref=e8]:
+          - img [ref=e10]
+          - img [ref=e24]
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - tabpanel:
+                              - dialog "Log In" [ref=e35]:
+                                - generic [ref=e39]:
+                                  - heading "Log In" [level=1] [ref=e40]
+                                  - paragraph [ref=e41]:
+                                    - text: By continuing, you agree to our
+                                    - link "User Agreement" [active] [ref=e42] [cursor=pointer]:
+                                      - /url: https://www.redditinc.com/policies/user-agreement
+                                    - text: and acknowledge that you understand the
+                                    - link "Privacy Policy" [ref=e43] [cursor=pointer]:
+                                      - /url: https://www.redditinc.com/policies/privacy-policy
+                                    - text: .
+                                  - generic [ref=e44]:
+                                    - link "Continue with Phone Number" [ref=e46] [cursor=pointer]:
+                                      - /url: https://www.reddit.com/login/
+                                      - generic [ref=e49]:
+                                        - img [ref=e50]
+                                        - generic [ref=e53]: Continue with Phone Number
+                                    - generic [ref=e55]:
+                                      - iframe [ref=e60]:
+                                        - button "Continue as Igor, iganapolsky@gmail.com. Opens in new tab" [ref=f142e3] [cursor=pointer]:
+                                          - generic [ref=f142e5]:
+                                            - img "Igor's profile image" [ref=f142e6]
+                                            - generic [ref=f142e7]:
+                                              - generic [ref=f142e8]: Continue as Igor
+                                              - generic [ref=f142e10]: iganapolsky@gmail.com
+                                            - img [ref=f142e12]
+                                      - generic [ref=e62] [cursor=pointer]:
+                                        - generic [ref=e63]:
+                                          - img [ref=e64]
+                                          - generic [ref=e66]: Continue with Apple
+                                        - button "Sign in with Apple" [ref=e69]:
+                                          - generic [ref=e70]:
+                                            - img:
+                                              - generic:
+                                                - img:
+                                                  - generic:  Sign in with Apple
+                                          - img [ref=e72]
+                                    - link "Email me a one-time link" [ref=e75] [cursor=pointer]:
+                                      - /url: https://www.reddit.com/login/
+                                      - generic [ref=e77]:
+                                        - img [ref=e78]
+                                        - generic [ref=e80]: Email me a one-time link
+                                    - generic [ref=e81]:
+                                      - separator [ref=e82]
+                                      - generic [ref=e83]: OR
+                                      - separator [ref=e84]
+                                  - group [ref=e85]:
+                                    - generic [ref=e90]:
+                                      - generic:
+                                        - generic: Email or username
+                                        - text: "*"
+                                      - textbox "Email or username" [ref=e91]
+                                  - group [ref=e96]:
+                                    - generic [ref=e100]:
+                                      - generic [ref=e101]:
+                                        - generic:
+                                          - generic: Password
+                                          - text: "*"
+                                        - textbox "Password" [ref=e102]
+                                      - button "Show password" [ref=e106] [cursor=pointer]:
+                                        - img [ref=e110]
+                                        - generic [ref=e113]:
+                                          - generic: Show password
+                                  - link "Forgot password?" [ref=e120] [cursor=pointer]:
+                                    - /url: https://www.reddit.com/password/
+                                    - generic [ref=e121]: Forgot password?
+                                  - generic [ref=e122]:
+                                    - text: New to Reddit?
+                                    - link "Sign Up" [ref=e124] [cursor=pointer]:
+                                      - /url: https://www.reddit.com/register/
+                                      - generic [ref=e125]: Sign Up
+                                - generic [ref=e129]:
+                                  - button "Log In" [disabled]:
+                                    - generic:
+                                      - generic: Log In
+                            - generic:
+                              - generic:
+                                - generic: back
+                            - generic:
+                              - generic:
+                                - generic: back

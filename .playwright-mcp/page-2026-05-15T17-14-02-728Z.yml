@@ -1,0 +1,77 @@
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - heading "To view keyboard shortcuts, press question mark View keyboard shortcuts" [level=2] [ref=e3]:
+        - generic [ref=e4]: To view keyboard shortcuts, press question mark
+        - link "View keyboard shortcuts" [ref=e5] [cursor=pointer]:
+          - /url: /i/keyboard_shortcuts
+      - generic:
+        - generic:
+          - button "Grok" [ref=e6] [cursor=pointer]:
+            - img [ref=e7]
+          - button "Chat" [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+      - generic [ref=e14]:
+        - button "Skip to home timeline" [ref=e15] [cursor=pointer]
+        - button "Skip to trending" [ref=e17] [cursor=pointer]
+        - banner [ref=e19]:
+          - generic [ref=e21]:
+            - generic [ref=e22]:
+              - heading "X" [level=1] [ref=e24] [cursor=pointer]:
+                - link "X" [ref=e25]:
+                  - /url: /home
+                  - img [ref=e27]
+              - navigation "Primary" [ref=e31]:
+                - link "Home" [ref=e32] [cursor=pointer]:
+                  - /url: /home
+                  - img [ref=e35]
+                - link "Search and explore" [ref=e38] [cursor=pointer]:
+                  - /url: /explore
+                  - img [ref=e41]
+                - link "Notifications" [ref=e44] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=e47]
+                - link "Direct Messages" [ref=e50] [cursor=pointer]:
+                  - /url: /i/chat
+                  - img [ref=e53]
+                - link "Grok" [ref=e56] [cursor=pointer]:
+                  - /url: /i/grok
+                  - img [ref=e59]
+                - link "Bookmarks" [ref=e62] [cursor=pointer]:
+                  - /url: /i/bookmarks
+                  - img [ref=e65]
+                - link "Creator Studio" [ref=e68] [cursor=pointer]:
+                  - /url: /i/jf/creators/studio
+                  - img [ref=e71]
+                - link "Premium" [ref=e75] [cursor=pointer]:
+                  - /url: /i/premium_sign_up
+                  - img [ref=e78]
+                - link "Profile" [ref=e81] [cursor=pointer]:
+                  - /url: /IgorGanapolsky
+                  - img [ref=e84]
+                - button "More menu items" [ref=e87] [cursor=pointer]:
+                  - img [ref=e90]
+              - link "Post" [ref=e94] [cursor=pointer]:
+                - /url: /compose/post
+                - img [ref=e96]
+            - button "Account menu" [ref=e102] [cursor=pointer]:
+              - generic [ref=e110]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic "Igor Ganapolsky":
+                        - img "Igor Ganapolsky"
+        - main [ref=e113]:
+          - generic "Home timeline" [ref=e118]:
+            - generic [ref=e119]:
+              - button "Back" [ref=e127] [cursor=pointer]:
+                - img [ref=e129]
+              - generic:
+                - generic:
+                  - status:
+                    - button:
+                      - generic:
+                        - img
+                        - generic: See new posts
+            - progressbar "Loading" [ref=e135]:
+              - img [ref=e137]

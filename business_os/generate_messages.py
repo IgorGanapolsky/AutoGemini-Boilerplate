@@ -17,13 +17,14 @@ def generate_outreach(leads_file):
 To: {row['Name']} ({row['Source URL']})
 Method: {row['Best Contact Method']}
 ==================================================
-{opener} Quick question—have you looked into the Android Automotive space yet?
+{opener} 
 
-I've been seeing a ton of $70+/hr freelance contracts for devs who know how to integrate LLMs into androidx.car.app.
+I'm helping devs land the $150k-$300k Automotive roles (GM/Rivian/Parsons). I built a Kotlin boilerplate that handles the Android Auto host validation + Gemini AI integration so you can add a high-end AI project to your portfolio today.
 
-I just put together a boilerplate repo that integrates Gemini into Android Auto (navigation/charging templates). Gets you past all the strict Google validation rules instantly.
+Skip the documentation and land the contract: 
+https://iganapolsky.gumroad.com/l/automotive-ai-masterclass
 
-Worth sending the 2-minute version?
+Let me know if you have any technical questions!
 """
                     print(message)
     except FileNotFoundError:

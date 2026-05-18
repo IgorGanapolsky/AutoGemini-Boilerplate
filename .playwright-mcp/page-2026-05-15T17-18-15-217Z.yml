@@ -1,0 +1,1141 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=e4]: Skip to main content
+  - generic [ref=e6]:
+    - generic:
+      - generic [ref=e7]:
+        - generic: "I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app) : r/AndroidAutomotive"
+      - banner [ref=e10]:
+        - navigation [ref=e11]:
+          - link "Home" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img [ref=e17]
+          - search [ref=e34]:
+            - generic [ref=e36]:
+              - img [ref=e39]
+              - generic "Remove r/AndroidAutomotive filter and expand search to all of Reddit" [ref=e42] [cursor=pointer]:
+                - button [pressed] [ref=e43]:
+                  - img [ref=e45]
+                  - generic [ref=e48]: r/AndroidAutomotive
+                  - img [ref=e50]
+              - textbox "Remove r/AndroidAutomotive filter and expand search to all of Reddit" [ref=e53]:
+                - /placeholder: Search in ⁨r/AndroidAutomotive⁩
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - link "Advertise on Reddit" [ref=e61] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=e64]
+                - generic [ref=e66]:
+                  - generic: Advertise on Reddit
+              - button "Open chat" [ref=e72] [cursor=pointer]:
+                - img [ref=e75]
+                - generic [ref=e77]:
+                  - generic: Open chat
+              - link "Create post" [ref=e82] [cursor=pointer]:
+                - /url: /r/AndroidAutomotive/submit/
+                - generic [ref=e83]:
+                  - img [ref=e85]
+                  - generic [ref=e87]: Create
+                - generic [ref=e88]:
+                  - generic: Create post
+              - link "Open inbox" [ref=e92] [cursor=pointer]:
+                - /url: /notifications
+                - img [ref=e95]
+                - generic [ref=e97]:
+                  - generic: Open inbox
+            - button "User Avatar Expand user menu" [ref=e102] [cursor=pointer]:
+              - img "User Avatar" [ref=e110]
+              - generic [ref=e112]:
+                - generic: Expand user menu
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic:
+              - generic:
+                - link "Skip to Navigation" [ref=e116] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "Skip to Right Sidebar" [ref=e117] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=e118]:
+            - main [ref=e119]:
+              - 'generic "I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app) : r/AndroidAutomotive"'
+              - generic [ref=e120]:
+                - generic [ref=e121]:
+                  - generic [ref=e122]:
+                    - button "Back" [ref=e124] [cursor=pointer]:
+                      - img [ref=e127]
+                      - generic [ref=e129]:
+                        - generic: Back
+                    - link "Go to AndroidAutomotive" [ref=e132] [cursor=pointer]:
+                      - /url: /r/AndroidAutomotive/
+                      - img [ref=e136]
+                      - generic [ref=e138]:
+                        - generic: Go to AndroidAutomotive
+                    - group [ref=e139]:
+                      - generic [ref=e140]:
+                        - link "r/AndroidAutomotive" [ref=e144] [cursor=pointer]:
+                          - /url: /r/AndroidAutomotive/
+                        - generic [ref=e145]: •
+                        - time [ref=e146]: 16m ago
+                      - 'link "Author: eazyigz123" [ref=e152] [cursor=pointer]':
+                        - /url: /user/eazyigz123/
+                        - generic [ref=e153]: eazyigz123
+                  - button "Open user actions" [ref=e157] [cursor=pointer]:
+                    - img [ref=e160]
+                - 'heading "Post Title: I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app)" [level=1] [ref=e164]': I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app)
+                - paragraph [ref=e169]:
+                  - text: Hey everyone, I've been experimenting with the new
+                  - code [ref=e170]: androidx.car.app
+                  - text: "library and found the template constraints and host validation to be quite a hurdle. I built and open-sourced a boilerplate that handles the setup and integrates Google's Generative AI SDK (Gemini) for voice-first automotive experiences. Features: Host validation, ListTemplate, Navigation, and Gemini integration. GitHub:"
+                  - link "https://github.com/IgorGanapolsky/AutoGemini-Boilerplate" [ref=e171] [cursor=pointer]:
+                    - /url: https://github.com/IgorGanapolsky/AutoGemini-Boilerplate
+                - link "Crosspost to more communities" [ref=e173] [cursor=pointer]:
+                  - /url: /submit/?source_id=t3_1te2d72&composer_entry=crosspost_prompt
+                  - img [ref=e174]
+                  - generic [ref=e176]: Crosspost to more communities
+                  - img [ref=e177]
+                - generic "Actions available for this post" [ref=e180]:
+                  - generic [ref=e183]:
+                    - button "Upvote" [pressed] [ref=e184] [cursor=pointer]:
+                      - img [ref=e186]
+                      - generic [ref=e188]:
+                        - generic: Upvote
+                    - generic [ref=e190]: "2"
+                    - button "Downvote" [ref=e191] [cursor=pointer]:
+                      - img [ref=e193]
+                      - generic [ref=e195]:
+                        - generic: Downvote
+                  - button "0 Go to comments" [ref=e196] [cursor=pointer]:
+                    - generic [ref=e197]:
+                      - img [ref=e199]
+                      - generic [ref=e202]: "0"
+                    - generic [ref=e203]:
+                      - generic: Go to comments
+                  - button "Give award" [ref=e205] [cursor=pointer]:
+                    - img [ref=e208]
+                  - button "Share" [ref=e213] [cursor=pointer]:
+                    - generic [ref=e214]:
+                      - img [ref=e216]
+                      - generic [ref=e219]: Share
+                  - button "Promote Post" [ref=e226] [cursor=pointer]:
+                    - img [ref=e229]
+                    - generic [ref=e232]:
+                      - generic: Promote Post
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - img [ref=e236]
+                    - generic [ref=e239]: 34 views
+                  - link "See More Insights" [ref=e240] [cursor=pointer]:
+                    - /url: /poststats/1te2d72/
+              - generic "Your LLM regressed. Eval suite won't catch it until tomorrow. Dstl8 finds the drift now." [ref=e241]:
+                - generic [ref=e242]:
+                  - 'generic "Advertisement: Your LLM regressed. Eval suite won''t catch it until tomorrow. Dstl8 finds the drift now." [ref=e243]':
+                    - 'link "Advertisement: Your LLM regressed. Eval suite won''t catch it until tomorrow. Dstl8 finds the drift now." [ref=e244] [cursor=pointer]':
+                      - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                  - generic [ref=e245]:
+                    - generic [ref=e246]:
+                      - link "u/ControlTheoryTeam avatar ControlTheoryTeam" [ref=e249] [cursor=pointer]:
+                        - /url: /user/ControlTheoryTeam/
+                        - img "u/ControlTheoryTeam avatar" [ref=e252]
+                        - generic [ref=e253]: ControlTheoryTeam
+                      - generic [ref=e254]: •
+                      - link "Promoted" [ref=e256] [cursor=pointer]:
+                        - /url: /user/ControlTheoryTeam/
+                        - generic [ref=e257]: Promoted
+                      - link [ref=e259] [cursor=pointer]:
+                        - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                    - button "Open user actions" [ref=e264] [cursor=pointer]:
+                      - img [ref=e267]
+                  - generic [ref=e270]:
+                    - generic [ref=e271]:
+                      - link "Your LLM regressed. Eval suite won't catch it until tomorrow. Dstl8 finds the drift now." [ref=e273] [cursor=pointer]:
+                        - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                        - generic: Your LLM regressed. Eval suite won't catch it until tomorrow. Dstl8 finds the drift now.
+                      - generic [ref=e274]:
+                        - link [ref=e276] [cursor=pointer]:
+                          - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                        - generic [ref=e277]:
+                          - link "Sign Up" [ref=e279] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                            - generic [ref=e281]:
+                              - generic: Sign Up
+                          - link "controltheory.com" [ref=e284] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                            - generic: controltheory.com
+                    - 'link "Thumbnail image: Your LLM regressed. Eval suite won''t catch it until tomorrow. Dstl8 finds the drift now." [ref=e287] [cursor=pointer]':
+                      - /url: https://alb.reddit.com/cr?za=nvf8va3Jyx1GZWhRUE2ApyY-jnkvp7Mbn61QYn74D6DgTiw2mClHwBMIjSASc62wQQRqSL9-1JfadMB1Jt20vnoBKGa6Q33c9W4r35lD2lsQ_rnYUtP9rSzz4Ltup1IVDfDgpVF5EdXpR7MVLmhyIrnvb48EKyb9C6ADlRadKmkvnQMoVMIrvvARLTuw4RKu3bW7pE_xiZwwg3dlQUnSLTE1WYfJ4BxibQ3-tmJUGTcY2amfhb6jALZVe14cYs8Fdfi2OaeF5qt5FK7i71MdBBmGMcs6Lo4uMdy3wU4-oJ5nheEb2XFKZp4ZlbGAqmoAYpy_qx4XcFgRqI-G8xt2zqpXWO158Rwg8I5c0baSv7YPZArUm_rDTerEeTODgh4ANevHOyAPjqC5Qsh0PHz6Tp05XtZI2eWWOAP7_tp39HYzluIQnsKJwMgXB2upHw8QmFSb7V11d7rk1i4K8wN6dyGd1v3Vi0oX90xLU-Hw-XtcAqORehhlzYgtzMSQxWvtUyWEQqSU8PWefJyDpVHtDOxvm9cMhU6jSUY1SGw9Me8T3BuHGiLU86zhzBq2_Wt3qfAhhksLaRsRYuDcgtYLmeEGcHvQ4O5qoC9HNFeEPqNQ0pXtU2bLGRw3J-lkBL73quKjghQyomNT3duNmSVnWkqM4FxBfUmS5DHrvbJLh6K2trlCG4qy1rQHbltWhudGhRRf_uAgqmRpuNhHoK-hA6o5-a69XY9IftXMCy2a-hlp&zp=F_hUNpdGPw8xZLX8pwevJKOI_ft40d8agEnyYT_UqLidy_NdOF3fimfcEFemiijbM2cq4tCjKABC1CSm6dC7YYCK7yPmyrvcjivAR-NNqBTJ2Qo5T45vvJ0sO-zQEXPZbdcKDOQTPh453XwuLwJeTQ5cbFg_0ru2Sm5PhTkydzQw5r49kHqSh9h_62W5UNEXL5nDE_izYhruFg0GDDHERVaeu-rp_bmhx9g6IQC9lBCaW9Bd4dSoxpdlGRNRBhXqf1htTJ-Db_jxiENBaSM47tVsPNvOLWosq4L5h515P_xqNIIZJnSCZcnMi9Y
+                      - 'img "Thumbnail image: Your LLM regressed. Eval suite won''t catch it until tomorrow. Dstl8 finds the drift now." [ref=e288]'
+              - generic [ref=e290]:
+                - generic:
+                  - separator [ref=e291]
+                  - textbox [ref=e301]:
+                    - /placeholder: Join the conversation
+              - generic [ref=e304]:
+                - region "Comments":
+                  - heading "Comments Section" [level=1] [ref=e305]
+            - generic [ref=e306]:
+              - complementary "Community information" [ref=e310]:
+                - generic [ref=e311]:
+                  - generic [ref=e313]:
+                    - heading "Community Info Section" [level=1] [ref=e314]
+                    - generic [ref=e315]:
+                      - link "r/AndroidAutomotive" [ref=e317] [cursor=pointer]:
+                        - /url: /r/AndroidAutomotive/
+                        - generic [ref=e318]: r/AndroidAutomotive
+                      - button "Join" [ref=e322] [cursor=pointer]
+                    - generic [ref=e323]:
+                      - generic [ref=e324]: Android Automotive
+                      - generic [ref=e325]: AndroidAutomotive
+                      - generic [ref=e326]:
+                        - generic [ref=e328]:
+                          - img [ref=e329]
+                          - text: Created May 14, 2018
+                        - generic [ref=e332]:
+                          - img [ref=e333]
+                          - text: Public
+                    - generic [ref=e335]:
+                      - generic [ref=e336]:
+                        - strong [ref=e338]:
+                          - generic: "543"
+                        - generic [ref=e339]: Weekly visitors
+                      - generic [ref=e340]:
+                        - strong [ref=e342]:
+                          - generic: "7"
+                        - generic [ref=e343]: Weekly contributions
+                  - separator [ref=e344]
+                  - generic [ref=e345]:
+                    - heading "Moderators" [level=2] [ref=e347]:
+                      - generic [ref=e348]: Moderators
+                    - link "Message Mods" [ref=e350] [cursor=pointer]:
+                      - /url: https://www.reddit.com/message/compose?to=r/AndroidAutomotive
+                      - generic [ref=e351]:
+                        - img [ref=e353]
+                        - generic [ref=e355]: Message Mods
+                    - generic [ref=e357]:
+                      - img "u/bugzrrad avatar" [ref=e362]
+                      - link "u/bugzrrad" [ref=e366] [cursor=pointer]:
+                        - /url: /user/bugzrrad/
+                        - generic [ref=e367]: u/bugzrrad
+                    - link "View all moderators" [ref=e368] [cursor=pointer]:
+                      - /url: /mod/AndroidAutomotive/moderators/
+                      - generic [ref=e370]: View all moderators
+              - generic [ref=e372]:
+                - link "Reddit Rules" [ref=e375] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/content-policy
+                - link "Privacy Policy" [ref=e378] [cursor=pointer]:
+                  - /url: https://www.reddit.com/policies/privacy-policy
+                - link "User Agreement" [ref=e381] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/user-agreement
+                - link "Your Privacy Choices" [ref=e384] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/articles/43980704794004
+                - link "Accessibility" [ref=e387] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - link "Reddit, Inc. © 2026. All rights reserved." [ref=e389] [cursor=pointer]:
+                  - /url: https://redditinc.com
+        - generic [ref=e391]:
+          - button "Collapse Navigation" [ref=e394] [cursor=pointer]:
+            - img [ref=e397]
+            - generic [ref=e399]:
+              - generic: Collapse Navigation
+          - navigation "Primary" [ref=e404]:
+            - generic [ref=e406]:
+              - link "Home" [ref=e408] [cursor=pointer]:
+                - /url: /?feed=home
+                - generic [ref=e409]:
+                  - img [ref=e411]
+                  - generic [ref=e414]: Home
+              - link "Popular" [ref=e416] [cursor=pointer]:
+                - /url: /r/popular/
+                - generic [ref=e417]:
+                  - img [ref=e419]
+                  - generic [ref=e422]: Popular
+              - link "News" [ref=e423] [cursor=pointer]:
+                - /url: /news/
+                - generic [ref=e424]:
+                  - img [ref=e426]
+                  - generic [ref=e430]: News
+              - link "Explore" [ref=e432] [cursor=pointer]:
+                - /url: /explore/
+                - generic [ref=e433]:
+                  - img [ref=e435]
+                  - generic [ref=e438]: Explore
+              - button "Start a community" [ref=e439] [cursor=pointer]:
+                - generic [ref=e440]:
+                  - img [ref=e442]
+                  - generic [ref=e445]: Start a community
+            - separator [ref=e446]
+            - group [ref=e450]:
+              - generic "GAMES ON REDDIT" [ref=e451] [cursor=pointer]:
+                - generic [ref=e452]:
+                  - generic [ref=e457]:
+                    - generic: GAMES ON REDDIT
+                  - img [ref=e460]
+              - generic [ref=e463]:
+                - link "Featured Game" [ref=e467] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ElementSynergyPuzzle/comments/1tdoion?entry_point=games_drawer_featured_game
+                  - generic [ref=e469]:
+                    - generic [ref=e473]:
+                      - heading "Element Synergy" [level=3] [ref=e474]
+                      - paragraph [ref=e475]: Create harmony!
+                    - generic [ref=e478]: NEW
+                - generic [ref=e480]:
+                  - link "LETTERSET" [ref=e482] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/LETTERSET/comments/1tdvof9?entry_point=games_drawer_personalized_game
+                    - generic [ref=e483]:
+                      - img [ref=e488]
+                      - generic [ref=e492]: LETTERSET
+                  - link "Pixelary" [ref=e494] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/Pixelary/comments/1p90li3?entry_point=games_drawer_personalized_game
+                    - generic [ref=e495]:
+                      - img [ref=e500]
+                      - generic [ref=e504]: Pixelary
+                  - link "MiniGawf" [ref=e506] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/minigawf/comments/1tbj5h2?entry_point=games_drawer_personalized_game
+                    - generic [ref=e507]:
+                      - img [ref=e512]
+                      - generic [ref=e516]: MiniGawf
+                - link "Discover More" [ref=e518] [cursor=pointer]:
+                  - /url: /r/GamesOnReddit
+                  - generic [ref=e519]:
+                    - img [ref=e521]
+                    - generic [ref=e525]: Discover More
+            - separator [ref=e526]
+            - group [ref=e528]:
+              - generic "REDDIT PRO" [ref=e529] [cursor=pointer]:
+                - generic [ref=e530]:
+                  - generic [ref=e533]: REDDIT PRO
+                  - img [ref=e536]
+              - generic [ref=e539]:
+                - link "Dashboard" [ref=e541] [cursor=pointer]:
+                  - /url: /user/eazyigz123/dashboard/
+                  - generic [ref=e542]:
+                    - img [ref=e544]
+                    - generic [ref=e548]: Dashboard
+                - link "Performance" [ref=e550] [cursor=pointer]:
+                  - /url: /user/eazyigz123/performance/
+                  - generic [ref=e551]:
+                    - img [ref=e553]
+                    - generic [ref=e557]: Performance
+                - link "Trends" [ref=e559] [cursor=pointer]:
+                  - /url: /user/eazyigz123/trends/
+                  - generic [ref=e560]:
+                    - img [ref=e562]
+                    - generic [ref=e566]: Trends
+                - link "Links NEW" [ref=e568] [cursor=pointer]:
+                  - /url: /user/eazyigz123/links/
+                  - generic [ref=e569]:
+                    - img [ref=e571]
+                    - generic [ref=e576]:
+                      - text: Links
+                      - generic [ref=e577]: NEW
+            - separator [ref=e578]
+            - group [ref=e580]:
+              - generic "CUSTOM FEEDS" [ref=e581] [cursor=pointer]:
+                - generic [ref=e583]:
+                  - generic [ref=e586]: CUSTOM FEEDS
+                  - img [ref=e589]
+              - button "Create Custom Feed" [ref=e595] [cursor=pointer]:
+                - generic [ref=e596]:
+                  - img [ref=e598]
+                  - generic [ref=e601]: Create Custom Feed
+            - separator [ref=e602]
+            - group [ref=e605]:
+              - generic "RECENT" [ref=e606] [cursor=pointer]:
+                - generic [ref=e607]:
+                  - generic [ref=e610]: RECENT
+                  - img [ref=e613]
+              - generic [ref=e616]:
+                - link "r/programming" [ref=e617] [cursor=pointer]:
+                  - /url: /r/programming/
+                  - generic [ref=e618]:
+                    - img [ref=e623]
+                    - generic [ref=e626]: r/programming
+                - link "r/smallbusiness" [ref=e627] [cursor=pointer]:
+                  - /url: /r/smallbusiness/
+                  - generic [ref=e628]:
+                    - img [ref=e634]
+                    - generic [ref=e638]: r/smallbusiness
+                - link "r/gohighlevel" [ref=e639] [cursor=pointer]:
+                  - /url: /r/gohighlevel/
+                  - generic [ref=e640]:
+                    - img [ref=e645]
+                    - generic [ref=e648]: r/gohighlevel
+                - link "r/n8n" [ref=e649] [cursor=pointer]:
+                  - /url: /r/n8n/
+                  - generic [ref=e650]:
+                    - img [ref=e655]
+                    - generic [ref=e658]: r/n8n
+                - link "r/stripe" [ref=e659] [cursor=pointer]:
+                  - /url: /r/stripe/
+                  - generic [ref=e660]:
+                    - img [ref=e665]
+                    - generic [ref=e668]: r/stripe
+            - group [ref=e670]:
+              - generic "COMMUNITIES" [ref=e671] [cursor=pointer]:
+                - generic [ref=e673]:
+                  - generic [ref=e676]: COMMUNITIES
+                  - img [ref=e679]
+              - generic [ref=e682]:
+                - link "Manage Communities" [ref=e683] [cursor=pointer]:
+                  - /url: /user/eazyigz123/communities
+                  - generic [ref=e684]:
+                    - img [ref=e686]
+                    - generic [ref=e689]: Manage Communities
+                - generic [ref=e691]:
+                  - link "r/Affiliate" [ref=e693] [cursor=pointer]:
+                    - /url: /r/Affiliate/
+                    - generic [ref=e694]:
+                      - img [ref=e699]
+                      - generic [ref=e702]: r/Affiliate
+                    - button "Remove community from favorites" [ref=e705]:
+                      - img [ref=e708]
+                  - link "r/Affiliatemarketing" [ref=e711] [cursor=pointer]:
+                    - /url: /r/Affiliatemarketing/
+                    - generic [ref=e712]:
+                      - img [ref=e717]
+                      - generic [ref=e720]: r/Affiliatemarketing
+                    - button "Remove community from favorites" [ref=e723]:
+                      - img [ref=e726]
+                  - link "r/AI_Agents" [ref=e729] [cursor=pointer]:
+                    - /url: /r/AI_Agents/
+                    - generic [ref=e730]:
+                      - img [ref=e735]
+                      - generic [ref=e738]: r/AI_Agents
+                    - button "Remove community from favorites" [ref=e741]:
+                      - img [ref=e744]
+                  - link "r/selfpublish" [ref=e747] [cursor=pointer]:
+                    - /url: /r/selfpublish/
+                    - generic [ref=e748]:
+                      - img [ref=e753]
+                      - generic [ref=e756]: r/selfpublish
+                    - button "Remove community from favorites" [ref=e759]:
+                      - img [ref=e762]
+                  - link "r/AIAssisted" [ref=e765] [cursor=pointer]:
+                    - /url: /r/AIAssisted/
+                    - generic [ref=e766]:
+                      - img [ref=e771]
+                      - generic [ref=e774]: r/AIAssisted
+                    - button "Add community to favorites" [ref=e777]:
+                      - img [ref=e780]
+                  - link "r/amateur_boxing" [ref=e783] [cursor=pointer]:
+                    - /url: /r/amateur_boxing/
+                    - generic [ref=e784]:
+                      - img [ref=e789]
+                      - generic [ref=e792]: r/amateur_boxing
+                    - button "Add community to favorites" [ref=e795]:
+                      - img [ref=e798]
+                  - link "r/android_canary" [ref=e801] [cursor=pointer]:
+                    - /url: /r/android_canary/
+                    - generic [ref=e802]:
+                      - img [ref=e807]
+                      - generic [ref=e810]: r/android_canary
+                    - button "Add community to favorites" [ref=e813]:
+                      - img [ref=e816]
+                  - link "r/androiddev" [ref=e819] [cursor=pointer]:
+                    - /url: /r/androiddev/
+                    - generic [ref=e820]:
+                      - img [ref=e825]
+                      - generic [ref=e828]: r/androiddev
+                    - button "Add community to favorites" [ref=e831]:
+                      - img [ref=e834]
+                  - link "r/AndroidQuestions" [ref=e837] [cursor=pointer]:
+                    - /url: /r/AndroidQuestions/
+                    - generic [ref=e838]:
+                      - img [ref=e843]
+                      - generic [ref=e846]: r/AndroidQuestions
+                    - button "Add community to favorites" [ref=e849]:
+                      - img [ref=e852]
+                  - link "r/announcements" [ref=e855] [cursor=pointer]:
+                    - /url: /r/announcements/
+                    - generic [ref=e856]:
+                      - img [ref=e861]
+                      - generic [ref=e864]: r/announcements
+                    - button "Add community to favorites" [ref=e867]:
+                      - img [ref=e870]
+                  - link "r/Anthropic" [ref=e873] [cursor=pointer]:
+                    - /url: /r/Anthropic/
+                    - generic [ref=e874]:
+                      - img [ref=e879]
+                      - generic [ref=e882]: r/Anthropic
+                    - button "Add community to favorites" [ref=e885]:
+                      - img [ref=e888]
+                  - link "r/architecture" [ref=e891] [cursor=pointer]:
+                    - /url: /r/architecture/
+                    - generic [ref=e892]:
+                      - img [ref=e897]
+                      - generic [ref=e900]: r/architecture
+                    - button "Add community to favorites" [ref=e903]:
+                      - img [ref=e906]
+                  - link "r/ArtificialInteligence" [ref=e909] [cursor=pointer]:
+                    - /url: /r/ArtificialInteligence/
+                    - generic [ref=e910]:
+                      - img [ref=e915]
+                      - generic [ref=e918]: r/ArtificialInteligence
+                    - button "Add community to favorites" [ref=e921]:
+                      - img [ref=e924]
+                  - link "r/Automate" [ref=e927] [cursor=pointer]:
+                    - /url: /r/Automate/
+                    - generic [ref=e928]:
+                      - img [ref=e933]
+                      - generic [ref=e936]: r/Automate
+                    - button "Add community to favorites" [ref=e939]:
+                      - img [ref=e942]
+                  - link "r/AWSCertifications" [ref=e945] [cursor=pointer]:
+                    - /url: /r/AWSCertifications/
+                    - generic [ref=e946]:
+                      - img [ref=e952]
+                      - generic [ref=e956]: r/AWSCertifications
+                    - button "Add community to favorites" [ref=e959]:
+                      - img [ref=e962]
+                  - link "r/Bard" [ref=e965] [cursor=pointer]:
+                    - /url: /r/Bard/
+                    - generic [ref=e966]:
+                      - img [ref=e971]
+                      - generic [ref=e974]: r/Bard
+                    - button "Add community to favorites" [ref=e977]:
+                      - img [ref=e980]
+                  - link "r/bjj" [ref=e983] [cursor=pointer]:
+                    - /url: /r/bjj/
+                    - generic [ref=e984]:
+                      - img [ref=e989]
+                      - generic [ref=e992]: r/bjj
+                    - button "Add community to favorites" [ref=e995]:
+                      - img [ref=e998]
+                  - link "r/buildinpublic" [ref=e1001] [cursor=pointer]:
+                    - /url: /r/buildinpublic/
+                    - generic [ref=e1002]:
+                      - img [ref=e1007]
+                      - generic [ref=e1010]: r/buildinpublic
+                    - button "Add community to favorites" [ref=e1013]:
+                      - img [ref=e1016]
+                  - link "r/ChatGPT" [ref=e1019] [cursor=pointer]:
+                    - /url: /r/ChatGPT/
+                    - generic [ref=e1020]:
+                      - img [ref=e1025]
+                      - generic [ref=e1028]: r/ChatGPT
+                    - button "Add community to favorites" [ref=e1031]:
+                      - img [ref=e1034]
+                  - link "r/ChatGPTCoding" [ref=e1037] [cursor=pointer]:
+                    - /url: /r/ChatGPTCoding/
+                    - generic [ref=e1038]:
+                      - img [ref=e1043]
+                      - generic [ref=e1046]: r/ChatGPTCoding
+                    - button "Add community to favorites" [ref=e1049]:
+                      - img [ref=e1052]
+                  - link "r/ChatGPTPro" [ref=e1055] [cursor=pointer]:
+                    - /url: /r/ChatGPTPro/
+                    - generic [ref=e1056]:
+                      - img [ref=e1061]
+                      - generic [ref=e1064]: r/ChatGPTPro
+                    - button "Add community to favorites" [ref=e1067]:
+                      - img [ref=e1070]
+                  - link "r/ChatGPTPromptGenius" [ref=e1073] [cursor=pointer]:
+                    - /url: /r/ChatGPTPromptGenius/
+                    - generic [ref=e1074]:
+                      - img [ref=e1079]
+                      - generic [ref=e1082]: r/ChatGPTPromptGenius
+                    - button "Add community to favorites" [ref=e1085]:
+                      - img [ref=e1088]
+                  - link "r/ClaudeAI" [ref=e1091] [cursor=pointer]:
+                    - /url: /r/ClaudeAI/
+                    - generic [ref=e1092]:
+                      - img [ref=e1097]
+                      - generic [ref=e1100]: r/ClaudeAI
+                    - button "Add community to favorites" [ref=e1103]:
+                      - img [ref=e1106]
+                  - link "r/ClaudeCode" [ref=e1109] [cursor=pointer]:
+                    - /url: /r/ClaudeCode/
+                    - generic [ref=e1110]:
+                      - img [ref=e1115]
+                      - generic [ref=e1118]: r/ClaudeCode
+                    - button "Add community to favorites" [ref=e1121]:
+                      - img [ref=e1124]
+                  - link "r/clawdbot" [ref=e1127] [cursor=pointer]:
+                    - /url: /r/clawdbot/
+                    - generic [ref=e1128]:
+                      - img [ref=e1133]
+                      - generic [ref=e1136]: r/clawdbot
+                    - button "Add community to favorites" [ref=e1139]:
+                      - img [ref=e1142]
+                  - link "r/Codeium" [ref=e1145] [cursor=pointer]:
+                    - /url: /r/Codeium/
+                    - generic [ref=e1146]:
+                      - img [ref=e1151]
+                      - generic [ref=e1154]: r/Codeium
+                    - button "Add community to favorites" [ref=e1157]:
+                      - img [ref=e1160]
+                  - link "r/codex" [ref=e1163] [cursor=pointer]:
+                    - /url: /r/codex/
+                    - generic [ref=e1164]:
+                      - img [ref=e1169]
+                      - generic [ref=e1172]: r/codex
+                    - button "Add community to favorites" [ref=e1175]:
+                      - img [ref=e1178]
+                  - link "r/cursor" [ref=e1181] [cursor=pointer]:
+                    - /url: /r/cursor/
+                    - generic [ref=e1182]:
+                      - img [ref=e1187]
+                      - generic [ref=e1190]: r/cursor
+                    - button "Add community to favorites" [ref=e1193]:
+                      - img [ref=e1196]
+                  - link "r/cybersecurity" [ref=e1199] [cursor=pointer]:
+                    - /url: /r/cybersecurity/
+                    - generic [ref=e1200]:
+                      - img [ref=e1205]
+                      - generic [ref=e1208]: r/cybersecurity
+                    - button "Add community to favorites" [ref=e1211]:
+                      - img [ref=e1214]
+                  - link "r/desktopAgents" [ref=e1217] [cursor=pointer]:
+                    - /url: /r/desktopAgents/
+                    - generic [ref=e1218]:
+                      - img [ref=e1224]
+                      - generic [ref=e1228]: r/desktopAgents
+                    - button "Add community to favorites" [ref=e1231]:
+                      - img [ref=e1234]
+                  - link "r/DigitalMarketing" [ref=e1237] [cursor=pointer]:
+                    - /url: /r/DigitalMarketing/
+                    - generic [ref=e1238]:
+                      - img [ref=e1243]
+                      - generic [ref=e1246]: r/DigitalMarketing
+                    - button "Add community to favorites" [ref=e1249]:
+                      - img [ref=e1252]
+                  - link "r/dropshipping" [ref=e1255] [cursor=pointer]:
+                    - /url: /r/dropshipping/
+                    - generic [ref=e1256]:
+                      - img [ref=e1262]
+                      - generic [ref=e1266]: r/dropshipping
+                    - button "Add community to favorites" [ref=e1269]:
+                      - img [ref=e1272]
+                  - link "r/DropShippingNetwork" [ref=e1275] [cursor=pointer]:
+                    - /url: /r/DropShippingNetwork/
+                    - generic [ref=e1276]:
+                      - img [ref=e1281]
+                      - generic [ref=e1284]: r/DropShippingNetwork
+                    - button "Add community to favorites" [ref=e1287]:
+                      - img [ref=e1290]
+                  - link "r/Economics" [ref=e1293] [cursor=pointer]:
+                    - /url: /r/Economics/
+                    - generic [ref=e1294]:
+                      - img [ref=e1300]
+                      - generic [ref=e1304]: r/Economics
+                    - button "Add community to favorites" [ref=e1307]:
+                      - img [ref=e1310]
+                  - link "r/EngineeringResumes" [ref=e1313] [cursor=pointer]:
+                    - /url: /r/EngineeringResumes/
+                    - generic [ref=e1314]:
+                      - img [ref=e1319]
+                      - generic [ref=e1322]: r/EngineeringResumes
+                    - button "Add community to favorites" [ref=e1325]:
+                      - img [ref=e1328]
+                  - link "r/Entrepreneur" [ref=e1331] [cursor=pointer]:
+                    - /url: /r/Entrepreneur/
+                    - generic [ref=e1332]:
+                      - img [ref=e1337]
+                      - generic [ref=e1340]: r/Entrepreneur
+                    - button "Add community to favorites" [ref=e1343]:
+                      - img [ref=e1346]
+                  - link "r/EntrepreneurRideAlong" [ref=e1349] [cursor=pointer]:
+                    - /url: /r/EntrepreneurRideAlong/
+                    - generic [ref=e1350]:
+                      - img [ref=e1355]
+                      - generic [ref=e1358]: r/EntrepreneurRideAlong
+                    - button "Add community to favorites" [ref=e1361]:
+                      - img [ref=e1364]
+                  - link "r/expo" [ref=e1367] [cursor=pointer]:
+                    - /url: /r/expo/
+                    - generic [ref=e1368]:
+                      - img [ref=e1373]
+                      - generic [ref=e1376]: r/expo
+                    - button "Add community to favorites" [ref=e1379]:
+                      - img [ref=e1382]
+                  - link "r/Fire" [ref=e1385] [cursor=pointer]:
+                    - /url: /r/Fire/
+                    - generic [ref=e1386]:
+                      - img [ref=e1391]
+                      - generic [ref=e1394]: r/Fire
+                    - button "Add community to favorites" [ref=e1397]:
+                      - img [ref=e1400]
+                  - link "r/forhire" [ref=e1403] [cursor=pointer]:
+                    - /url: /r/forhire/
+                    - generic [ref=e1404]:
+                      - img [ref=e1409]
+                      - generic [ref=e1412]: r/forhire
+                    - button "Add community to favorites" [ref=e1415]:
+                      - img [ref=e1418]
+                  - link "r/GPT3" [ref=e1421] [cursor=pointer]:
+                    - /url: /r/GPT3/
+                    - generic [ref=e1422]:
+                      - img [ref=e1427]
+                      - generic [ref=e1430]: r/GPT3
+                    - button "Add community to favorites" [ref=e1433]:
+                      - img [ref=e1436]
+                  - link "r/indiehackers" [ref=e1439] [cursor=pointer]:
+                    - /url: /r/indiehackers/
+                    - generic [ref=e1440]:
+                      - img [ref=e1445]
+                      - generic [ref=e1448]: r/indiehackers
+                    - button "Add community to favorites" [ref=e1451]:
+                      - img [ref=e1454]
+                  - link "r/Jetbrains" [ref=e1457] [cursor=pointer]:
+                    - /url: /r/Jetbrains/
+                    - generic [ref=e1458]:
+                      - img [ref=e1463]
+                      - generic [ref=e1466]: r/Jetbrains
+                    - button "Add community to favorites" [ref=e1469]:
+                      - img [ref=e1472]
+                  - link "r/KDP" [ref=e1475] [cursor=pointer]:
+                    - /url: /r/KDP/
+                    - generic [ref=e1476]:
+                      - img [ref=e1481]
+                      - generic [ref=e1484]: r/KDP
+                    - button "Add community to favorites" [ref=e1487]:
+                      - img [ref=e1490]
+                  - link "r/labsdotgoogle" [ref=e1493] [cursor=pointer]:
+                    - /url: /r/labsdotgoogle/
+                    - generic [ref=e1494]:
+                      - img [ref=e1499]
+                      - generic [ref=e1502]: r/labsdotgoogle
+                    - button "Add community to favorites" [ref=e1505]:
+                      - img [ref=e1508]
+                  - link "r/LangChain" [ref=e1511] [cursor=pointer]:
+                    - /url: /r/LangChain/
+                    - generic [ref=e1512]:
+                      - img [ref=e1517]
+                      - generic [ref=e1520]: r/LangChain
+                    - button "Add community to favorites" [ref=e1523]:
+                      - img [ref=e1526]
+                  - link "r/learnprogramming" [ref=e1529] [cursor=pointer]:
+                    - /url: /r/learnprogramming/
+                    - generic [ref=e1530]:
+                      - img [ref=e1536]
+                      - generic [ref=e1540]: r/learnprogramming
+                    - button "Add community to favorites" [ref=e1543]:
+                      - img [ref=e1546]
+                  - link "r/linuxquestions" [ref=e1549] [cursor=pointer]:
+                    - /url: /r/linuxquestions/
+                    - generic [ref=e1550]:
+                      - img [ref=e1555]
+                      - generic [ref=e1558]: r/linuxquestions
+                    - button "Add community to favorites" [ref=e1561]:
+                      - img [ref=e1564]
+                  - link "r/LLMDevs" [ref=e1567] [cursor=pointer]:
+                    - /url: /r/LLMDevs/
+                    - generic [ref=e1568]:
+                      - img [ref=e1573]
+                      - generic [ref=e1576]: r/LLMDevs
+                    - button "Add community to favorites" [ref=e1579]:
+                      - img [ref=e1582]
+                  - link "r/LocalLLaMA" [ref=e1585] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/
+                    - generic [ref=e1586]:
+                      - img [ref=e1591]
+                      - generic [ref=e1594]: r/LocalLLaMA
+                    - button "Add community to favorites" [ref=e1597]:
+                      - img [ref=e1600]
+                  - link "r/LocalLLM" [ref=e1603] [cursor=pointer]:
+                    - /url: /r/LocalLLM/
+                    - generic [ref=e1604]:
+                      - img [ref=e1609]
+                      - generic [ref=e1612]: r/LocalLLM
+                    - button "Add community to favorites" [ref=e1615]:
+                      - img [ref=e1618]
+                  - link "r/MachineLearning" [ref=e1621] [cursor=pointer]:
+                    - /url: /r/MachineLearning/
+                    - generic [ref=e1622]:
+                      - img [ref=e1627]
+                      - generic [ref=e1630]: r/MachineLearning
+                    - button "Add community to favorites" [ref=e1633]:
+                      - img [ref=e1636]
+                  - link "r/malefashionadvice" [ref=e1639] [cursor=pointer]:
+                    - /url: /r/malefashionadvice/
+                    - generic [ref=e1640]:
+                      - img [ref=e1645]
+                      - generic [ref=e1648]: r/malefashionadvice
+                    - button "Add community to favorites" [ref=e1651]:
+                      - img [ref=e1654]
+                  - link "r/ManusOfficial" [ref=e1657] [cursor=pointer]:
+                    - /url: /r/ManusOfficial/
+                    - generic [ref=e1658]:
+                      - img [ref=e1663]
+                      - generic [ref=e1666]: r/ManusOfficial
+                    - button "Add community to favorites" [ref=e1669]:
+                      - img [ref=e1672]
+                  - link "r/n8n" [ref=e1675] [cursor=pointer]:
+                    - /url: /r/n8n/
+                    - generic [ref=e1676]:
+                      - img [ref=e1681]
+                      - generic [ref=e1684]: r/n8n
+                    - button "Add community to favorites" [ref=e1687]:
+                      - img [ref=e1690]
+                  - link "r/node" [ref=e1693] [cursor=pointer]:
+                    - /url: /r/node/
+                    - generic [ref=e1694]:
+                      - img [ref=e1699]
+                      - generic [ref=e1702]: r/node
+                    - button "Add community to favorites" [ref=e1705]:
+                      - img [ref=e1708]
+                  - link "r/nosurf" [ref=e1711] [cursor=pointer]:
+                    - /url: /r/nosurf/
+                    - generic [ref=e1712]:
+                      - img [ref=e1718]
+                      - generic [ref=e1722]: r/nosurf
+                    - button "Add community to favorites" [ref=e1725]:
+                      - img [ref=e1728]
+                  - link "r/ObsidianMD" [ref=e1731] [cursor=pointer]:
+                    - /url: /r/ObsidianMD/
+                    - generic [ref=e1732]:
+                      - img [ref=e1737]
+                      - generic [ref=e1740]: r/ObsidianMD
+                    - button "Add community to favorites" [ref=e1743]:
+                      - img [ref=e1746]
+                  - link "r/ollama" [ref=e1749] [cursor=pointer]:
+                    - /url: /r/ollama/
+                    - generic [ref=e1750]:
+                      - img [ref=e1755]
+                      - generic [ref=e1758]: r/ollama
+                    - button "Add community to favorites" [ref=e1761]:
+                      - img [ref=e1764]
+                  - link "r/onlinecourses" [ref=e1767] [cursor=pointer]:
+                    - /url: /r/onlinecourses/
+                    - generic [ref=e1768]:
+                      - img [ref=e1773]
+                      - generic [ref=e1776]: r/onlinecourses
+                    - button "Add community to favorites" [ref=e1779]:
+                      - img [ref=e1782]
+                  - link "r/OpenAI" [ref=e1785] [cursor=pointer]:
+                    - /url: /r/OpenAI/
+                    - generic [ref=e1786]:
+                      - img [ref=e1791]
+                      - generic [ref=e1794]: r/OpenAI
+                    - button "Add community to favorites" [ref=e1797]:
+                      - img [ref=e1800]
+                  - link "r/openclaw" [ref=e1803] [cursor=pointer]:
+                    - /url: /r/openclaw/
+                    - generic [ref=e1804]:
+                      - img [ref=e1809]
+                      - generic [ref=e1812]: r/openclaw
+                    - button "Add community to favorites" [ref=e1815]:
+                      - img [ref=e1818]
+                  - link "r/opencodeCLI" [ref=e1821] [cursor=pointer]:
+                    - /url: /r/opencodeCLI/
+                    - generic [ref=e1822]:
+                      - img [ref=e1827]
+                      - generic [ref=e1830]: r/opencodeCLI
+                    - button "Add community to favorites" [ref=e1833]:
+                      - img [ref=e1836]
+                  - link "r/OpenSourceeAI" [ref=e1839] [cursor=pointer]:
+                    - /url: /r/OpenSourceeAI/
+                    - generic [ref=e1840]:
+                      - img [ref=e1846]
+                      - generic [ref=e1850]: r/OpenSourceeAI
+                    - button "Add community to favorites" [ref=e1853]:
+                      - img [ref=e1856]
+                  - link "r/options" [ref=e1859] [cursor=pointer]:
+                    - /url: /r/options/
+                    - generic [ref=e1860]:
+                      - img [ref=e1865]
+                      - generic [ref=e1868]: r/options
+                    - button "Add community to favorites" [ref=e1871]:
+                      - img [ref=e1874]
+                  - link "r/passive_income" [ref=e1877] [cursor=pointer]:
+                    - /url: /r/passive_income/
+                    - generic [ref=e1878]:
+                      - img [ref=e1883]
+                      - generic [ref=e1886]: r/passive_income
+                    - button "Add community to favorites" [ref=e1889]:
+                      - img [ref=e1892]
+                  - link "r/passiveincome" [ref=e1895] [cursor=pointer]:
+                    - /url: /r/passiveincome/
+                    - generic [ref=e1896]:
+                      - img [ref=e1902]
+                      - generic [ref=e1906]: r/passiveincome
+                    - button "Add community to favorites" [ref=e1909]:
+                      - img [ref=e1912]
+                  - link "r/perplexity_ai" [ref=e1915] [cursor=pointer]:
+                    - /url: /r/perplexity_ai/
+                    - generic [ref=e1916]:
+                      - img [ref=e1921]
+                      - generic [ref=e1924]: r/perplexity_ai
+                    - button "Add community to favorites" [ref=e1927]:
+                      - img [ref=e1930]
+                  - link "r/personaldevelopment_" [ref=e1933] [cursor=pointer]:
+                    - /url: /r/personaldevelopment_/
+                    - generic [ref=e1934]:
+                      - img [ref=e1939]
+                      - generic [ref=e1942]: r/personaldevelopment_
+                    - button "Add community to favorites" [ref=e1945]:
+                      - img [ref=e1948]
+                  - link "r/programming" [ref=e1951] [cursor=pointer]:
+                    - /url: /r/programming/
+                    - generic [ref=e1952]:
+                      - img [ref=e1957]
+                      - generic [ref=e1960]: r/programming
+                    - button "Add community to favorites" [ref=e1963]:
+                      - img [ref=e1966]
+                  - link "r/react" [ref=e1969] [cursor=pointer]:
+                    - /url: /r/react/
+                    - generic [ref=e1970]:
+                      - img [ref=e1975]
+                      - generic [ref=e1978]: r/react
+                    - button "Add community to favorites" [ref=e1981]:
+                      - img [ref=e1984]
+                  - link "r/reactjs" [ref=e1987] [cursor=pointer]:
+                    - /url: /r/reactjs/
+                    - generic [ref=e1988]:
+                      - img [ref=e1993]
+                      - generic [ref=e1996]: r/reactjs
+                    - button "Add community to favorites" [ref=e1999]:
+                      - img [ref=e2002]
+                  - link "r/reactnative" [ref=e2005] [cursor=pointer]:
+                    - /url: /r/reactnative/
+                    - generic [ref=e2006]:
+                      - img [ref=e2011]
+                      - generic [ref=e2014]: r/reactnative
+                    - button "Add community to favorites" [ref=e2017]:
+                      - img [ref=e2020]
+                  - link "r/remotework" [ref=e2023] [cursor=pointer]:
+                    - /url: /r/remotework/
+                    - generic [ref=e2024]:
+                      - img [ref=e2030]
+                      - generic [ref=e2034]: r/remotework
+                    - button "Add community to favorites" [ref=e2037]:
+                      - img [ref=e2040]
+                  - link "r/resumes" [ref=e2043] [cursor=pointer]:
+                    - /url: /r/resumes/
+                    - generic [ref=e2044]:
+                      - img [ref=e2049]
+                      - generic [ref=e2052]: r/resumes
+                    - button "Add community to favorites" [ref=e2055]:
+                      - img [ref=e2058]
+                  - link "r/SaaS" [ref=e2061] [cursor=pointer]:
+                    - /url: /r/SaaS/
+                    - generic [ref=e2062]:
+                      - img [ref=e2067]
+                      - generic [ref=e2070]: r/SaaS
+                    - button "Add community to favorites" [ref=e2073]:
+                      - img [ref=e2076]
+                  - link "r/ScamIndex" [ref=e2079] [cursor=pointer]:
+                    - /url: /r/ScamIndex/
+                    - generic [ref=e2080]:
+                      - img [ref=e2085]
+                      - generic [ref=e2088]: r/ScamIndex
+                    - button "Add community to favorites" [ref=e2091]:
+                      - img [ref=e2094]
+                  - link "r/SEO" [ref=e2097] [cursor=pointer]:
+                    - /url: /r/SEO/
+                    - generic [ref=e2098]:
+                      - img [ref=e2103]
+                      - generic [ref=e2106]: r/SEO
+                    - button "Add community to favorites" [ref=e2109]:
+                      - img [ref=e2112]
+                  - link "r/SideProject" [ref=e2115] [cursor=pointer]:
+                    - /url: /r/SideProject/
+                    - generic [ref=e2116]:
+                      - img [ref=e2121]
+                      - generic [ref=e2124]: r/SideProject
+                    - button "Add community to favorites" [ref=e2127]:
+                      - img [ref=e2130]
+                  - link "r/singularity" [ref=e2133] [cursor=pointer]:
+                    - /url: /r/singularity/
+                    - generic [ref=e2134]:
+                      - img [ref=e2139]
+                      - generic [ref=e2142]: r/singularity
+                    - button "Add community to favorites" [ref=e2145]:
+                      - img [ref=e2148]
+                  - link "r/smallbusiness" [ref=e2151] [cursor=pointer]:
+                    - /url: /r/smallbusiness/
+                    - generic [ref=e2152]:
+                      - img [ref=e2158]
+                      - generic [ref=e2162]: r/smallbusiness
+                    - button "Add community to favorites" [ref=e2165]:
+                      - img [ref=e2168]
+                  - link "r/SoftwareEngineering" [ref=e2171] [cursor=pointer]:
+                    - /url: /r/SoftwareEngineering/
+                    - generic [ref=e2172]:
+                      - img [ref=e2178]
+                      - generic [ref=e2182]: r/SoftwareEngineering
+                    - button "Add community to favorites" [ref=e2185]:
+                      - img [ref=e2188]
+                  - link "r/stripe" [ref=e2191] [cursor=pointer]:
+                    - /url: /r/stripe/
+                    - generic [ref=e2192]:
+                      - img [ref=e2197]
+                      - generic [ref=e2200]: r/stripe
+                    - button "Add community to favorites" [ref=e2203]:
+                      - img [ref=e2206]
+                  - link "r/sudoku" [ref=e2209] [cursor=pointer]:
+                    - /url: /r/sudoku/
+                    - generic [ref=e2210]:
+                      - img [ref=e2215]
+                      - generic [ref=e2218]: r/sudoku
+                    - button "Add community to favorites" [ref=e2221]:
+                      - img [ref=e2224]
+                  - link "r/talesfromtechsupport" [ref=e2227] [cursor=pointer]:
+                    - /url: /r/talesfromtechsupport/
+                    - generic [ref=e2228]:
+                      - img [ref=e2233]
+                      - generic [ref=e2236]: r/talesfromtechsupport
+                    - button "Add community to favorites" [ref=e2239]:
+                      - img [ref=e2242]
+                  - link "r/TypingMind" [ref=e2245] [cursor=pointer]:
+                    - /url: /r/TypingMind/
+                    - generic [ref=e2246]:
+                      - img [ref=e2251]
+                      - generic [ref=e2254]: r/TypingMind
+                    - button "Add community to favorites" [ref=e2257]:
+                      - img [ref=e2260]
+                  - link "r/Ubuntu" [ref=e2263] [cursor=pointer]:
+                    - /url: /r/Ubuntu/
+                    - generic [ref=e2264]:
+                      - img [ref=e2269]
+                      - generic [ref=e2272]: r/Ubuntu
+                    - button "Add community to favorites" [ref=e2275]:
+                      - img [ref=e2278]
+                  - link "r/vibecoding" [ref=e2281] [cursor=pointer]:
+                    - /url: /r/vibecoding/
+                    - generic [ref=e2282]:
+                      - img [ref=e2287]
+                      - generic [ref=e2290]: r/vibecoding
+                    - button "Add community to favorites" [ref=e2293]:
+                      - img [ref=e2296]
+                  - link "r/vipassana_cool" [ref=e2299] [cursor=pointer]:
+                    - /url: /r/vipassana_cool/
+                    - generic [ref=e2300]:
+                      - img [ref=e2306]
+                      - generic [ref=e2310]: r/vipassana_cool
+                    - button "Add community to favorites" [ref=e2313]:
+                      - img [ref=e2316]
+                  - link "r/vscode" [ref=e2319] [cursor=pointer]:
+                    - /url: /r/vscode/
+                    - generic [ref=e2320]:
+                      - img [ref=e2325]
+                      - generic [ref=e2328]: r/vscode
+                    - button "Add community to favorites" [ref=e2331]:
+                      - img [ref=e2334]
+                  - link "r/warpdotdev" [ref=e2337] [cursor=pointer]:
+                    - /url: /r/warpdotdev/
+                    - generic [ref=e2338]:
+                      - img [ref=e2343]
+                      - generic [ref=e2346]: r/warpdotdev
+                    - button "Add community to favorites" [ref=e2349]:
+                      - img [ref=e2352]
+                  - link "r/webdev" [ref=e2355] [cursor=pointer]:
+                    - /url: /r/webdev/
+                    - generic [ref=e2356]:
+                      - img [ref=e2361]
+                      - generic [ref=e2364]: r/webdev
+                    - button "Add community to favorites" [ref=e2367]:
+                      - img [ref=e2370]
+                  - link "r/wroteabook" [ref=e2373] [cursor=pointer]:
+                    - /url: /r/wroteabook/
+                    - generic [ref=e2374]:
+                      - img [ref=e2379]
+                      - generic [ref=e2382]: r/wroteabook
+                    - button "Add community to favorites" [ref=e2385]:
+                      - img [ref=e2388]
+                  - link "r/WroteAThing" [ref=e2391] [cursor=pointer]:
+                    - /url: /r/WroteAThing/
+                    - generic [ref=e2392]:
+                      - img [ref=e2397]
+                      - generic [ref=e2400]: r/WroteAThing
+                    - button "Add community to favorites" [ref=e2403]:
+                      - img [ref=e2406]
+                  - link "r/Wyze" [ref=e2409] [cursor=pointer]:
+                    - /url: /r/Wyze/
+                    - generic [ref=e2410]:
+                      - img [ref=e2415]
+                      - generic [ref=e2418]: r/Wyze
+                    - button "Add community to favorites" [ref=e2421]:
+                      - img [ref=e2424]
+                  - link "r/wyzecam" [ref=e2427] [cursor=pointer]:
+                    - /url: /r/wyzecam/
+                    - generic [ref=e2428]:
+                      - img [ref=e2433]
+                      - generic [ref=e2436]: r/wyzecam
+                    - button "Add community to favorites" [ref=e2439]:
+                      - img [ref=e2442]
+            - separator [ref=e2444]
+            - navigation "Reddit resources" [ref=e2445]:
+              - group [ref=e2447]:
+                - generic "RESOURCES" [ref=e2448] [cursor=pointer]:
+                  - generic [ref=e2450]:
+                    - generic [ref=e2453]: RESOURCES
+                    - img [ref=e2456]
+                - generic [ref=e2459]:
+                  - link "About Reddit" [ref=e2461] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=e2462]:
+                      - img [ref=e2464]
+                      - generic [ref=e2468]: About Reddit
+                  - link "Advertise" [ref=e2470] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=e2471]:
+                      - img [ref=e2473]
+                      - generic [ref=e2477]: Advertise
+                  - link "Developer Platform" [ref=e2479] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=e2480]:
+                      - img [ref=e2482]
+                      - generic [ref=e2486]: Developer Platform
+                  - link "Reddit Pro BETA" [ref=e2488] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=e2489]:
+                      - img [ref=e2491]
+                      - generic [ref=e2495]:
+                        - generic [ref=e2496]: Reddit Pro
+                        - generic [ref=e2497]: BETA
+                  - link "Help" [ref=e2499] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=e2500]:
+                      - img [ref=e2502]
+                      - generic [ref=e2506]: Help
+                  - link "Blog" [ref=e2508] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=e2509]:
+                      - img [ref=e2511]
+                      - generic [ref=e2515]: Blog
+                  - link "Careers" [ref=e2517] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=e2518]:
+                      - img [ref=e2520]
+                      - generic [ref=e2524]: Careers
+                  - link "Press" [ref=e2526] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=e2527]:
+                      - img [ref=e2529]
+                      - generic [ref=e2533]: Press
+                  - separator [ref=e2534]
+                  - link "Best of Reddit" [ref=e2536] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=e2537]:
+                      - img [ref=e2539]
+                      - generic [ref=e2544]: Best of Reddit
+                  - separator [ref=e2545]
+                  - link "Reddit Rules" [ref=e2547] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=e2548]:
+                      - img [ref=e2550]
+                      - generic [ref=e2554]: Reddit Rules
+                  - link "Privacy Policy" [ref=e2556] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=e2557]:
+                      - img [ref=e2559]
+                      - generic [ref=e2563]: Privacy Policy
+                  - link "User Agreement" [ref=e2565] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=e2566]:
+                      - img [ref=e2568]
+                      - generic [ref=e2572]: User Agreement
+                  - link "Your Privacy Choices" [ref=e2574] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/articles/43980704794004
+                    - generic [ref=e2575]:
+                      - img [ref=e2577]
+                      - generic [ref=e2581]: Your Privacy Choices
+                  - link "Accessibility" [ref=e2583] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=e2584]:
+                      - img [ref=e2586]
+                      - generic [ref=e2591]: Accessibility
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=e2593] [cursor=pointer]:
+              - /url: https://redditinc.com

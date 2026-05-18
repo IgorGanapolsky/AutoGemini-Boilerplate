@@ -1,0 +1,958 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#gnav-header-end"
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - navigation "Primary" [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - button "Skip to main content" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: Skip to main content
+              - link "Indeed Home" [ref=e14] [cursor=pointer]:
+                - /url: /?from=gnav-jobsearch--indeedmobile
+                - img [ref=e16]
+              - list [ref=e18]:
+                - listitem [ref=e19]:
+                  - link "Home" [ref=e21] [cursor=pointer]:
+                    - /url: https://www.indeed.com/
+                - listitem [ref=e22]:
+                  - link "Company reviews" [ref=e24] [cursor=pointer]:
+                    - /url: https://www.indeed.com/companies
+                - listitem [ref=e25]:
+                  - link "Find salaries" [ref=e27] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career/salaries
+            - generic [ref=e28]:
+              - list [ref=e29]:
+                - listitem [ref=e30]:
+                  - link "Sign in" [ref=e33] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=en_US&co=US&continue=https%3A%2F%2Fwww.indeed.com%2Fq-android-automotive-developer-jobs.html%3Fvjk%3Df867493630f9a764&tmpl=desktop&from=gnav-util-jobsearch--indeedmobile&jsContinue=https%3A%2F%2Fonboarding.indeed.com%2Fonboarding%3Fhl%3Den_US%26co%3DUS%26from%3Dgnav-jobsearch--indeedmobile&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+              - link "Employers / Post Job" [ref=e38] [cursor=pointer]:
+                - /url: https://www.indeed.com/hire?co=US&hl=en
+          - generic [ref=e39]: Start of main content
+      - generic [ref=e41]:
+        - search [ref=e46]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: "Keyword : all jobs"
+                - generic [ref=e56]:
+                  - img [ref=e58]
+                  - 'combobox "search: Job title, keywords, or company" [ref=e60]': android automotive developer
+                  - button "Clear what input" [ref=e62] [cursor=pointer]:
+                    - img [ref=e63]
+              - separator [ref=e65]:
+                - generic [ref=e66]: "&nbsp;"
+              - generic [ref=e67]:
+                - generic [ref=e68]: Edit location input box label
+                - generic [ref=e71]:
+                  - img [ref=e73]
+                  - combobox "Edit location" [ref=e75]
+            - group [ref=e76]:
+              - img [ref=e78]
+              - generic [ref=e81]: "Tip: Enter your city or zip code in the \"where\" box to show results in your area."
+              - button "Close" [ref=e82] [cursor=pointer]:
+                - img [ref=e83]
+            - button "Search" [ref=e86] [cursor=pointer]
+          - list [ref=e89]:
+            - button "Pay filter" [ref=e91] [cursor=pointer]: Pay
+            - button "Remote filter" [ref=e93] [cursor=pointer]: Remote
+            - button "Job Type filter" [ref=e95] [cursor=pointer]: Job Type
+            - button "Experience level filter" [ref=e97] [cursor=pointer]: Experience level
+            - button "Education filter" [ref=e99] [cursor=pointer]: Education
+            - button "Encouraged to apply filter" [ref=e101] [cursor=pointer]: Encouraged to apply
+            - button "Date posted filter" [ref=e103] [cursor=pointer]: Date posted
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - link "Upload your resume" [ref=e112] [cursor=pointer]:
+              - /url: /promo/resume?from=serptop3&subfrom=resprmrtop&trk.origin=jobsearch&trk.variant=resprmrtop&trk.tk=1joraedj1gf9v800
+            - text: "- Let employers find you"
+            - separator [ref=e113]:
+              - generic [ref=e114]: "&nbsp;"
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - heading "android automotive developer jobs" [level=1] [ref=e117]
+              - button "help icon" [ref=e120] [cursor=pointer]:
+                - img "help icon" [ref=e121]
+            - generic [ref=e125]:
+              - generic [ref=e126]: "Sort by:"
+              - generic [ref=e127]:
+                - text: relevance -
+                - 'link "Sort by: date" [ref=e128] [cursor=pointer]':
+                  - /url: /q-android-automotive-developer-jobs.html?sort=date
+                  - text: date
+          - list [ref=e132]:
+            - listitem
+            - listitem [ref=e133]:
+              - generic [ref=e135]:
+                - generic:
+                  - generic [ref=e138]:
+                    - heading "full details of Android-Savvy CNO Developer (TS/SCI w/ Poly)" [level=2] [ref=e140]:
+                      - button "full details of Android-Savvy CNO Developer (TS/SCI w/ Poly)" [ref=e141] [cursor=pointer]: Android-Savvy CNO Developer (TS/SCI w/ Poly)
+                    - generic [ref=e142]:
+                      - generic [ref=e144]:
+                        - generic [ref=e146]: Parsons
+                        - generic [ref=e147]: Annapolis Junction, MD
+                      - list [ref=e149]:
+                        - listitem [ref=e150]:
+                          - generic [ref=e153]: $125,100 - $225,200 a year
+                        - listitem [ref=e154]:
+                          - generic [ref=e157]: Military leave
+                        - listitem [ref=e158]:
+                          - generic [ref=e161]: 401(k)
+                        - listitem [ref=e162]:
+                          - generic [ref=e165]: Health insurance
+                        - listitem [ref=e166]:
+                          - generic [ref=e169]: Paid time off
+                        - listitem [ref=e170]:
+                          - generic [ref=e173]: Vision insurance
+                        - listitem [ref=e174]:
+                          - generic [ref=e177]: Dental insurance
+                    - button "Save job Toggle" [ref=e179] [cursor=pointer]:
+                      - img [ref=e180]
+                  - list [ref=e184]:
+                    - listitem [ref=e185]: 5+ years of software engineering (C development); 3 years' experience with a Master's Degree.
+                    - listitem [ref=e186]: Experience with native Android development / analysis.
+            - listitem [ref=e188]:
+              - generic [ref=e192]:
+                - generic:
+                  - generic [ref=e195]:
+                    - generic [ref=e196]:
+                      - heading "full details of Android Developer / Hybrid role in Houston, TX /ONLY US Citizens and GC Candidates apply" [level=2] [ref=e197]:
+                        - button "full details of Android Developer / Hybrid role in Houston, TX /ONLY US Citizens and GC Candidates apply" [ref=e198] [cursor=pointer]: Android Developer / Hybrid role in Houston, TX /ONLY US Citizens and GC Candidates apply
+                      - generic [ref=e203]: Easily apply
+                    - generic [ref=e204]:
+                      - generic [ref=e206]:
+                        - generic [ref=e208]: Hudson Manpower
+                        - generic [ref=e209]: Hybrid work in Houston, TX
+                      - list [ref=e211]:
+                        - listitem [ref=e212]:
+                          - generic [ref=e215]: $40 an hour
+                        - listitem [ref=e216]:
+                          - generic [ref=e219]: Full-time
+                    - link "View similar jobs with this employer" [ref=e221] [cursor=pointer]:
+                      - /url: /addlLoc/redirect?tk=1joraedj1gf9v800&jk=2d110e4cf16f5b42&dest=%2Fjobs%3Fq%3Dandroid%2Bautomotive%2Bdeveloper%26nl%3D%26grpKey%3DoAEB8gcFdG5mZWy4D7_zyDuqEB4KCW5vcm10aXRsZRoRYW5kcm9pZCBkZXZlbG9wZXI%253D
+                      - text: View similar jobs with this employer
+                      - img [ref=e222]
+                    - button "Save job Toggle" [ref=e225] [cursor=pointer]:
+                      - img [ref=e226]
+                  - generic [ref=e228]:
+                    - list [ref=e230]:
+                      - listitem [ref=e231]: "Location : Hybrid role in Houston, TX.(1 Day Onsite 4days Remote)."
+                      - listitem [ref=e232]: Proficiency in Java/Kotlin programming languages for Android app development.
+                    - list [ref=e236]:
+                      - listitem [ref=e237]:
+                        - generic [ref=e238]:
+                          - text: View all
+                          - link "Hudson Manpower jobs in Houston, TX" [ref=e239] [cursor=pointer]:
+                            - /url: /q-hudson-manpower-l-houston,-tx-jobs.html
+                          - text: "-"
+                          - link "Houston jobs" [ref=e240] [cursor=pointer]:
+                            - /url: /l-houston,-tx-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Houston, TX" [ref=e241] [cursor=pointer]:
+                            - /url: /q-android-developer-l-houston,-tx-jobs.html
+                      - listitem [ref=e242]:
+                        - generic [ref=e243]:
+                          - text: "Salary Search:"
+                          - link "Android Developer / Hybrid role in Houston, TX /ONLY US Citizens and GC Candidates apply salaries in Houston, TX" [ref=e244] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/Houston--TX?campaignid=serp-more&fromjk=2d110e4cf16f5b42&from=serp-more
+            - listitem
+            - listitem [ref=e246]:
+              - generic [ref=e248]:
+                - generic:
+                  - generic [ref=e251]:
+                    - heading "full details of Senior Mobile Software Engineer, Global E-commerce Core Shopping and Experience" [level=2] [ref=e253]:
+                      - button "full details of Senior Mobile Software Engineer, Global E-commerce Core Shopping and Experience" [ref=e254] [cursor=pointer]: Senior Mobile Software Engineer, Global E-commerce Core Shopping and Experience
+                    - generic [ref=e255]:
+                      - generic [ref=e257]:
+                        - generic [ref=e259]: ByteDance
+                        - generic [ref=e260]: San Jose, CA
+                      - list [ref=e262]:
+                        - listitem [ref=e263]:
+                          - generic [ref=e266]: $156,000 - $387,600 a year
+                        - listitem [ref=e267]:
+                          - generic [ref=e270]: Paid parental leave
+                        - listitem [ref=e271]:
+                          - generic [ref=e274]: Parental leave
+                        - listitem [ref=e275]:
+                          - generic [ref=e278]: Health insurance
+                        - listitem [ref=e279]:
+                          - generic [ref=e282]: 401(k) matching
+                        - listitem [ref=e283]:
+                          - generic [ref=e286]: Vision insurance
+                        - listitem [ref=e287]:
+                          - generic [ref=e290]: Dental insurance
+                    - button "Save job Toggle" [ref=e292] [cursor=pointer]:
+                      - img [ref=e293]
+                  - generic [ref=e295]:
+                    - list [ref=e297]:
+                      - listitem [ref=e298]: As a Senior Android Engineer on the PDP team, you’ll collaborate closely with Product, Design, QA, Data, and Backend teams to deliver fast, delightful, and geo-…
+                    - list [ref=e302]:
+                      - listitem [ref=e303]:
+                        - generic [ref=e304]:
+                          - text: View all
+                          - link "ByteDance jobs in San Jose, CA" [ref=e305] [cursor=pointer]:
+                            - /url: /q-bytedance-l-san-jose,-ca-jobs.html
+                          - text: "-"
+                          - link "San Jose jobs" [ref=e306] [cursor=pointer]:
+                            - /url: /l-san-jose,-ca-jobs.html
+                          - text: "-"
+                          - link "Senior Software Engineer jobs in San Jose, CA" [ref=e307] [cursor=pointer]:
+                            - /url: /q-senior-software-engineer-l-san-jose,-ca-jobs.html
+                      - listitem [ref=e308]:
+                        - generic [ref=e309]:
+                          - text: "Salary Search:"
+                          - link "Senior Mobile Software Engineer, Global E-commerce Core Shopping and Experience salaries in San Jose, CA" [ref=e310] [cursor=pointer]:
+                            - /url: /career/senior-software-engineer/salaries/San-Jose--CA?campaignid=serp-more&fromjk=394dd5ecee0fb7dd&from=serp-more
+                      - listitem [ref=e311]:
+                        - generic [ref=e312]:
+                          - text: See popular
+                          - link "questions & answers about ByteDance" [ref=e313] [cursor=pointer]:
+                            - /url: /cmp/Bytedance/faq
+            - listitem [ref=e315]:
+              - generic [ref=e317]:
+                - generic:
+                  - generic [ref=e320]:
+                    - heading "full details of Android Engineer II - Air Shopping" [level=2] [ref=e322]:
+                      - button "full details of Android Engineer II - Air Shopping" [ref=e323] [cursor=pointer]: Android Engineer II - Air Shopping
+                    - generic [ref=e324]:
+                      - generic [ref=e326]:
+                        - generic [ref=e328]: Expedia
+                        - generic [ref=e329]: Seattle, WA
+                      - list [ref=e331]:
+                        - listitem [ref=e332]:
+                          - generic [ref=e335]: $119,000 - $190,500 a year
+                        - listitem [ref=e336]:
+                          - generic [ref=e339]: Full-time
+                        - listitem [ref=e340]:
+                          - generic [ref=e343]: On call
+                        - listitem [ref=e344]:
+                          - generic [ref=e347]: Parental leave
+                        - listitem [ref=e348]:
+                          - generic [ref=e351]: Health insurance
+                        - listitem [ref=e352]:
+                          - generic [ref=e355]: Paid time off
+                        - listitem [ref=e356]:
+                          - generic [ref=e359]: Employee discount
+                        - listitem [ref=e360]:
+                          - generic [ref=e363]: Vision insurance
+                        - listitem [ref=e364]:
+                          - generic [ref=e367]: Dental insurance
+                    - button "Save job Toggle" [ref=e369] [cursor=pointer]:
+                      - img [ref=e370]
+                  - generic [ref=e372]:
+                    - list [ref=e374]:
+                      - listitem [ref=e375]: We provide a full benefits package, including exciting travel perks, generous time-off, parental leave, a flexible work model (with some pretty cool offices),…
+                    - list [ref=e379]:
+                      - listitem [ref=e380]:
+                        - generic [ref=e381]:
+                          - text: View all
+                          - link "Expedia jobs in Seattle, WA" [ref=e382] [cursor=pointer]:
+                            - /url: /q-expedia-l-seattle,-wa-jobs.html
+                          - text: "-"
+                          - link "Seattle jobs" [ref=e383] [cursor=pointer]:
+                            - /url: /l-seattle,-wa-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Seattle, WA" [ref=e384] [cursor=pointer]:
+                            - /url: /q-android-developer-l-seattle,-wa-jobs.html
+                      - listitem [ref=e385]:
+                        - generic [ref=e386]:
+                          - text: "Salary Search:"
+                          - link "Android Engineer II - Air Shopping salaries in Seattle, WA" [ref=e387] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/Seattle--WA?campaignid=serp-more&fromjk=e6048391148cfa5f&from=serp-more
+                      - listitem [ref=e388]:
+                        - generic [ref=e389]:
+                          - text: See popular
+                          - link "questions & answers about Expedia" [ref=e390] [cursor=pointer]:
+                            - /url: /cmp/Expedia-Group/faq
+            - listitem [ref=e392]:
+              - generic [ref=e394]:
+                - generic:
+                  - generic [ref=e397]:
+                    - generic [ref=e398]:
+                      - heading "full details of Junior to Mid Level Android and/pr iOS Mobile Developer" [level=2] [ref=e399]:
+                        - button "full details of Junior to Mid Level Android and/pr iOS Mobile Developer" [ref=e400] [cursor=pointer]: Junior to Mid Level Android and/pr iOS Mobile Developer
+                      - generic [ref=e405]: Easily apply
+                    - generic [ref=e406]:
+                      - generic [ref=e408]:
+                        - generic [ref=e410]: Adidev Technologies Inc
+                        - generic [ref=e411]: Fort Worth, TX 76102
+                      - list [ref=e413]:
+                        - listitem [ref=e414]:
+                          - generic [ref=e417]: $30 - $40 an hour
+                        - listitem [ref=e418]:
+                          - generic [ref=e421]:
+                            - text: Full-time
+                            - generic [ref=e422]: "+1"
+                        - listitem [ref=e423]:
+                          - generic [ref=e426]: 40 hours per week
+                        - listitem [ref=e427]:
+                          - generic [ref=e430]: Relocation assistance
+                    - button "Save job Toggle" [ref=e432] [cursor=pointer]:
+                      - img [ref=e433]
+                  - generic [ref=e435]:
+                    - list [ref=e437]:
+                      - listitem [ref=e438]: Adidev Technologies is seeking entry and mid-level iOS and Android developers with at least 1 - 2 years of experience.
+                      - listitem [ref=e439]: Comfortable with Git and source control.
+                    - list [ref=e443]:
+                      - listitem [ref=e444]:
+                        - generic [ref=e445]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in Fort Worth, TX" [ref=e446] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-fort-worth,-tx-jobs.html
+                          - text: "-"
+                          - link "Fort Worth jobs" [ref=e447] [cursor=pointer]:
+                            - /url: /l-fort-worth,-tx-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Fort Worth, TX" [ref=e448] [cursor=pointer]:
+                            - /url: /q-android-developer-l-fort-worth,-tx-jobs.html
+                      - listitem [ref=e449]:
+                        - generic [ref=e450]:
+                          - text: "Salary Search:"
+                          - link "Junior to Mid Level Android and/pr iOS Mobile Developer salaries in Fort Worth, TX" [ref=e451] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/76102--TX?campaignid=serp-more&fromjk=e9887924fc2eef92&from=serp-more
+                      - listitem [ref=e452]:
+                        - generic [ref=e453]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e454] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem
+            - listitem [ref=e456]:
+              - generic [ref=e460]:
+                - generic:
+                  - generic [ref=e463]:
+                    - generic [ref=e464]:
+                      - heading "full details of Entry to Senior Level Mobile App Developer (iOS/Android)" [level=2] [ref=e465]:
+                        - button "full details of Entry to Senior Level Mobile App Developer (iOS/Android)" [ref=e466] [cursor=pointer]: Entry to Senior Level Mobile App Developer (iOS/Android)
+                      - generic [ref=e471]: Easily apply
+                    - generic [ref=e472]:
+                      - generic [ref=e474]:
+                        - generic [ref=e476]: Adidev Technologies Inc
+                        - generic [ref=e477]:
+                          - text: Seattle, WA 98164
+                          - generic [ref=e478]: (Downtown area)
+                      - list [ref=e480]:
+                        - listitem [ref=e481]:
+                          - generic [ref=e484]: $30 - $40 an hour
+                        - listitem [ref=e485]:
+                          - generic [ref=e488]:
+                            - text: Full-time
+                            - generic [ref=e489]: "+1"
+                        - listitem [ref=e490]:
+                          - generic [ref=e493]: 40 hours per week
+                        - listitem [ref=e494]:
+                          - generic [ref=e497]: Relocation assistance
+                    - link "View similar jobs with this employer" [ref=e499] [cursor=pointer]:
+                      - /url: /addlLoc/redirect?tk=1joraedj1gf9v800&jk=606968e70acf1919&dest=%2Fjobs%3Fq%3Dandroid%2Bautomotive%2Bdeveloper%26nl%3D%26grpKey%3DoAEB8gcFdG5mZWy4D8zT8C6qECIKCW5vcm10aXRsZRoVZW50cnkgbGV2ZWwgZGV2ZWxvcGVy
+                      - text: View similar jobs with this employer
+                      - img [ref=e500]
+                    - button "Save job Toggle" [ref=e503] [cursor=pointer]:
+                      - img [ref=e504]
+                  - generic [ref=e506]:
+                    - list [ref=e508]:
+                      - listitem [ref=e509]: Successful candidates must be open to relocating to new cities or states based on client assignments, typically spanning 6 to 18 months with the possibility of…
+                    - list [ref=e513]:
+                      - listitem [ref=e514]:
+                        - generic [ref=e515]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in Seattle, WA" [ref=e516] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-seattle,-wa-jobs.html
+                          - text: "-"
+                          - link "Seattle jobs" [ref=e517] [cursor=pointer]:
+                            - /url: /l-seattle,-wa-jobs.html
+                          - text: "-"
+                          - link "Entry Level Developer jobs in Seattle, WA" [ref=e518] [cursor=pointer]:
+                            - /url: /q-entry-level-developer-l-seattle,-wa-jobs.html
+                      - listitem [ref=e519]:
+                        - generic [ref=e520]:
+                          - text: "Salary Search:"
+                          - link "Entry to Senior Level Mobile App Developer (iOS/Android) salaries in Seattle, WA" [ref=e521] [cursor=pointer]:
+                            - /url: /career/entry-level-developer/salaries/98164--WA?campaignid=serp-more&fromjk=606968e70acf1919&from=serp-more
+                      - listitem [ref=e522]:
+                        - generic [ref=e523]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e524] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem [ref=e526]:
+              - generic [ref=e528]:
+                - generic:
+                  - generic [ref=e531]:
+                    - generic [ref=e532]:
+                      - heading "full details of Junior to Mid Level Android and/or iOS Developer" [level=2] [ref=e533]:
+                        - button "full details of Junior to Mid Level Android and/or iOS Developer" [ref=e534] [cursor=pointer]: Junior to Mid Level Android and/or iOS Developer
+                      - generic [ref=e539]: Easily apply
+                    - generic [ref=e540]:
+                      - generic [ref=e542]:
+                        - generic [ref=e544]: Adidev Technologies Inc
+                        - generic [ref=e545]:
+                          - text: Jacksonville, FL 32202
+                          - generic [ref=e546]: (Downtown area)
+                      - list [ref=e548]:
+                        - listitem [ref=e549]:
+                          - generic [ref=e552]: $30 - $40 an hour
+                        - listitem [ref=e553]:
+                          - generic [ref=e556]:
+                            - text: Full-time
+                            - generic [ref=e557]: "+1"
+                        - listitem [ref=e558]:
+                          - generic [ref=e561]: 40 hours per week
+                        - listitem [ref=e562]:
+                          - generic [ref=e565]: Relocation assistance
+                    - button "Save job Toggle" [ref=e567] [cursor=pointer]:
+                      - img [ref=e568]
+                  - generic [ref=e570]:
+                    - list [ref=e572]:
+                      - listitem [ref=e573]: Adidev Technologies is seeking entry and mid-level iOS and Android developers with at least 1 - 2 years of experience.
+                      - listitem [ref=e574]: Comfortable with Git and source control.
+                    - list [ref=e578]:
+                      - listitem [ref=e579]:
+                        - generic [ref=e580]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in Jacksonville, FL" [ref=e581] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-jacksonville,-fl-jobs.html
+                          - text: "-"
+                          - link "Jacksonville jobs" [ref=e582] [cursor=pointer]:
+                            - /url: /l-jacksonville,-fl-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Jacksonville, FL" [ref=e583] [cursor=pointer]:
+                            - /url: /q-android-developer-l-jacksonville,-fl-jobs.html
+                      - listitem [ref=e584]:
+                        - generic [ref=e585]:
+                          - text: "Salary Search:"
+                          - link "Junior to Mid Level Android and/or iOS Developer salaries in Jacksonville, FL" [ref=e586] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/32202--FL?campaignid=serp-more&fromjk=be9cc9ea1c6130b5&from=serp-more
+                      - listitem [ref=e587]:
+                        - generic [ref=e588]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e589] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem [ref=e591]:
+              - generic [ref=e595]:
+                - generic:
+                  - generic [ref=e598]:
+                    - generic [ref=e599]:
+                      - heading "full details of Android and/or iOS Mobile Developer" [level=2] [ref=e600]:
+                        - button "full details of Android and/or iOS Mobile Developer" [ref=e601] [cursor=pointer]: Android and/or iOS Mobile Developer
+                      - generic [ref=e606]: Easily apply
+                    - generic [ref=e607]:
+                      - generic [ref=e609]:
+                        - generic [ref=e611]: Adidev Technologies Inc
+                        - generic [ref=e612]: College Station, TX 77840
+                      - list [ref=e614]:
+                        - listitem [ref=e615]:
+                          - generic [ref=e618]: $30 - $40 an hour
+                        - listitem [ref=e619]:
+                          - generic [ref=e622]:
+                            - text: Full-time
+                            - generic [ref=e623]: "+1"
+                        - listitem [ref=e624]:
+                          - generic [ref=e627]: 40 hours per week
+                        - listitem [ref=e628]:
+                          - generic [ref=e631]: Relocation assistance
+                    - link "View similar jobs with this employer" [ref=e633] [cursor=pointer]:
+                      - /url: /addlLoc/redirect?tk=1joraedj1gf9v800&jk=5318e9aceb5680e6&dest=%2Fjobs%3Fq%3Dandroid%2Bautomotive%2Bdeveloper%26nl%3D%26grpKey%3DoAEB8gcFdG5mZWy4D8zT8C6qEB4KCW5vcm10aXRsZRoRYW5kcm9pZCBkZXZlbG9wZXI%253D
+                      - text: View similar jobs with this employer
+                      - img [ref=e634]
+                    - button "Save job Toggle" [ref=e637] [cursor=pointer]:
+                      - img [ref=e638]
+                  - generic [ref=e640]:
+                    - list [ref=e642]:
+                      - listitem [ref=e643]: Successful candidates must be open to relocating to new cities or states based on client assignments, typically spanning 6 to 18 months with the possibility of…
+                    - list [ref=e647]:
+                      - listitem [ref=e648]:
+                        - generic [ref=e649]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in College Station, TX" [ref=e650] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-college-station,-tx-jobs.html
+                          - text: "-"
+                          - link "College Station jobs" [ref=e651] [cursor=pointer]:
+                            - /url: /l-college-station,-tx-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in College Station, TX" [ref=e652] [cursor=pointer]:
+                            - /url: /q-android-developer-l-college-station,-tx-jobs.html
+                      - listitem [ref=e653]:
+                        - generic [ref=e654]:
+                          - text: "Salary Search:"
+                          - link "Android and/or iOS Mobile Developer salaries in College Station, TX" [ref=e655] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/77840--TX?campaignid=serp-more&fromjk=5318e9aceb5680e6&from=serp-more
+                      - listitem [ref=e656]:
+                        - generic [ref=e657]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e658] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem [ref=e660]:
+              - generic [ref=e662]:
+                - generic:
+                  - generic [ref=e665]:
+                    - generic [ref=e666]:
+                      - heading "full details of Entry-Mid iOS/Android Developer" [level=2] [ref=e667]:
+                        - button "full details of Entry-Mid iOS/Android Developer" [ref=e668] [cursor=pointer]: Entry-Mid iOS/Android Developer
+                      - generic [ref=e673]: Easily apply
+                    - generic [ref=e674]:
+                      - generic [ref=e676]:
+                        - generic [ref=e678]: Adidev Technologies Inc
+                        - generic [ref=e679]: North, SC 29112
+                      - list [ref=e681]:
+                        - listitem [ref=e682]:
+                          - generic [ref=e685]: $30 - $40 an hour
+                        - listitem [ref=e686]:
+                          - generic [ref=e689]:
+                            - text: Full-time
+                            - generic [ref=e690]: "+1"
+                        - listitem [ref=e691]:
+                          - generic [ref=e694]: 40 hours per week
+                        - listitem [ref=e695]:
+                          - generic [ref=e698]: Relocation assistance
+                    - button "Save job Toggle" [ref=e700] [cursor=pointer]:
+                      - img [ref=e701]
+                  - generic [ref=e703]:
+                    - list [ref=e705]:
+                      - listitem [ref=e706]: Successful candidates must be open to relocating to new cities or states based on client assignments, typically spanning 6 to 18 months with the possibility of…
+                    - list [ref=e710]:
+                      - listitem [ref=e711]:
+                        - generic [ref=e712]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in North, SC" [ref=e713] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-north,-sc-jobs.html
+                          - text: "-"
+                          - link "North jobs" [ref=e714] [cursor=pointer]:
+                            - /url: /l-north,-sc-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in North, SC" [ref=e715] [cursor=pointer]:
+                            - /url: /q-android-developer-l-north,-sc-jobs.html
+                      - listitem [ref=e716]:
+                        - generic [ref=e717]:
+                          - text: "Salary Search:"
+                          - link "Entry-Mid iOS/Android Developer salaries in North, SC" [ref=e718] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/29112--SC?campaignid=serp-more&fromjk=8c9dcfb69665185f&from=serp-more
+                      - listitem [ref=e719]:
+                        - generic [ref=e720]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e721] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem [ref=e723]:
+              - generic [ref=e727]:
+                - generic:
+                  - generic [ref=e730]:
+                    - generic [ref=e731]:
+                      - heading "full details of Entry to Mid Level Mobile Applications Developer" [level=2] [ref=e732]:
+                        - button "full details of Entry to Mid Level Mobile Applications Developer" [ref=e733] [cursor=pointer]: Entry to Mid Level Mobile Applications Developer
+                      - generic [ref=e738]: Easily apply
+                    - generic [ref=e739]:
+                      - generic [ref=e741]:
+                        - generic [ref=e743]: Adidev Technologies Inc
+                        - generic [ref=e744]:
+                          - text: Atlanta, GA 30334
+                          - generic [ref=e745]: (Adair Park area)
+                      - list [ref=e747]:
+                        - listitem [ref=e748]:
+                          - generic [ref=e751]: $30 - $40 an hour
+                        - listitem [ref=e752]:
+                          - generic [ref=e755]:
+                            - text: Full-time
+                            - generic [ref=e756]: "+1"
+                        - listitem [ref=e757]:
+                          - generic [ref=e760]: 40 hours per week
+                        - listitem [ref=e761]:
+                          - generic [ref=e764]: Relocation assistance
+                    - link "View similar jobs with this employer" [ref=e766] [cursor=pointer]:
+                      - /url: /addlLoc/redirect?tk=1joraedj1gf9v800&jk=2d5738ff97e223dd&dest=%2Fjobs%3Fq%3Dandroid%2Bautomotive%2Bdeveloper%26nl%3D%26grpKey%3DoAEB8gcFdG5mZWy4D8zT8C6qEC4KCW5vcm10aXRsZRohZW50cnkgbGV2ZWwgYXBwbGljYXRpb24gZGV2ZWxvcGVy
+                      - text: View similar jobs with this employer
+                      - img [ref=e767]
+                    - button "Save job Toggle" [ref=e770] [cursor=pointer]:
+                      - img [ref=e771]
+                  - generic [ref=e773]:
+                    - list [ref=e775]:
+                      - listitem [ref=e776]: Successful candidates must be open to relocating to new cities or states based on client assignments, typically spanning 6 to 18 months with the possibility of…
+                    - list [ref=e780]:
+                      - listitem [ref=e781]:
+                        - generic [ref=e782]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in Atlanta, GA" [ref=e783] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-atlanta,-ga-jobs.html
+                          - text: "-"
+                          - link "Atlanta jobs" [ref=e784] [cursor=pointer]:
+                            - /url: /l-atlanta,-ga-jobs.html
+                          - text: "-"
+                          - link "Entry Level Application Developer jobs in Atlanta, GA" [ref=e785] [cursor=pointer]:
+                            - /url: /q-entry-level-application-developer-l-atlanta,-ga-jobs.html
+                      - listitem [ref=e786]:
+                        - generic [ref=e787]:
+                          - text: "Salary Search:"
+                          - link "Entry to Mid Level Mobile Applications Developer salaries in Atlanta, GA" [ref=e788] [cursor=pointer]:
+                            - /url: /career/entry-level-application-developer/salaries/30334--GA?campaignid=serp-more&fromjk=2d5738ff97e223dd&from=serp-more
+                      - listitem [ref=e789]:
+                        - generic [ref=e790]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e791] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem
+            - listitem [ref=e793]:
+              - generic [ref=e795]:
+                - generic:
+                  - generic [ref=e798]:
+                    - generic [ref=e799]:
+                      - heading "full details of Entry to Mid to Senior Level Mobile App Developer." [level=2] [ref=e800]:
+                        - button "full details of Entry to Mid to Senior Level Mobile App Developer." [ref=e801] [cursor=pointer]: Entry to Mid to Senior Level Mobile App Developer.
+                      - generic [ref=e806]: Easily apply
+                    - generic [ref=e807]:
+                      - generic [ref=e809]:
+                        - generic [ref=e811]: Adidev Technologies Inc
+                        - generic [ref=e812]:
+                          - text: Providence, RI 02903
+                          - generic [ref=e813]: (Downtown area)
+                      - list [ref=e815]:
+                        - listitem [ref=e816]:
+                          - generic [ref=e819]: $30 - $40 an hour
+                        - listitem [ref=e820]:
+                          - generic [ref=e823]:
+                            - text: Full-time
+                            - generic [ref=e824]: "+1"
+                        - listitem [ref=e825]:
+                          - generic [ref=e828]: 40 hours per week
+                        - listitem [ref=e829]:
+                          - generic [ref=e832]: Relocation assistance
+                    - button "Save job Toggle" [ref=e834] [cursor=pointer]:
+                      - img [ref=e835]
+                  - generic [ref=e837]:
+                    - list [ref=e839]:
+                      - listitem [ref=e840]: Successful candidates must be open to relocating to new cities or states based on client assignments, typically spanning 6 to 18 months with the possibility of…
+                    - list [ref=e844]:
+                      - listitem [ref=e845]:
+                        - generic [ref=e846]:
+                          - text: View all
+                          - link "Adidev Technologies Inc jobs in Providence, RI" [ref=e847] [cursor=pointer]:
+                            - /url: /q-adidev-technologies-inc-l-providence,-ri-jobs.html
+                          - text: "-"
+                          - link "Providence jobs" [ref=e848] [cursor=pointer]:
+                            - /url: /l-providence,-ri-jobs.html
+                          - text: "-"
+                          - link "Entry Level Developer jobs in Providence, RI" [ref=e849] [cursor=pointer]:
+                            - /url: /q-entry-level-developer-l-providence,-ri-jobs.html
+                      - listitem [ref=e850]:
+                        - generic [ref=e851]:
+                          - text: "Salary Search:"
+                          - link "Entry to Mid to Senior Level Mobile App Developer. salaries in Providence, RI" [ref=e852] [cursor=pointer]:
+                            - /url: /career/entry-level-developer/salaries/02903--RI?campaignid=serp-more&fromjk=3a787d19666e6f14&from=serp-more
+                      - listitem [ref=e853]:
+                        - generic [ref=e854]:
+                          - text: See popular
+                          - link "questions & answers about Adidev Technologies Inc" [ref=e855] [cursor=pointer]:
+                            - /url: /cmp/Adidev-Technologies-Inc/faq
+            - listitem [ref=e857]:
+              - generic [ref=e859]:
+                - generic:
+                  - generic [ref=e862]:
+                    - generic [ref=e863]:
+                      - heading "full details of Android CNO Developer" [level=2] [ref=e864]:
+                        - button "full details of Android CNO Developer" [ref=e865] [cursor=pointer]: Android CNO Developer
+                      - generic [ref=e870]: Easily apply
+                    - generic [ref=e871]:
+                      - generic [ref=e873]:
+                        - generic [ref=e875]: PLEX Solutions, LLC
+                        - generic [ref=e876]: Dulles, VA 20189
+                      - list [ref=e878]:
+                        - listitem [ref=e879]:
+                          - generic [ref=e882]: $130,000 - $250,000 a year
+                        - listitem [ref=e883]:
+                          - generic [ref=e886]: Full-time
+                        - listitem [ref=e887]:
+                          - generic [ref=e890]: Health insurance
+                        - listitem [ref=e891]:
+                          - generic [ref=e894]: Profit sharing
+                    - button "Save job Toggle" [ref=e896] [cursor=pointer]:
+                      - img [ref=e897]
+                  - generic [ref=e899]:
+                    - list [ref=e901]:
+                      - listitem [ref=e902]: Mentor and lead junior-level developers to accomplish mission objectives;
+                      - listitem [ref=e903]: Design custom software tools and techniques for the Android platform;
+                    - list [ref=e907]:
+                      - listitem [ref=e908]:
+                        - generic [ref=e909]:
+                          - text: View all
+                          - link "PLEX Solutions, LLC jobs in Dulles, VA" [ref=e910] [cursor=pointer]:
+                            - /url: /q-plex-solutions,-llc-l-dulles,-va-jobs.html
+                          - text: "-"
+                          - link "Dulles jobs" [ref=e911] [cursor=pointer]:
+                            - /url: /l-dulles,-va-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Dulles, VA" [ref=e912] [cursor=pointer]:
+                            - /url: /q-android-developer-l-dulles,-va-jobs.html
+                      - listitem [ref=e913]:
+                        - generic [ref=e914]:
+                          - text: "Salary Search:"
+                          - link "Android CNO Developer salaries in Dulles, VA" [ref=e915] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/20189--VA?campaignid=serp-more&fromjk=3af58d98338aa748&from=serp-more
+            - listitem [ref=e917]:
+              - generic [ref=e919]:
+                - generic:
+                  - generic [ref=e922]:
+                    - generic [ref=e923]:
+                      - heading "full details of CNO Developer - Android and/or iOS" [level=2] [ref=e924]:
+                        - button "full details of CNO Developer - Android and/or iOS" [ref=e925] [cursor=pointer]: CNO Developer - Android and/or iOS
+                      - generic [ref=e927]:
+                        - generic [ref=e930]: Easily apply
+                        - generic [ref=e933]: Often replies in 3 days
+                    - generic [ref=e934]:
+                      - generic [ref=e936]:
+                        - generic [ref=e938]: Leading Path Consulting
+                        - generic [ref=e939]: McLean, VA 22102
+                      - list [ref=e941]:
+                        - listitem [ref=e942]:
+                          - generic [ref=e945]: $175,000 - $310,000 a year
+                        - listitem [ref=e946]:
+                          - generic [ref=e949]: Full-time
+                        - listitem [ref=e950]:
+                          - generic [ref=e953]: Tuition reimbursement
+                        - listitem [ref=e954]:
+                          - generic [ref=e957]: Health insurance
+                        - listitem [ref=e958]:
+                          - generic [ref=e961]: Paid time off
+                        - listitem [ref=e962]:
+                          - generic [ref=e965]: Vision insurance
+                        - listitem [ref=e966]:
+                          - generic [ref=e969]: Dental insurance
+                        - listitem [ref=e970]:
+                          - generic [ref=e973]: 401(k) 6% Match
+                    - button "Save job Toggle" [ref=e975] [cursor=pointer]:
+                      - img [ref=e976]
+                  - generic [ref=e978]:
+                    - list [ref=e980]:
+                      - listitem [ref=e981]: TS/SCI clearance required (will provide upgrade to FS Poly!).
+                      - listitem [ref=e982]: The CNO Developer will be expected to work with the team in determining and developing innovative…
+                    - list [ref=e986]:
+                      - listitem [ref=e987]:
+                        - generic [ref=e988]:
+                          - text: View all
+                          - link "Leading Path Consulting jobs in McLean, VA" [ref=e989] [cursor=pointer]:
+                            - /url: /q-leading-path-consulting-l-mclean,-va-jobs.html
+                          - text: "-"
+                          - link "McLean jobs" [ref=e990] [cursor=pointer]:
+                            - /url: /l-mclean,-va-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in McLean, VA" [ref=e991] [cursor=pointer]:
+                            - /url: /q-android-developer-l-mclean,-va-jobs.html
+                      - listitem [ref=e992]:
+                        - generic [ref=e993]:
+                          - text: "Salary Search:"
+                          - link "CNO Developer - Android and/or iOS salaries in McLean, VA" [ref=e994] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/22102--VA?campaignid=serp-more&fromjk=623c9f7fcc7cdf52&from=serp-more
+                      - listitem [ref=e995]:
+                        - generic [ref=e996]:
+                          - text: See popular
+                          - link "questions & answers about Leading Path Consulting" [ref=e997] [cursor=pointer]:
+                            - /url: /cmp/Leading-Path-Consulting/faq
+            - listitem [ref=e999]:
+              - generic [ref=e1001]:
+                - generic:
+                  - generic [ref=e1004]:
+                    - generic [ref=e1005]:
+                      - heading "full details of Android CNO Developer - (SB-2)" [level=2] [ref=e1006]:
+                        - button "full details of Android CNO Developer - (SB-2)" [ref=e1007] [cursor=pointer]: Android CNO Developer - (SB-2)
+                      - generic [ref=e1009]:
+                        - generic [ref=e1012]: Easily apply
+                        - generic [ref=e1015]: Often replies in 1 day
+                    - generic [ref=e1016]:
+                      - generic [ref=e1018]:
+                        - generic [ref=e1020]: Legato, LLC
+                        - generic [ref=e1021]: Annapolis Junction, MD 20701
+                      - list [ref=e1023]:
+                        - listitem [ref=e1024]:
+                          - generic [ref=e1027]: $150,000 - $175,000 a year
+                        - listitem [ref=e1028]:
+                          - generic [ref=e1031]: Full-time
+                        - listitem [ref=e1032]:
+                          - generic [ref=e1035]: Health insurance
+                        - listitem [ref=e1036]:
+                          - generic [ref=e1039]: 401(k) matching
+                        - listitem [ref=e1040]:
+                          - generic [ref=e1043]: Paid time off
+                        - listitem [ref=e1044]:
+                          - generic [ref=e1047]: Vision insurance
+                        - listitem [ref=e1048]:
+                          - generic [ref=e1051]: Dental insurance
+                    - button "Save job Toggle" [ref=e1053] [cursor=pointer]:
+                      - img [ref=e1054]
+                  - generic [ref=e1056]:
+                    - list [ref=e1058]:
+                      - listitem [ref=e1059]: "Security Clearance Required: TS/SCI w/ Polygraph."
+                      - listitem [ref=e1060]: "Salary Range: $150,000-$175,000, depending on experience."
+                      - listitem [ref=e1061]: Master's Degree in relevant field may be substituted…
+                    - list [ref=e1065]:
+                      - listitem [ref=e1066]:
+                        - generic [ref=e1067]:
+                          - text: View all
+                          - link "Legato, LLC jobs in Annapolis Junction, MD" [ref=e1068] [cursor=pointer]:
+                            - /url: /q-legato,-llc-l-annapolis-junction,-md-jobs.html
+                          - text: "-"
+                          - link "Annapolis Junction jobs" [ref=e1069] [cursor=pointer]:
+                            - /url: /l-annapolis-junction,-md-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Annapolis Junction, MD" [ref=e1070] [cursor=pointer]:
+                            - /url: /q-android-developer-l-annapolis-junction,-md-jobs.html
+                      - listitem [ref=e1071]:
+                        - generic [ref=e1072]:
+                          - text: "Salary Search:"
+                          - link "Android CNO Developer - (SB-2) salaries in Annapolis Junction, MD" [ref=e1073] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/20701--MD?campaignid=serp-more&fromjk=3e4e4d912587cbd8&from=serp-more
+            - listitem [ref=e1075]:
+              - generic [ref=e1077]:
+                - generic:
+                  - generic [ref=e1080]:
+                    - heading "full details of iOS/Android Developer - Multiple Opening" [level=2] [ref=e1082]:
+                      - button "full details of iOS/Android Developer - Multiple Opening" [ref=e1083] [cursor=pointer]: iOS/Android Developer - Multiple Opening
+                    - generic [ref=e1086]:
+                      - generic [ref=e1088]: Dynamic Interactive Business Systems
+                      - generic [ref=e1089]: Chicago, IL
+                    - button "Save job Toggle" [ref=e1091] [cursor=pointer]:
+                      - img [ref=e1092]
+                  - generic [ref=e1094]:
+                    - generic [ref=e1095]: "Apply : Email @ jobs@dibsysinc.com Or Call +1 (312) 912 -…"
+                    - list [ref=e1099]:
+                      - listitem [ref=e1100]:
+                        - generic [ref=e1101]:
+                          - text: View all
+                          - link "Dynamic Interactive Business Systems jobs in Chicago, IL" [ref=e1102] [cursor=pointer]:
+                            - /url: /q-dynamic-interactive-business-systems-l-chicago,-il-jobs.html
+                          - text: "-"
+                          - link "Chicago jobs" [ref=e1103] [cursor=pointer]:
+                            - /url: /l-chicago,-il-jobs.html
+                          - text: "-"
+                          - link "Android Developer jobs in Chicago, IL" [ref=e1104] [cursor=pointer]:
+                            - /url: /q-android-developer-l-chicago,-il-jobs.html
+                      - listitem [ref=e1105]:
+                        - generic [ref=e1106]:
+                          - text: "Salary Search:"
+                          - link "iOS/Android Developer - Multiple Opening salaries in Chicago, IL" [ref=e1107] [cursor=pointer]:
+                            - /url: /career/android-developer/salaries/Chicago--IL?campaignid=serp-more&fromjk=7840365e1678fb9d&from=serp-more
+            - listitem
+          - navigation "pagination" [ref=e1109]:
+            - list [ref=e1110]:
+              - listitem [ref=e1111]:
+                - link "1" [ref=e1112] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e1113]:
+                - link "2" [ref=e1114] [cursor=pointer]:
+                  - /url: /jobs?q=android+automotive+developer&start=10
+              - listitem [ref=e1115]:
+                - link "3" [ref=e1116] [cursor=pointer]:
+                  - /url: /jobs?q=android+automotive+developer&start=20
+              - listitem [ref=e1117]:
+                - link "4" [ref=e1118] [cursor=pointer]:
+                  - /url: /jobs?q=android+automotive+developer&start=30
+              - listitem [ref=e1119]:
+                - link "5" [ref=e1120] [cursor=pointer]:
+                  - /url: /jobs?q=android+automotive+developer&start=40
+              - listitem [ref=e1121]:
+                - link "Next Page" [ref=e1122] [cursor=pointer]:
+                  - /url: /jobs?q=android+automotive+developer&start=10
+                  - img [ref=e1123]
+          - generic [ref=e1129]:
+            - generic [ref=e1130]:
+              - generic [ref=e1132]:
+                - text: Get email updates for the latest
+                - strong [ref=e1133]: android automotive developer
+                - text: jobs
+              - generic [ref=e1134] [cursor=pointer]:
+                - switch [ref=e1135]
+                - img [ref=e1138]
+            - paragraph [ref=e1141]:
+              - text: By creating a job alert, you agree to our
+              - link "Terms (opens in a new tab)" [ref=e1142] [cursor=pointer]:
+                - /url: /legal?hl=en
+                - text: Terms
+                - img [ref=e1143]
+              - text: . You can change your consent settings at any time by unsubscribing or as detailed in our terms.
+          - generic [ref=e1146]:
+            - heading "Resume Resources:" [level=2] [ref=e1147]
+            - list [ref=e1148]:
+              - listitem [ref=e1149]:
+                - link "Resume Samples" [ref=e1150] [cursor=pointer]:
+                  - /url: https://www.indeed.com/career-advice/resume-samples?from=jobsearch_footer
+              - text: "-"
+              - listitem [ref=e1151]:
+                - link "Resume Templates" [ref=e1152] [cursor=pointer]:
+                  - /url: https://www.indeed.com/profile/resume-templates?from=jobsearch_footer
+          - generic [ref=e1153]:
+            - heading "Career Resources:" [level=2] [ref=e1154]
+            - list [ref=e1155]:
+              - listitem [ref=e1156]:
+                - link "Career Explorer" [ref=e1157] [cursor=pointer]:
+                  - /url: /career/salaries?from=jobsearch_footer
+              - text: "-"
+              - listitem [ref=e1158]:
+                - link "Explore High Paying Jobs" [ref=e1159] [cursor=pointer]:
+                  - /url: /explorer/
+          - generic [ref=e1160]:
+            - heading "Employer Resources:" [level=2] [ref=e1161]
+            - list [ref=e1162]:
+              - listitem [ref=e1163]:
+                - link "How to Write a Job Description" [ref=e1164] [cursor=pointer]:
+                  - /url: /hire/how-to-write-a-job-description?from=jobsearch_footer
+              - text: "-"
+              - listitem [ref=e1165]:
+                - link "How to Hire Employees" [ref=e1166] [cursor=pointer]:
+                  - /url: /hire/how-to-hire?from=jobsearch_footer
+      - contentinfo [ref=e1171]:
+        - generic [ref=e1172]:
+          - list [ref=e1173]:
+            - listitem [ref=e1174]:
+              - link "Hiring Lab" [ref=e1176] [cursor=pointer]:
+                - /url: https://www.hiringlab.org
+            - listitem [ref=e1177]:
+              - link "Career advice" [ref=e1179] [cursor=pointer]:
+                - /url: https://www.indeed.com/career-advice
+            - listitem [ref=e1180]:
+              - link "Browse jobs" [ref=e1182] [cursor=pointer]:
+                - /url: https://www.indeed.com/browsejobs
+            - listitem [ref=e1183]:
+              - link "Browse companies" [ref=e1185] [cursor=pointer]:
+                - /url: https://www.indeed.com/companies/browse-companies
+            - listitem [ref=e1186]:
+              - link "Salaries" [ref=e1188] [cursor=pointer]:
+                - /url: https://www.indeed.com/career/salaries
+            - listitem [ref=e1189]:
+              - link "Indeed Events" [ref=e1191] [cursor=pointer]:
+                - /url: https://www.indeedevents.com/
+            - listitem [ref=e1192]:
+              - link "Work at Indeed" [ref=e1194] [cursor=pointer]:
+                - /url: https://www.indeed.com/cmp/Indeed/about
+            - listitem [ref=e1195]:
+              - link "Countries" [ref=e1197] [cursor=pointer]:
+                - /url: https://www.indeed.com/worldwide
+            - listitem [ref=e1198]:
+              - link "About" [ref=e1200] [cursor=pointer]:
+                - /url: https://www.indeed.com/about
+            - listitem [ref=e1201]:
+              - link "Help" [ref=e1203] [cursor=pointer]:
+                - /url: https://www.indeed.com/help
+            - listitem [ref=e1204]:
+              - link "ESG at Indeed" [ref=e1206] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg?from=gnav-jobsearch--indeedmobile
+          - list [ref=e1207]:
+            - listitem [ref=e1208]: © 2026 Indeed
+            - listitem [ref=e1209]:
+              - link "Your Privacy Choices" [ref=e1211] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal/ccpa-dns?hl=en
+                - text: Your Privacy Choices
+                - img [ref=e1213]
+            - listitem [ref=e1218]:
+              - link "Accessibility at Indeed" [ref=e1220] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg/accessibility?hl=en
+            - listitem [ref=e1221]:
+              - link "Privacy Center and Ad Choices" [ref=e1223] [cursor=pointer]:
+                - /url: https://hrtechprivacy.com/brands/indeed#privacypolicy
+            - listitem [ref=e1224]:
+              - link "Terms" [ref=e1226] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal?hl=en
+          - list:
+            - listitem
+  - generic [ref=e1227]:
+    - text: This site is protected by reCAPTCHA and the Google
+    - link "Privacy Policy" [ref=e1228] [cursor=pointer]:
+      - /url: https://policies.google.com/privacy
+    - text: and
+    - link "Terms of Service" [ref=e1229] [cursor=pointer]:
+      - /url: https://policies.google.com/terms
+    - text: apply.

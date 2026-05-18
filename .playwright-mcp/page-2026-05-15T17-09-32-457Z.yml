@@ -1,0 +1,166 @@
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - heading "To view keyboard shortcuts, press question mark View keyboard shortcuts" [level=2] [ref=e3]:
+        - generic [ref=e4]: To view keyboard shortcuts, press question mark
+        - link "View keyboard shortcuts" [ref=e5] [cursor=pointer]:
+          - /url: /i/keyboard_shortcuts
+      - generic:
+        - generic:
+          - button "Grok" [ref=e6] [cursor=pointer]:
+            - img [ref=e7]
+          - button "Chat" [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+      - generic [ref=e14]:
+        - button "Skip to home timeline" [ref=e15] [cursor=pointer]
+        - button "Skip to trending" [ref=e17] [cursor=pointer]
+        - banner [ref=e19]:
+          - generic [ref=e21]:
+            - generic [ref=e22]:
+              - heading "X" [level=1] [ref=e24] [cursor=pointer]:
+                - link "X" [ref=e25]:
+                  - /url: /home
+                  - img [ref=e27]
+              - navigation "Primary" [ref=e31]:
+                - link "Home" [ref=e32] [cursor=pointer]:
+                  - /url: /home
+                  - img [ref=e35]
+                - link "Search and explore" [ref=e38] [cursor=pointer]:
+                  - /url: /explore
+                  - img [ref=e41]
+                - link "Notifications" [ref=e44] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=e47]
+                - link "Direct Messages" [ref=e50] [cursor=pointer]:
+                  - /url: /i/chat
+                  - img [ref=e53]
+                - link "Grok" [ref=e56] [cursor=pointer]:
+                  - /url: /i/grok
+                  - img [ref=e59]
+                - link "Bookmarks" [ref=e62] [cursor=pointer]:
+                  - /url: /i/bookmarks
+                  - img [ref=e65]
+                - link "Creator Studio" [ref=e68] [cursor=pointer]:
+                  - /url: /i/jf/creators/studio
+                  - img [ref=e71]
+                - link "Premium" [ref=e75] [cursor=pointer]:
+                  - /url: /i/premium_sign_up
+                  - img [ref=e78]
+                - link "Profile" [ref=e81] [cursor=pointer]:
+                  - /url: /IgorGanapolsky
+                  - img [ref=e84]
+                - button "More menu items" [ref=e87] [cursor=pointer]:
+                  - img [ref=e90]
+              - link "Post" [ref=e94] [cursor=pointer]:
+                - /url: /compose/post
+                - img [ref=e96]
+            - button "Account menu" [ref=e102] [cursor=pointer]:
+              - generic [ref=e110]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic "Igor Ganapolsky":
+                        - img "Igor Ganapolsky"
+        - main [ref=e113]:
+          - generic [ref=e116]:
+            - generic "Home timeline" [ref=e118]:
+              - generic [ref=e119]:
+                - generic [ref=e120]:
+                  - generic [ref=e125]:
+                    - button "Back" [ref=e127] [cursor=pointer]:
+                      - img [ref=e129]
+                    - search "Search" [ref=e137]:
+                      - generic [ref=e142]:
+                        - img [ref=e144]
+                        - combobox "Search query" [ref=e149]: "#androidautomotive"
+                    - button "More" [ref=e151] [cursor=pointer]:
+                      - img [ref=e153]
+                  - navigation [ref=e157]:
+                    - generic [ref=e158]:
+                      - generic:
+                        - button "Previous" [disabled]:
+                          - generic:
+                            - img
+                      - tablist [ref=e160]:
+                        - tab "Top" [ref=e161] [cursor=pointer]:
+                          - generic [ref=e164]: Top
+                        - tab "Latest" [selected] [ref=e165] [cursor=pointer]:
+                          - generic [ref=e168]: Latest
+                        - tab "People" [ref=e170] [cursor=pointer]:
+                          - generic [ref=e173]: People
+                        - tab "Media" [ref=e174] [cursor=pointer]:
+                          - generic [ref=e177]: Media
+                        - tab "Lists" [ref=e178] [cursor=pointer]:
+                          - generic [ref=e181]: Lists
+                      - generic:
+                        - button "Next" [disabled]:
+                          - generic:
+                            - img
+                - generic:
+                  - generic:
+                    - status:
+                      - button:
+                        - generic:
+                          - img
+                          - generic: See new posts
+              - progressbar "Loading timeline" [ref=e184]:
+                - img [ref=e186]
+            - generic "Trending" [ref=e193]:
+              - generic [ref=e194]:
+                - heading "Search filters" [level=2] [ref=e197]:
+                  - generic [ref=e198]: Search filters
+                - generic [ref=e200]:
+                  - generic [ref=e201]:
+                    - radiogroup "People" [ref=e203]:
+                      - generic [ref=e205]: People
+                      - generic [ref=e207] [cursor=pointer]:
+                        - generic [ref=e208]: From anyone
+                        - generic [ref=e209]:
+                          - img [ref=e212]
+                          - radio "From anyone" [checked] [ref=e215]
+                      - generic [ref=e217] [cursor=pointer]:
+                        - generic [ref=e218]: People you follow
+                        - radio "People you follow" [ref=e222]
+                    - radiogroup "Location" [ref=e224]:
+                      - generic [ref=e226]: Location
+                      - generic [ref=e228] [cursor=pointer]:
+                        - generic [ref=e229]: Anywhere
+                        - generic [ref=e230]:
+                          - img [ref=e233]
+                          - radio "Anywhere" [checked] [ref=e236]
+                      - generic [ref=e238] [cursor=pointer]:
+                        - generic [ref=e239]: Near you
+                        - radio "Near you" [ref=e243]
+                  - link "Advanced search" [ref=e245] [cursor=pointer]:
+                    - /url: /search-advanced?f=live
+                    - generic [ref=e246]: Advanced search
+                - progressbar "Loading timeline" [ref=e250]:
+                  - img [ref=e252]
+                - progressbar "Loading recommendations for users to follow" [ref=e258]:
+                  - img [ref=e260]
+                - navigation "Footer" [ref=e264]:
+                  - generic [ref=e265]:
+                    - link "Terms of Service" [ref=e266] [cursor=pointer]:
+                      - /url: https://x.com/tos
+                    - generic [ref=e267]: "|"
+                  - generic [ref=e268]:
+                    - link "Privacy Policy" [ref=e269] [cursor=pointer]:
+                      - /url: https://x.com/privacy
+                    - generic [ref=e270]: "|"
+                  - generic [ref=e271]:
+                    - link "Cookie Policy" [ref=e272] [cursor=pointer]:
+                      - /url: https://support.x.com/articles/20170514
+                    - generic [ref=e273]: "|"
+                  - generic [ref=e274]:
+                    - link "Accessibility" [ref=e275] [cursor=pointer]:
+                      - /url: https://help.x.com/resources/accessibility
+                    - generic [ref=e276]: "|"
+                  - generic [ref=e277]:
+                    - link "Ads info" [ref=e278] [cursor=pointer]:
+                      - /url: https://business.x.com/en/help/troubleshooting/how-twitter-ads-work.html?ref=web-twc-ao-gbl-adsinfo&utm_source=twc&utm_medium=web&utm_campaign=ao&utm_content=adsinfo
+                    - generic [ref=e279]: "|"
+                  - button "More" [ref=e280] [cursor=pointer]:
+                    - generic [ref=e281]:
+                      - text: More
+                      - img [ref=e282]
+                  - generic [ref=e285]: © 2026 X Corp.

@@ -1,0 +1,428 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=e4]: Skip to main content
+  - generic [ref=e6]:
+    - generic:
+      - generic [ref=e7]:
+        - generic: "I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app) : r/AndroidAutomotive"
+      - banner [ref=e10]:
+        - navigation [ref=e11]:
+          - link "Home" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img [ref=e17]
+          - search [ref=e34]:
+            - generic [ref=e36]:
+              - img [ref=e39]
+              - generic "Remove r/AndroidAutomotive filter and expand search to all of Reddit" [ref=e42] [cursor=pointer]:
+                - button [pressed] [ref=e43]:
+                  - img [ref=e45]
+                  - generic [ref=e48]: r/AndroidAutomotive
+                  - img [ref=e50]
+              - textbox "Remove r/AndroidAutomotive filter and expand search to all of Reddit" [ref=e53]:
+                - /placeholder: Search in ⁨r/AndroidAutomotive⁩
+          - generic [ref=e54]:
+            - link "Sign Up" [ref=e60] [cursor=pointer]:
+              - /url: https://www.reddit.com/register/
+              - generic [ref=e62]: Sign Up
+            - link "Log In" [ref=e66] [cursor=pointer]:
+              - /url: https://www.reddit.com/login/
+              - generic [ref=e68]: Log In
+            - button "Expand user menu" [ref=e73] [cursor=pointer]:
+              - img [ref=e76]
+              - generic [ref=e78]:
+                - generic: Expand user menu
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic:
+              - generic:
+                - link "Skip to Navigation" [ref=e82] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "Skip to Right Sidebar" [ref=e83] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=e84]:
+            - main [ref=e85]:
+              - 'generic "I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app) : r/AndroidAutomotive"'
+              - generic [ref=e86]:
+                - generic [ref=e87]:
+                  - generic [ref=e88]:
+                    - button "Back" [ref=e90] [cursor=pointer]:
+                      - img [ref=e93]
+                      - generic [ref=e95]:
+                        - generic: Back
+                    - link "Go to AndroidAutomotive" [ref=e98] [cursor=pointer]:
+                      - /url: /r/AndroidAutomotive/
+                      - img [ref=e102]
+                      - generic [ref=e104]:
+                        - generic: Go to AndroidAutomotive
+                    - group [ref=e105]:
+                      - generic [ref=e106]:
+                        - link "r/AndroidAutomotive" [ref=e109] [cursor=pointer]:
+                          - /url: /r/AndroidAutomotive/
+                        - generic [ref=e110]: •
+                        - time [ref=e111]: 2m ago
+                      - 'link "Author: eazyigz123" [ref=e116] [cursor=pointer]':
+                        - /url: /user/eazyigz123/
+                        - generic [ref=e117]: eazyigz123
+                  - button "Open user actions" [ref=e121] [cursor=pointer]:
+                    - img [ref=e124]
+                - 'heading "Post Title: I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app)" [level=1] [ref=e128]': I built a boilerplate to integrate Gemini AI into Android Auto (androidx.car.app)
+                - paragraph [ref=e133]:
+                  - text: Hey everyone, I've been experimenting with the new
+                  - code [ref=e134]: androidx.car.app
+                  - text: "library and found the template constraints and host validation to be quite a hurdle. I built and open-sourced a boilerplate that handles the setup and integrates Google's Generative AI SDK (Gemini) for voice-first automotive experiences. Features: Host validation, ListTemplate, Navigation, and Gemini integration. GitHub:"
+                  - link "https://github.com/IgorGanapolsky/AutoGemini-Boilerplate" [ref=e135] [cursor=pointer]:
+                    - /url: https://github.com/IgorGanapolsky/AutoGemini-Boilerplate
+                - generic [ref=e136]:
+                  - img [ref=e137]
+                  - generic [ref=e139]: "1"
+                  - img [ref=e140]
+              - separator [ref=e142]
+              - generic "More sales. Fewer abandoned carts. That's what you get when you sell with Shopify." [ref=e143]:
+                - generic [ref=e144]:
+                  - 'generic "Advertisement: More sales. Fewer abandoned carts. That''s what you get when you sell with Shopify." [ref=e145]':
+                    - 'link "Advertisement: More sales. Fewer abandoned carts. That''s what you get when you sell with Shopify." [ref=e146] [cursor=pointer]':
+                      - /url: https://alb.reddit.com/cr?za=oUO7LkD6_40yTA6FaXptFoT393t0952xBqDdabKeC9y3mnWVKqvOFqeVnZ6cnMV6ohOgLBap604dJQ1hFjtSJg00F9ESWUE6Q9D1pP24PfHDmqOFWRWTNVTG8YgHVWF7G_3cQsmIUiCE3pKqxmaK47bWoGalmi96h-wZJRp2I1C7_MwUgRg8qf9nYVOp88lHxDSaGU2De4ob73agbWemPQCKVBwsG4FQ_fQ_b4GhNOKCZ6oZaMMAHVa_T0Pkj96TZeuHo-R6gFGNKUKXw_fxfnTlUtfOP-5za7YngttXtkBcap299cCSwGJkPxeGirLriAIC4oKVdI3BWMwXqLra5Lc4Yl1dcVjNhqOXB0ImHVMTJK1AoaWfnSTNygnfOzMjL_sMJ5deKb6w4NECsp50qkb4HIK_j7VsRzVzVwWVuqHbGrw6r-DtfsJedSepcA-BQJrJnStH2PTlc4C7mR8PVNTHiupiYncw9QfwwOA7USOUS6ZRIBAlSkqd2Qb15uazrAWyQGHygJkXeVBrzU7WeWiqkPldI7ZpcX1MKMSvoiAeLsUI967kwXqsN_dsEh67WqCHYntU1Pg1mbPCex2f6tGPJqMtlYbC2oeeeZtJSuPuJAYbGKPdbrmi_rYPiL1POAkBfU6I33X-Spq_zOoI7e2dD6H4ufrepBvRx5CMrS5OtiYtm8er4-fqjpo1Hsjg1Ohl0Rz6vEZgncl5Wng&zp=YF9G2TXah5PUZkknCGo66tGNc0j21qlnNY8DyOBSHpmOjUWkQ5Wl-qNrhm4rSHjFrN_cMRJ7cYR3o0AINE_QmCVSbIn6asPYqjIK0v-rFIvTL6Pa85B0uNpikHHikUbrfNbzPb49fvv9bhcVwCQhPxUGy1WhkIruvg9qm9noMswkw_xNULeYU5WQN3cVn3drfqSCY5jcUmsHYQxNNUiGG1wWppdlviiDccIwQfG8FxkYp5DDqyg8vM0muhPrXlPzPVKGS21iJoSQw7c700cdmTnTyQ6j62q-5VEJ6ZMulBDInwhG7oBR-39vW-aRsDLs7nqToVimlMGdP6dmU4Zq97AH1a6Y2_G31U1xRPmvy1_GAfLfw6v2O9gdeKkEkr9Mpk2da4fD_-44b-lyx-_trwaN_w2vlcKoiRhEK_ooI4DG_UEn
+                  - generic [ref=e147]:
+                    - generic [ref=e148]:
+                      - link "u/shopify avatar shopify" [ref=e150] [cursor=pointer]:
+                        - /url: /user/shopify/
+                        - img "u/shopify avatar" [ref=e153]
+                        - generic [ref=e154]: shopify
+                      - generic [ref=e155]: •
+                      - link "Promoted" [ref=e157] [cursor=pointer]:
+                        - /url: /user/shopify/
+                        - generic [ref=e158]: Promoted
+                      - link [ref=e160] [cursor=pointer]:
+                        - /url: https://alb.reddit.com/cr?za=oUO7LkD6_40yTA6FaXptFoT393t0952xBqDdabKeC9y3mnWVKqvOFqeVnZ6cnMV6ohOgLBap604dJQ1hFjtSJg00F9ESWUE6Q9D1pP24PfHDmqOFWRWTNVTG8YgHVWF7G_3cQsmIUiCE3pKqxmaK47bWoGalmi96h-wZJRp2I1C7_MwUgRg8qf9nYVOp88lHxDSaGU2De4ob73agbWemPQCKVBwsG4FQ_fQ_b4GhNOKCZ6oZaMMAHVa_T0Pkj96TZeuHo-R6gFGNKUKXw_fxfnTlUtfOP-5za7YngttXtkBcap299cCSwGJkPxeGirLriAIC4oKVdI3BWMwXqLra5Lc4Yl1dcVjNhqOXB0ImHVMTJK1AoaWfnSTNygnfOzMjL_sMJ5deKb6w4NECsp50qkb4HIK_j7VsRzVzVwWVuqHbGrw6r-DtfsJedSepcA-BQJrJnStH2PTlc4C7mR8PVNTHiupiYncw9QfwwOA7USOUS6ZRIBAlSkqd2Qb15uazrAWyQGHygJkXeVBrzU7WeWiqkPldI7ZpcX1MKMSvoiAeLsUI967kwXqsN_dsEh67WqCHYntU1Pg1mbPCex2f6tGPJqMtlYbC2oeeeZtJSuPuJAYbGKPdbrmi_rYPiL1POAkBfU6I33X-Spq_zOoI7e2dD6H4ufrepBvRx5CMrS5OtiYtm8er4-fqjpo1Hsjg1Ohl0Rz6vEZgncl5Wng&zp=YF9G2TXah5PUZkknCGo66tGNc0j21qlnNY8DyOBSHpmOjUWkQ5Wl-qNrhm4rSHjFrN_cMRJ7cYR3o0AINE_QmCVSbIn6asPYqjIK0v-rFIvTL6Pa85B0uNpikHHikUbrfNbzPb49fvv9bhcVwCQhPxUGy1WhkIruvg9qm9noMswkw_xNULeYU5WQN3cVn3drfqSCY5jcUmsHYQxNNUiGG1wWppdlviiDccIwQfG8FxkYp5DDqyg8vM0muhPrXlPzPVKGS21iJoSQw7c700cdmTnTyQ6j62q-5VEJ6ZMulBDInwhG7oBR-39vW-aRsDLs7nqToVimlMGdP6dmU4Zq97AH1a6Y2_G31U1xRPmvy1_GAfLfw6v2O9gdeKkEkr9Mpk2da4fD_-44b-lyx-_trwaN_w2vlcKoiRhEK_ooI4DG_UEn
+                    - button "Open user actions" [ref=e165] [cursor=pointer]:
+                      - img [ref=e168]
+                  - generic [ref=e171]:
+                    - generic [ref=e172]:
+                      - link "More sales. Fewer abandoned carts. That's what you get when you sell with Shopify." [ref=e174] [cursor=pointer]:
+                        - /url: https://alb.reddit.com/cr?za=oUO7LkD6_40yTA6FaXptFoT393t0952xBqDdabKeC9y3mnWVKqvOFqeVnZ6cnMV6ohOgLBap604dJQ1hFjtSJg00F9ESWUE6Q9D1pP24PfHDmqOFWRWTNVTG8YgHVWF7G_3cQsmIUiCE3pKqxmaK47bWoGalmi96h-wZJRp2I1C7_MwUgRg8qf9nYVOp88lHxDSaGU2De4ob73agbWemPQCKVBwsG4FQ_fQ_b4GhNOKCZ6oZaMMAHVa_T0Pkj96TZeuHo-R6gFGNKUKXw_fxfnTlUtfOP-5za7YngttXtkBcap299cCSwGJkPxeGirLriAIC4oKVdI3BWMwXqLra5Lc4Yl1dcVjNhqOXB0ImHVMTJK1AoaWfnSTNygnfOzMjL_sMJ5deKb6w4NECsp50qkb4HIK_j7VsRzVzVwWVuqHbGrw6r-DtfsJedSepcA-BQJrJnStH2PTlc4C7mR8PVNTHiupiYncw9QfwwOA7USOUS6ZRIBAlSkqd2Qb15uazrAWyQGHygJkXeVBrzU7WeWiqkPldI7ZpcX1MKMSvoiAeLsUI967kwXqsN_dsEh67WqCHYntU1Pg1mbPCex2f6tGPJqMtlYbC2oeeeZtJSuPuJAYbGKPdbrmi_rYPiL1POAkBfU6I33X-Spq_zOoI7e2dD6H4ufrepBvRx5CMrS5OtiYtm8er4-fqjpo1Hsjg1Ohl0Rz6vEZgncl5Wng&zp=YF9G2TXah5PUZkknCGo66tGNc0j21qlnNY8DyOBSHpmOjUWkQ5Wl-qNrhm4rSHjFrN_cMRJ7cYR3o0AINE_QmCVSbIn6asPYqjIK0v-rFIvTL6Pa85B0uNpikHHikUbrfNbzPb49fvv9bhcVwCQhPxUGy1WhkIruvg9qm9noMswkw_xNULeYU5WQN3cVn3drfqSCY5jcUmsHYQxNNUiGG1wWppdlviiDccIwQfG8FxkYp5DDqyg8vM0muhPrXlPzPVKGS21iJoSQw7c700cdmTnTyQ6j62q-5VEJ6ZMulBDInwhG7oBR-39vW-aRsDLs7nqToVimlMGdP6dmU4Zq97AH1a6Y2_G31U1xRPmvy1_GAfLfw6v2O9gdeKkEkr9Mpk2da4fD_-44b-lyx-_trwaN_w2vlcKoiRhEK_ooI4DG_UEn
+                        - generic: More sales. Fewer abandoned carts. That's what you get when you sell with Shopify.
+                      - generic [ref=e175]:
+                        - link [ref=e177] [cursor=pointer]:
+                          - /url: https://alb.reddit.com/cr?za=oUO7LkD6_40yTA6FaXptFoT393t0952xBqDdabKeC9y3mnWVKqvOFqeVnZ6cnMV6ohOgLBap604dJQ1hFjtSJg00F9ESWUE6Q9D1pP24PfHDmqOFWRWTNVTG8YgHVWF7G_3cQsmIUiCE3pKqxmaK47bWoGalmi96h-wZJRp2I1C7_MwUgRg8qf9nYVOp88lHxDSaGU2De4ob73agbWemPQCKVBwsG4FQ_fQ_b4GhNOKCZ6oZaMMAHVa_T0Pkj96TZeuHo-R6gFGNKUKXw_fxfnTlUtfOP-5za7YngttXtkBcap299cCSwGJkPxeGirLriAIC4oKVdI3BWMwXqLra5Lc4Yl1dcVjNhqOXB0ImHVMTJK1AoaWfnSTNygnfOzMjL_sMJ5deKb6w4NECsp50qkb4HIK_j7VsRzVzVwWVuqHbGrw6r-DtfsJedSepcA-BQJrJnStH2PTlc4C7mR8PVNTHiupiYncw9QfwwOA7USOUS6ZRIBAlSkqd2Qb15uazrAWyQGHygJkXeVBrzU7WeWiqkPldI7ZpcX1MKMSvoiAeLsUI967kwXqsN_dsEh67WqCHYntU1Pg1mbPCex2f6tGPJqMtlYbC2oeeeZtJSuPuJAYbGKPdbrmi_rYPiL1POAkBfU6I33X-Spq_zOoI7e2dD6H4ufrepBvRx5CMrS5OtiYtm8er4-fqjpo1Hsjg1Ohl0Rz6vEZgncl5Wng&zp=YF9G2TXah5PUZkknCGo66tGNc0j21qlnNY8DyOBSHpmOjUWkQ5Wl-qNrhm4rSHjFrN_cMRJ7cYR3o0AINE_QmCVSbIn6asPYqjIK0v-rFIvTL6Pa85B0uNpikHHikUbrfNbzPb49fvv9bhcVwCQhPxUGy1WhkIruvg9qm9noMswkw_xNULeYU5WQN3cVn3drfqSCY5jcUmsHYQxNNUiGG1wWppdlviiDccIwQfG8FxkYp5DDqyg8vM0muhPrXlPzPVKGS21iJoSQw7c700cdmTnTyQ6j62q-5VEJ6ZMulBDInwhG7oBR-39vW-aRsDLs7nqToVimlMGdP6dmU4Zq97AH1a6Y2_G31U1xRPmvy1_GAfLfw6v2O9gdeKkEkr9Mpk2da4fD_-44b-lyx-_trwaN_w2vlcKoiRhEK_ooI4DG_UEn
+                        - generic [ref=e178]:
+                          - link "Sign Up" [ref=e180] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=oUO7LkD6_40yTA6FaXptFoT393t0952xBqDdabKeC9y3mnWVKqvOFqeVnZ6cnMV6ohOgLBap604dJQ1hFjtSJg00F9ESWUE6Q9D1pP24PfHDmqOFWRWTNVTG8YgHVWF7G_3cQsmIUiCE3pKqxmaK47bWoGalmi96h-wZJRp2I1C7_MwUgRg8qf9nYVOp88lHxDSaGU2De4ob73agbWemPQCKVBwsG4FQ_fQ_b4GhNOKCZ6oZaMMAHVa_T0Pkj96TZeuHo-R6gFGNKUKXw_fxfnTlUtfOP-5za7YngttXtkBcap299cCSwGJkPxeGirLriAIC4oKVdI3BWMwXqLra5Lc4Yl1dcVjNhqOXB0ImHVMTJK1AoaWfnSTNygnfOzMjL_sMJ5deKb6w4NECsp50qkb4HIK_j7VsRzVzVwWVuqHbGrw6r-DtfsJedSepcA-BQJrJnStH2PTlc4C7mR8PVNTHiupiYncw9QfwwOA7USOUS6ZRIBAlSkqd2Qb15uazrAWyQGHygJkXeVBrzU7WeWiqkPldI7ZpcX1MKMSvoiAeLsUI967kwXqsN_dsEh67WqCHYntU1Pg1mbPCex2f6tGPJqMtlYbC2oeeeZtJSuPuJAYbGKPdbrmi_rYPiL1POAkBfU6I33X-Spq_zOoI7e2dD6H4ufrepBvRx5CMrS5OtiYtm8er4-fqjpo1Hsjg1Ohl0Rz6vEZgncl5Wng&zp=YF9G2TXah5PUZkknCGo66tGNc0j21qlnNY8DyOBSHpmOjUWkQ5Wl-qNrhm4rSHjFrN_cMRJ7cYR3o0AINE_QmCVSbIn6asPYqjIK0v-rFIvTL6Pa85B0uNpikHHikUbrfNbzPb49fvv9bhcVwCQhPxUGy1WhkIruvg9qm9noMswkw_xNULeYU5WQN3cVn3drfqSCY5jcUmsHYQxNNUiGG1wWppdlviiDccIwQfG8FxkYp5DDqyg8vM0muhPrXlPzPVKGS21iJoSQw7c700cdmTnTyQ6j62q-5VEJ6ZMulBDInwhG7oBR-39vW-aRsDLs7nqToVimlMGdP6dmU4Zq97AH1a6Y2_G31U1xRPmvy1_GAfLfw6v2O9gdeKkEkr9Mpk2da4fD_-44b-lyx-_trwaN_w2vlcKoiRhEK_ooI4DG_UEn
+                            - generic [ref=e182]:
+                              - generic: Sign Up
+                          - link "shopify.com" [ref=e185] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=oUO7LkD6_40yTA6FaXptFoT393t0952xBqDdabKeC9y3mnWVKqvOFqeVnZ6cnMV6ohOgLBap604dJQ1hFjtSJg00F9ESWUE6Q9D1pP24PfHDmqOFWRWTNVTG8YgHVWF7G_3cQsmIUiCE3pKqxmaK47bWoGalmi96h-wZJRp2I1C7_MwUgRg8qf9nYVOp88lHxDSaGU2De4ob73agbWemPQCKVBwsG4FQ_fQ_b4GhNOKCZ6oZaMMAHVa_T0Pkj96TZeuHo-R6gFGNKUKXw_fxfnTlUtfOP-5za7YngttXtkBcap299cCSwGJkPxeGirLriAIC4oKVdI3BWMwXqLra5Lc4Yl1dcVjNhqOXB0ImHVMTJK1AoaWfnSTNygnfOzMjL_sMJ5deKb6w4NECsp50qkb4HIK_j7VsRzVzVwWVuqHbGrw6r-DtfsJedSepcA-BQJrJnStH2PTlc4C7mR8PVNTHiupiYncw9QfwwOA7USOUS6ZRIBAlSkqd2Qb15uazrAWyQGHygJkXeVBrzU7WeWiqkPldI7ZpcX1MKMSvoiAeLsUI967kwXqsN_dsEh67WqCHYntU1Pg1mbPCex2f6tGPJqMtlYbC2oeeeZtJSuPuJAYbGKPdbrmi_rYPiL1POAkBfU6I33X-Spq_zOoI7e2dD6H4ufrepBvRx5CMrS5OtiYtm8er4-fqjpo1Hsjg1Ohl0Rz6vEZgncl5Wng&zp=YF9G2TXah5PUZkknCGo66tGNc0j21qlnNY8DyOBSHpmOjUWkQ5Wl-qNrhm4rSHjFrN_cMRJ7cYR3o0AINE_QmCVSbIn6asPYqjIK0v-rFIvTL6Pa85B0uNpikHHikUbrfNbzPb49fvv9bhcVwCQhPxUGy1WhkIruvg9qm9noMswkw_xNULeYU5WQN3cVn3drfqSCY5jcUmsHYQxNNUiGG1wWppdlviiDccIwQfG8FxkYp5DDqyg8vM0muhPrXlPzPVKGS21iJoSQw7c700cdmTnTyQ6j62q-5VEJ6ZMulBDInwhG7oBR-39vW-aRsDLs7nqToVimlMGdP6dmU4Zq97AH1a6Y2_G31U1xRPmvy1_GAfLfw6v2O9gdeKkEkr9Mpk2da4fD_-44b-lyx-_trwaN_w2vlcKoiRhEK_ooI4DG_UEn
+                            - generic: shopify.com
+                    - generic [ref=e186] [cursor=pointer]:
+                      - 'img "Clickable image which will reveal the video player: More sales. Fewer abandoned carts. That''s what you get when you sell with Shopify." [ref=e187]'
+                      - button "Play video" [ref=e188]:
+                        - img [ref=e189]
+                  - generic:
+                    - generic:
+                      - button "Collapse video player" [ref=e191] [cursor=pointer]:
+                        - img [ref=e192]
+                        - generic [ref=e194]:
+                          - generic: Collapse video player
+                      - generic [ref=e200]:
+                        - generic [ref=e201]:
+                          - button "Toggle playback" [ref=e202] [cursor=pointer]:
+                            - img [ref=e203]
+                          - generic "Media time" [ref=e205]
+                          - generic [ref=e211]:
+                            - generic [ref=e212]: 0:00
+                            - generic [ref=e213]: / 0:00
+                          - button "Toggle captions" [ref=e214] [cursor=pointer]:
+                            - img [ref=e215]
+                          - generic [ref=e218]:
+                            - button "Settings" [ref=e219] [cursor=pointer]:
+                              - img [ref=e220]
+                            - generic:
+                              - button:
+                                - generic:
+                                  - img
+                                - generic: Auto
+                          - button "Toggle fullscreen" [ref=e222] [cursor=pointer]:
+                            - img [ref=e223]
+                        - button "Toggle volume" [ref=e228] [cursor=pointer]:
+                          - img [ref=e229]
+              - separator [ref=e232]
+              - generic [ref=e234]:
+                - region "Comments":
+                  - heading "Comments Section" [level=1] [ref=e235]
+            - generic [ref=e236]:
+              - generic [ref=e237]:
+                - complementary [ref=e240]:
+                  - generic [ref=e241]:
+                    - generic [ref=e242]: New to Reddit?
+                    - paragraph [ref=e243]: Create your account and connect with a world of communities.
+                  - generic [ref=e244]:
+                    - generic [ref=e252]:
+                      - button "Continue with Google. Opens in new tab" [ref=e254] [cursor=pointer]:
+                        - generic [ref=e256]:
+                          - img [ref=e258]
+                          - generic [ref=e265]: Continue with Google
+                      - iframe [ref=e266]:
+                        - button "Continue as Igor, iganapolsky@gmail.com. Opens in new tab" [ref=f147e3] [cursor=pointer]:
+                          - generic [ref=f147e5]:
+                            - img "Igor's profile image" [ref=f147e6]
+                            - generic [ref=f147e7]:
+                              - generic [ref=f147e8]: Continue as Igor
+                              - generic [ref=f147e10]: iganapolsky@gmail.com
+                            - img [ref=f147e12]
+                    - link "Continue with Email" [ref=e268] [cursor=pointer]:
+                      - /url: https://www.reddit.com/register/
+                      - generic [ref=e271]:
+                        - img [ref=e272]
+                        - generic [ref=e274]: Continue with Email
+                  - link "Continue with Phone Number" [ref=e277] [cursor=pointer]:
+                    - /url: https://www.reddit.com/login/
+                    - generic [ref=e280]:
+                      - img [ref=e281]
+                      - generic [ref=e284]: Continue with Phone Number
+                  - generic [ref=e285]:
+                    - text: By continuing, you agree to our
+                    - link "User Agreement" [ref=e286] [cursor=pointer]:
+                      - /url: https://www.redditinc.com/policies/user-agreement
+                    - text: and acknowledge that you understand the
+                    - link "Privacy Policy" [ref=e287] [cursor=pointer]:
+                      - /url: https://www.redditinc.com/policies/privacy-policy
+                    - text: .
+                - complementary "Related Answers Section" [ref=e289]:
+                  - heading "Related Answers Section" [level=1] [ref=e290]
+                  - generic [ref=e291]:
+                    - img [ref=e293]
+                    - generic [ref=e295]: Related Answers
+                  - generic [ref=e296]:
+                    - generic [ref=e298]:
+                      - generic [ref=e299]:
+                        - generic [ref=e300]: Top Android Auto apps for road trips
+                        - generic [ref=e301]:
+                          - paragraph [ref=e302]:
+                            - text: For Android Auto road trips,
+                            - strong [ref=e303]: navigation and EV-specific apps like A Better Routeplanner (ABRP) and OsmAnd
+                            - text: are highly recommended by Redditors, along with specialized apps for
+                            - strong [ref=e304]: weather and custom head unit experiences
+                            - text: .
+                          - heading "Essential Navigation & EV Planning" [level=3] [ref=e305]
+                          - list [ref=e306]:
+                            - listitem [ref=e307]:
+                              - paragraph [ref=e308]:
+                                - strong [ref=e309]: ABRP (A Better Routeplanner) is favored for EV road trips
+                                - text: ", offering more charging choices and often integrating with car data for state of charge, even though its live charger feed can be inconsistent."
+                                - link "\"I still prefer ABRP over Google Maps, mainly because ABRP also allows for more choices when it comes to chargers.\"" [ref=e310] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/abetterrouteplanner/comments/1se9adx/abrp_on_android_automotive_during_long_road_trip/
+                                  - text: "\"I still prefer ABRP over Google Maps, mainly because ABRP also allows for more choices when it comes to chargers.\""
+                                  - img [ref=e312]
+                            - listitem [ref=e314]:
+                              - paragraph [ref=e315]:
+                                - strong [ref=e316]: OsmAnd provides a customizable navigation alternative
+                                - text: ", with some users preferring its offline capabilities and the ability to run it on de-Googled ROMs for greater control."
+                                - link "\"Free version of OsmAnd with Maps+ or Pro plans has AA features.\"" [ref=e317] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/OsmAnd/comments/1rjscbp/comment/o8fyib1/
+                                  - text: "\"Free version of OsmAnd with Maps+ or Pro plans has AA features.\""
+                                  - img [ref=e319]
+                            - listitem [ref=e321]:
+                              - paragraph [ref=e322]:
+                                - strong [ref=e323]: Google Maps is improving for EVs
+                                - text: ", with new features allowing it to display estimated battery usage and automatically add charging stops, although some users note its live data integration and charger database still need refinement."
+                                - link "\"It’s quite accurate, even when pulling the trailer it readjust.\"" [ref=e324] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/abetterrouteplanner/comments/1s8vryr/comment/odpaq4k/
+                                  - text: "\"It’s quite accurate, even when pulling the trailer it readjust.\""
+                                  - img [ref=e326]
+                          - heading "Specialized Apps & Customizations" [level=3] [ref=e328]
+                          - list [ref=e329]:
+                            - listitem [ref=e330]:
+                              - paragraph [ref=e331]:
+                                - strong [ref=e332]: AutoZen offers a driving companion for Android
+                                - text: that provides an Android Auto-like experience on phones or head units without native AA, focusing on music, navigation, and notifications with privacy in mind.
+                                - link "\"AutoZen is basically a driving companion for Android. It helps you stay focused while driving.\"" [ref=e333] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/Androidheadunits/comments/1pnygiq/i_built_an_navigation_app_with_features_like/
+                                  - text: "\"AutoZen is basically a"
+                                  - strong [ref=e334]: driving companion for Android
+                                  - text: . It helps you stay focused while driving."
+                                  - img [ref=e336]
+                            - listitem [ref=e338]:
+                              - paragraph [ref=e339]:
+                                - strong [ref=e340]: StreamflixAA allows for in-car media streaming
+                                - text: with native Android Auto support, enabling users to watch movies and shows from their own media server or through imported providers.
+                                - link "\"Full native AA integration via CarAppService — no screen mirroring, no hacks.\"" [ref=e341] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/AndroidAuto/comments/1s2nqfw/streamflixaa_android_auto_streaming_app_and_a/
+                                  - text: "\"Full native AA integration via CarAppService — no screen mirroring, no hacks.\""
+                                  - img [ref=e343]
+                            - listitem [ref=e345]:
+                              - paragraph [ref=e346]:
+                                - strong [ref=e347]: Apps that leverage OBD-II data
+                                - text: can provide real-time vehicle telemetry like coolant temperature, engine oil temperature, and battery voltage, which is particularly useful for those towing or wanting detailed vehicle insights.
+                                - link "\"An app that displayed these readings in real time would be useful.\"" [ref=e348] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/AndroidAuto/comments/1sw6tko/comment/oidnmvv/
+                                  - text: "\"An app that displayed these readings in real time would be useful.\""
+                                  - img [ref=e350]
+                          - heading "Weather & Road Condition Apps" [level=3] [ref=e352]
+                          - list [ref=e353]:
+                            - listitem [ref=e354]:
+                              - paragraph [ref=e355]:
+                                - strong [ref=e356]: Dedicated weather apps like "on the way" or state DOT apps
+                                - text: are recommended for proactive road trip planning, providing weather conditions along the entire route, crucial for avoiding extreme weather. "There’s this app called
+                                - link "\"on the way”. It provides weather for the entirety of your route.\"" [ref=e357] [cursor=pointer]:
+                                  - /url: https://www.reddit.com/r/roadtrip/comments/1ratvyb/comment/o6m3qar/
+                                  - text: "\"on the way”. It provides weather for the entirety of your route.\""
+                                  - img [ref=e359]
+                          - paragraph [ref=e361]: Have you considered using a phone vent mount to help mitigate overheating issues during long road trips with Android Auto?
+                      - link "See Answer" [ref=e366] [cursor=pointer]:
+                        - /url: https://www.reddit.com/answers/adb785e5-29ab-4073-8020-668a1a4f38cb/?q=Top+Android+Auto+apps+for+road+trips&source=PDP
+                        - generic [ref=e368]: See Answer
+                    - link "Best cars compatible with Android Automotive" [ref=e370] [cursor=pointer]:
+                      - /url: https://www.reddit.com/answers/4d480a45-a5ed-46d1-a530-027ea91da74b/?q=Best+cars+compatible+with+Android+Automotive&source=PDP
+                      - generic [ref=e373]: Best cars compatible with Android Automotive
+                      - img [ref=e376]
+                    - link "Latest features in Android Auto updates" [ref=e379] [cursor=pointer]:
+                      - /url: https://www.reddit.com/answers/ef47e26b-17f5-4033-93ab-94eb8fd1664a/?q=Latest+features+in+Android+Auto+updates&source=PDP
+                      - generic [ref=e382]: Latest features in Android Auto updates
+                      - img [ref=e385]
+                    - link "How to customize Android Auto interface" [ref=e388] [cursor=pointer]:
+                      - /url: https://www.reddit.com/answers/14a068c7-26e7-4eb7-aa2c-b5ac4e754231/?q=How+to+customize+Android+Auto+interface&source=PDP
+                      - generic [ref=e391]: How to customize Android Auto interface
+                      - img [ref=e394]
+                    - link "Most useful voice commands for Android Auto" [ref=e397] [cursor=pointer]:
+                      - /url: https://www.reddit.com/answers/bb80712c-3cd8-46da-ad4b-ca08443ce8b5/?q=Most+useful+voice+commands+for+Android+Auto&source=PDP
+                      - generic [ref=e400]: Most useful voice commands for Android Auto
+                      - img [ref=e403]
+                - complementary "Community information" [ref=e1008]:
+                  - generic [ref=e1010]:
+                    - heading "Community Info Section" [level=1] [ref=e1011]
+                    - generic [ref=e1012]:
+                      - link "r/AndroidAutomotive" [ref=e1014] [cursor=pointer]:
+                        - /url: /r/AndroidAutomotive/
+                        - generic [ref=e1015]: r/AndroidAutomotive
+                      - button "Join" [ref=e1019] [cursor=pointer]
+                    - generic [ref=e1020]:
+                      - generic [ref=e1021]: Android Automotive
+                      - generic [ref=e1022]: AndroidAutomotive
+                      - generic [ref=e1025]:
+                        - img [ref=e1026]
+                        - text: Public
+              - generic [ref=e1029]:
+                - link "Reddit Rules" [ref=e1032] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/content-policy
+                - link "Privacy Policy" [ref=e1035] [cursor=pointer]:
+                  - /url: https://www.reddit.com/policies/privacy-policy
+                - link "User Agreement" [ref=e1038] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/user-agreement
+                - link "Your Privacy Choices" [ref=e1041] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/articles/43980704794004
+                - link "Accessibility" [ref=e1044] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - link "Reddit, Inc. © 2026. All rights reserved." [ref=e1046] [cursor=pointer]:
+                  - /url: https://redditinc.com
+        - generic [ref=e1048]:
+          - button "Collapse Navigation" [ref=e1051] [cursor=pointer]:
+            - img [ref=e1054]
+            - generic [ref=e1056]:
+              - generic: Collapse Navigation
+          - navigation "Primary" [ref=e1061]:
+            - generic [ref=e1063]:
+              - link "Home" [ref=e1065] [cursor=pointer]:
+                - /url: /?feed=home
+                - generic [ref=e1066]:
+                  - img [ref=e1068]
+                  - generic [ref=e1071]: Home
+              - link "Popular" [ref=e1073] [cursor=pointer]:
+                - /url: /r/popular/
+                - generic [ref=e1074]:
+                  - img [ref=e1076]
+                  - generic [ref=e1079]: Popular
+              - link "News" [ref=e1080] [cursor=pointer]:
+                - /url: /news/
+                - generic [ref=e1081]:
+                  - img [ref=e1083]
+                  - generic [ref=e1087]: News
+              - link "Explore" [ref=e1089] [cursor=pointer]:
+                - /url: /explore/
+                - generic [ref=e1090]:
+                  - img [ref=e1092]
+                  - generic [ref=e1095]: Explore
+            - separator [ref=e1096]
+            - navigation "Reddit resources" [ref=e1097]:
+              - group [ref=e1099]:
+                - generic "RESOURCES" [ref=e1100] [cursor=pointer]:
+                  - generic [ref=e1102]:
+                    - generic [ref=e1105]: RESOURCES
+                    - img [ref=e1108]
+                - generic [ref=e1111]:
+                  - link "About Reddit" [ref=e1113] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=e1114]:
+                      - img [ref=e1116]
+                      - generic [ref=e1120]: About Reddit
+                  - link "Advertise" [ref=e1122] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=e1123]:
+                      - img [ref=e1125]
+                      - generic [ref=e1129]: Advertise
+                  - link "Developer Platform" [ref=e1131] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=e1132]:
+                      - img [ref=e1134]
+                      - generic [ref=e1138]: Developer Platform
+                  - link "Reddit Pro BETA" [ref=e1140] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=e1141]:
+                      - img [ref=e1143]
+                      - generic [ref=e1147]:
+                        - generic [ref=e1148]: Reddit Pro
+                        - generic [ref=e1149]: BETA
+                  - link "Help" [ref=e1151] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=e1152]:
+                      - img [ref=e1154]
+                      - generic [ref=e1158]: Help
+                  - link "Blog" [ref=e1160] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=e1161]:
+                      - img [ref=e1163]
+                      - generic [ref=e1167]: Blog
+                  - link "Careers" [ref=e1169] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=e1170]:
+                      - img [ref=e1172]
+                      - generic [ref=e1176]: Careers
+                  - link "Press" [ref=e1178] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=e1179]:
+                      - img [ref=e1181]
+                      - generic [ref=e1185]: Press
+                  - separator [ref=e1186]
+                  - link "Best of Reddit" [ref=e1188] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=e1189]:
+                      - img [ref=e1191]
+                      - generic [ref=e1196]: Best of Reddit
+                  - separator [ref=e1197]
+                  - link "Reddit Rules" [ref=e1199] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=e1200]:
+                      - img [ref=e1202]
+                      - generic [ref=e1206]: Reddit Rules
+                  - link "Privacy Policy" [ref=e1208] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=e1209]:
+                      - img [ref=e1211]
+                      - generic [ref=e1215]: Privacy Policy
+                  - link "User Agreement" [ref=e1217] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=e1218]:
+                      - img [ref=e1220]
+                      - generic [ref=e1224]: User Agreement
+                  - link "Your Privacy Choices" [ref=e1226] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/articles/43980704794004
+                    - generic [ref=e1227]:
+                      - img [ref=e1229]
+                      - generic [ref=e1233]: Your Privacy Choices
+                  - link "Accessibility" [ref=e1235] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=e1236]:
+                      - img [ref=e1238]
+                      - generic [ref=e1243]: Accessibility
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=e1245] [cursor=pointer]:
+              - /url: https://redditinc.com
