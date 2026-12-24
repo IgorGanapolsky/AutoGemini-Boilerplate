@@ -1,7 +1,8 @@
+import os
 import requests
 import json
 
-token = "sk_9c8ff426e81bf557b6413721f62b12e13083ef1069a35a9a6ef694889695483b"
+token = os.environ["ZERNIO_API_KEY"]
 url = "https://zernio.com/api/v1/posts"
 headers = {
     "Authorization": f"Bearer {token}",

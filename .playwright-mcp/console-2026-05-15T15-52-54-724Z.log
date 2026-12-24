@@ -1,2 +1,0 @@
-[     325ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://ads-api.x.com/12/measurement/dcm_local_id:0
-[     498ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://x.com/search?q=%22Android%20Developer%22%20%22open%20to%20work%22&src=typed_query&f=live:0
