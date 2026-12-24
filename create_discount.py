@@ -1,7 +1,8 @@
+import os
 import requests
 
 url = "https://api.gumroad.com/v2/products/-8eFGE7p3QETl6r0f0ekwg==/offers"
-token = "DrgUp1gQHhWGcgcNnb_npOzjE69EVfli4sNm63aWtx4"
+token = os.environ["GUMROAD_ACCESS_TOKEN"]
 
 data = {
     "access_token": token,

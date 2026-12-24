@@ -1,8 +1,9 @@
+import os
 import requests
 import json
 import time
 
-token = "DrgUp1gQHhWGcgcNnb_npOzjE69EVfli4sNm63aWtx4"
+token = os.environ["GUMROAD_ACCESS_TOKEN"]
 product_id = "-8eFGE7p3QETl6r0f0ekwg=="
 
 def monitor_sales():

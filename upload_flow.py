@@ -1,7 +1,7 @@
 import requests
 import os
 
-token = "DrgUp1gQHhWGcgcNnb_npOzjE69EVfli4sNm63aWtx4"
+token = os.environ["GUMROAD_ACCESS_TOKEN"]
 file_name = "autogemini_kit.zip"
 file_size = 7112
 
